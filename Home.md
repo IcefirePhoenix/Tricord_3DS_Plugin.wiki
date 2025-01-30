@@ -1,130 +1,55 @@
-Welcome to the Tricord Wiki!
+### Welcome to the Tricord Wiki!
 
-This wiki serves as a directory of all of Tricord's features, with full descriptions of their functionality, along with usage instructions and visual demonstrations where necessary.
+This wiki serves as a directory of all of Tricord's features, with full descriptions of their functionality, along with usage instructions and visual demonstrations where necessary. On this home page, you'll find a brief summary of each section and links to the wiki pages containing further details.
+
+Without further ado, let's begin.
+
+***
 
 # Organized Codes
-Codes are stored in folders in the main menu. They are grouped into categories. The following is a full breakdown of all codes, with links to wiki pages for every major folder.
+The code collection is found on the top screen of the main menu. They are grouped into folders for each of the following major categories.
 
 ## [Costumes]
-* Open Custom Costume Slots
-* Restore Great Fairy Costume
-* Change Player Costume
-* Enable Cosmetic Costumes
-* Set Cosmetic Costume
-* Set Custom Sword Model(s)
-* Costume Effects
-  * Costume Effects - Player 1 (Green) | Player 2 (Blue) | Player 3 (Red) (3 subfolders)
-    * Apply costume effects
-    * Bear / Cursed - Double damage taken
-    * Lucky Dodge
-    * Zora Costume - Enhanced swimming
-    * Goron Garb - Burn immunity & lava swim
-    * Cozy Parka - Freeze & ice slip immunity
-    * Dunewalker Duds - Quicksand immunity
-    * Legendary Dress - Increased heart drops
-    * Rupee Regalia - Increased rupee drops
-    * Serpent's Toga - Invincible when still
-    * Cacto Clothes - Damage foes on contact
-    * Dapper Spinner - 3x(B) to spin attack
-    * Ninja Gi - Instant triple damage dash
-    * Spin Attack Attire - Great Spin Attack
-    * Sword Master Suit - Big sword beam
-  * All-Player Costume Effects
-    * Kokiri Clothes - Bow upgrade
-    * Big Bomb Outfit - Bomb upgrade
-    * Torrent Robe - Water Rod upgrade
-    * Boomeranger - Boomerang upgrade
-    * Fire Blazer - Fire Gloves upgrade
-    * Gust Garb - Gust Jar upgrade
-    * Robowear - Gripshot upgrade
-    * Hammerwear - Hammer upgrade
-    * Goron Garb - Full fire/lava immunity
-    * Light Armor - Glow & burn foes
-    * Linebeck's Uniform - Time bonuses
-    * Cheetah Costume - Faster walk speed
-    * Sword Suits - Sword damage boost
-    * Sword Suits - Set sword beam
-    * Fierce Deity Armor - Knockback immunity
-  * Bonus Effects
-    * Tingle Tights - Set number of balloons
-    * Dapper Spinner - Reduce # swings to spin
-    * Cheetah Costume - Set speed mult.
-    * Cacto Clothes - Set damage
-    * Set boosted sword & hammer dmg mult.
-    * Enable sword beams at any health
-    * Toggle sword beam cooldown
-* Costume Randomizers
-* Force Bear Minimum / Maximum
+These codes focus on manipulating the player Links' current costume model and/or abilities associated with costumes. You can easily swap between costumes whenever you want, add in any custom costume models you may have installed to your game, or even restore the unused Great Fairy costume. We also have costume randomizers you can use to spice things up!
 
 ## [Emotes]
-* Enable Drablands Emote Swapper
-* Enable Lobby Emote Swapper
+These codes focus on the game's emotes, the means of communication to other players online. Some of these emotes are normally exclusive to the lobby, such as "Hello!" and "Let's go!", while some others are exclusive to levels, such as "Item!" and "Throw!". We have developed codes that allow you to access any emote anywhere when connected online. These emote swappers even allow for the use of an unused leftover emote graphic in the game's files, and can also allow you to send a blank emote.
 
 ## [Player]
-* Bypass Doppel Master dialogue cutscene
-* Enable position save/load touchscreen toggle
-* Bring Doppels to your position (with hotkey)
-* Toggle collision edits (experimental!)
-* Toggle animation storage edits
-* Toggle player spawn edits
-* Toggle jinxed model edits
-* Toggle player visibility edits
-* Toggle player invincibility edits
-* Toggle PvP damage edits
-* Set custom player model size
+These codes allow the manipulation of various player status variables, such as whether PvP is enabled (which is usually only in effect in the Coliseum), or whether the player is currently cursed by an enemy and unable to use their sword or items. Unlike the Gameplay folder, this folder primarily focuses on toggling effects that are normally found in-game, rather than enabling customized effects.
 
 ## [Gameplay]
-* Instant Warp
-  * Warp to any location
-  * Warp to any stage in current Drablands level
-  * Return to previous warp
-  * Reset the current area (trigger via hotkey)
-* Health & Fairies
-  * Set maximum heart containers
-  * Infinite health
-  * Infinite fairies
-* Energy
-  * Infinite energy
-  * Set maximum energy
-  * Set energy consumption multiplier
-  * Use large energy gauge graphic
-* Ground Physics - Player 1 (Green) | Player 2 (Blue) | Player 3 (Red) (3 menu entries)
-* Moon Jump & Flight
-  * Enable Moon Jump
-  * Enable Flight
-  * Keep uncontrolled players hovering in place
-  * Adjust ascent speed
-  * Adjust descent speed
-  * Adjust lateral speed
-* Control all players
-* Infinite time
-* Set custom movement speed
+These codes allow the manipulation of main game data, such as your health, energy, time remaining (for timed challenges), etc. They also offer a few custom effects, such as editing the ground physics to be a certain kind anywhere (ever wanted to swim in solid ground?) or adding in the ability to jump or fly.
 
 ## [Items]
-WIP
+This refers to the items you pick up at the beginning of each level and use to solve puzzles and/or defeat enemies: The Bow, Bombs, Water Rod, Boomerang, Fire Gloves, Gust Jar, Gripshot and Hammer. These codes allow you to manipulate the items you have at any time.
 
 ## [Rendering]
-WIP
+These codes focus on elements of the UI or the model scene that can be toggled on or off. For example, the HUD can be hidden to make screenshots look cleaner, or the Cheer Outfit's pom poms can be forced to always be visible despite them usually only being seen in Madame Couture's.
 
 ## [Save Data Editors]
-WIP
+These codes manipulate the save file that is loaded into memory. Game progression, such as level completion and costume unlocks can be granted, as well as adding Rupees and materials for crafting new outfits, and more.
 
 ## [BGM & SFX]
-WIP
+These codes focus on audio. BGM volume can be edited here. The BGMs can also be forcefully swapped to normal or 8-bit, where 8-bit BGMs are usually only granted by the Timeless Tunic costume. Other SFX can be found here as well.
 
 ## [Miscellaneous]
-WIP
+All other codes that don't fit into one of the categories above are in this folder.
 
-# Freecam
+***
+
+# [Freecam]
 A tool that allows you to manipulate the in-game camera's position and angle and lock it into a custom position. Great for exploring outside the boundaries out of curiosity, or to set the camera up nicely for taking aesthetic screenshots. The controls are button-based, with adjustable sensitivity.
 
-For more details and a demo video of Freecam, view the [Freecam page].
+***
 
 # Game Modes
 Play Tri Force Heroes in new ways with custom-made game modes! Currently, only Turbo Mode is available, but more game modes are planned to be developed and released in the future.
 
-## Turbo Mode
-This code speeds up all of Link's actions and animations, and speeds up a few other things as well, such as the BGM playback speed and the speed at which dialogue text displays onscreen. It's great fun when you're feeling hyper! For more details and a demo video of Turbo Mode, view the [Turbo Mode page].
+## [Turbo Mode]
+This code speeds up all of Link's actions and animations, and speeds up a few other things as well, such as the BGM playback speed and the speed at which dialogue text displays onscreen. It's great fun when you're feeling hyper!
+
+***
 
 # Functionality Inherited from CTRPF
 As this plugin was built off of CTRPF, it has inherited all of the blank plugin's core features that are not game-specific. Most of these features have been left unchanged, and many tools are designed only for developers to use.
