@@ -1,4 +1,4 @@
-### Welcome to the Tricord Wiki!
+**Welcome to the Tricord Wiki!**
 
 This wiki serves as a directory of all of Tricord's features, with full descriptions of their functionality, along with usage instructions and visual demonstrations where necessary. On this home page, you'll find a brief summary of each section and links to the wiki pages containing further details.
 
