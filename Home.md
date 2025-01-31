@@ -6,6 +6,10 @@ Without further ado, let's begin.
 
 ***
 
+<p align="center">
+<img src="https://i.postimg.cc/J7F9sGx9/Loading-Screen1.png"/>
+</p>
+
 # Organized Codes
 The code collection is found on the top screen of the main menu. They are grouped into folders for each of the following major categories.
 
