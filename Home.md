@@ -256,7 +256,7 @@ As this plugin was built off of CTRPF, it has inherited all of the blank plugin'
 * Favorites - Mark your most-used codes via the star icon to place them in the Favorites list for easy access.
 * Screenshotting - Capture the top screen, bottom screen, or both, with the chosen button combination. Found under Tools.
 
-## For Developers
+**For Developers**
 * Search RAM - Find addresses in RAM matching your search conditions. This is the Search button on the bottom screen.
 * Hex editor - Edit values in RAM. Found under Tools.
 * Gateway RAM dumper - Dump the contents of the RAM to a file for later inspection. Found under Tools.
