@@ -225,7 +225,7 @@ All other codes that don't fit into one of the categories above are in this fold
 <img src="https://i.postimg.cc/0yPj73CS/Loading-Screen2.png"/>
 </p>
 
-# [Freecam]
+# [Freecam](https://github.com/IcefirePhoenix/Tricord_3DS_Plugin/wiki/Freecam)
 A tool that allows you to manipulate the in-game camera's position and angle and lock it into a custom position. Great for exploring outside the boundaries out of curiosity, or to set the camera up nicely for taking aesthetic screenshots. The controls are button-based, with adjustable sensitivity. The tool automatically compensates for your movement inputs, so your movement feels natural even when the camera angle is changed.
 
 ***
