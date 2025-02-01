@@ -14,7 +14,7 @@ Tricord is able to manage custom costumes you have installed to your game. You m
     * `costume_customB.bch`
     * `costume_customC.bch`
     * `costume_customD.bch`
-2. Place the .bch file(s) under `luma/titles/<Title ID>/romfs/Common/Costume/` on your SD card. The title ID depends on your region of Tri Force Heroes:
+2. Place the .bch file(s) under `luma/titles/<Title ID>/romfs/Common/Costume/` on your SD card. (Citra: Right-click on Tri Force Heroes and select "Open Mods Location". In the window that opens, place the .bch file(s) under `romfs/Common/Costume/`, creating missing folders as needed.) The title ID depends on your region of Tri Force Heroes:
     * 0004000000176F00 - North America
     * 0004000000177000 - Europe / Australia
     * 0004000000176E00 - Japan
