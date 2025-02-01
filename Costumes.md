@@ -148,7 +148,9 @@ Note: Some unintended behaviour may occur if both an effective and cosmetic rand
 
 The Bear Minimum refers to the regular version of the costume, where you take double damage and have -1 heart container. The Bear Maximum refers to the upgraded version of the same costume, where you still take double damage, but have a 75% dodge chance, +2 heart containers, a small crown on the bear's head on the shirt's design, and a sparkly aura.
 
-Normally, your version of this costume is determined by the number of Hero Points you have. However, with this menu entry, you can force the game to load one version or the other. Note that this is client-side only. It is unsafe to use online if you force a version that conflicts with your Hero Point count.
+Normally, your version of this costume is determined by the number of Hero Points you have; 30 or more Hero Points changes the costume to the upgraded version. However, with this menu entry, you can force the game to load one version or the other. This can be useful for testing a modded version of the costume, without having to edit your Hero Point count.
+
+Note that this is client-side only. It is unsafe to use online if you force a version that conflicts with your Hero Point count.
 
 **Demonstration:**
 
