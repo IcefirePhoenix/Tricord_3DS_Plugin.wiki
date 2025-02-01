@@ -23,6 +23,7 @@ These codes focus on manipulating the player Links' current costume model and/or
 * Open Custom Costume Slots
 * Restore Great Fairy Costume
 * Change Player Costume
+* Preserve Doppel costume edits in single player lobby
 * Enable Cosmetic Costumes
 * Set Cosmetic Costume
 * Set Custom Sword Model(s)
