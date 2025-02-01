@@ -8,17 +8,21 @@ The Costumes folder has all kinds of codes for manipulating Link's costume model
 
 Tricord is able to manage custom costumes you have installed to your game. You may find custom costumes / character models as part of a mod from Gamebanana, for instance, or perhaps you have created a custom costume yourself! Note that these costumes will not have any ability like other costumes do, they are just for cosmetic purposes.
 
-**How To Install Custom Costumes:**
+**How to Install Custom Costumes on Console:**
 1. Rename your custom costume file(s) according to the naming convention. Tricord configures the game to read up to four custom costumes with the following specific file names:
     * `costume_customA.bch`
     * `costume_customB.bch`
     * `costume_customC.bch`
     * `costume_customD.bch`
-2. Place the .bch file(s) under `luma/titles/<Title ID>/romfs/Common/Costume/` on your SD card. (Citra: Right-click on Tri Force Heroes and select "Open Mods Location". In the window that opens, place the .bch file(s) under `romfs/Common/Costume/`, creating missing folders as needed.) The title ID depends on your region of Tri Force Heroes:
+2. Place the .bch file(s) under `luma/titles/<Title ID>/romfs/Common/Costume/` on your SD card. The title ID depends on your region of Tri Force Heroes:
     * 0004000000176F00 - North America
     * 0004000000177000 - Europe / Australia
     * 0004000000176E00 - Japan
 3. In the Luma configuration menu, ensure "Enable game patching" is checked on.
+
+**How to Install Custom Costumes on Citra:**
+1. Rename your custom costume file(s) according to the naming convention (read step 1 for consoles).
+2. Right-click on Tri Force Heroes and select "Open Mods Location". In the window that opens, place the .bch file(s) under `romfs/Common/Costume/`, creating missing folders as needed.
 
 Using the `Open Custom Costume Slots` menu entry, you can configure one of the game's four unused DLC costume slots to use your custom costume. (Alternatively, you can duplicate one of the game's original costumes into a custom slot.) After doing so, you can access the costume in the dressing room in Madame Couture's.
 
