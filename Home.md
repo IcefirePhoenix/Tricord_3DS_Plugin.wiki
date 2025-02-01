@@ -11,7 +11,9 @@ Without further ado, let's begin.
 </p>
 
 # Organized Codes
-The code collection is found on the top screen of the main menu. They are grouped into folders for each of the following major categories.
+The code collection is found on the top screen of the main menu. Each menu entry comes with a description that can be viewed by clicking the blue `i` icon on the bottom screen. These descriptions detail whether the menu entry is compatible in multiplayer, what hotkeys are used to activate the code (if applicable), and other important usage notes.
+
+The menu entries are grouped into folders for each of the following major categories.
 
 ## [Costumes]
 These codes focus on manipulating the player Links' current costume model and/or abilities associated with costumes. You can easily swap between costumes whenever you want, add in any custom costume models you may have installed to your game, or even restore the unused Great Fairy costume. We also have costume randomizers you can use to spice things up!
@@ -246,19 +248,24 @@ This code speeds up all of Link's actions and animations, and speeds up a few ot
 <img src="https://i.postimg.cc/0QxVv9GQ/Loading-Screen4.png"/>
 </p>
 
-# Functionality Inherited from CTRPF
-As this plugin was built off of CTRPF, it has inherited all of the blank plugin's core features that are not game-specific. Most of these features have been left unchanged, and many tools are designed only for developers to use.
+# CTRPF Functionality & Tricord Settings
+As this plugin was built off of CTRPF, it has inherited all of the blank plugin's core features that are not game-specific. Most of these features have been left unchanged, and many tools are designed only for developers to use. However, there are a few features that are added for general quality of life.
 
-## Improved Functionality
-* Action Replay support - Import Action Replay cheat codes from a text file. Tricord also creates backups of your AR cheat text file in the case of file corruption/loss during crashes. For more details on the backup system, view the [Tricord AR Cheat Backup System page].
+First, there is the **Favorites** functionality. While hovering over any menu folder or menu entry, if you click on the star icon on the bottom screen, you will add it to the favorites list. You can then access your favorites using the corresponding menu found on the bottom screen. This allows you to keep all of your most frequently used cheat codes in one place for easy access.
 
-## Identical Functionality
-* Favorites - Mark your most-used codes via the star icon to place them in the Favorites list for easy access.
-* Screenshotting - Capture the top screen, bottom screen, or both, with the chosen button combination. Found under Tools.
+Second, there is the **Search** feature, also found on the bottom screen of the main menu. This is not to be confused with a searching tool to help you find menu entries or settings in the plugin. This search tool is for searching addresses in the RAM, and is for developers to use.
 
-**For Developers**
-* Search RAM - Find addresses in RAM matching your search conditions. This is the Search button on the bottom screen.
-* Hex editor - Edit values in RAM. Found under Tools.
-* Gateway RAM dumper - Dump the contents of the RAM to a file for later inspection. Found under Tools.
+Third, there is the **Action Replay** menu. Import Action Replay cheat codes from a text file, and use them here. Tricord also creates backups of your AR cheat text file in the case of file corruption/loss during crashes.
 
-All other tools and settings should be self-explanatory.
+Lastly, there is the **Tools** menu. In here, you can find:
+* (For developers) Hex Editor - Edit values in RAM.
+* (For developers) Gateway RAM Dumper - Dump the contents of the RAM to a file for later inspection.
+* Screenshots - Configure capturing the top screen, bottom screen, or both, with the chosen button combination.
+* Miscellaneous - A few options to display FPS, a touchscreen cursor, and more.
+* Settings - For configuring Tricord preferences and more.
+
+The **Settings** menu also contains some options that are added functionality in Tricord. For more details, please visit the [Tricord Settings wiki page].
+
+***
+
+All other menus, tools and settings should be self-explanatory.
