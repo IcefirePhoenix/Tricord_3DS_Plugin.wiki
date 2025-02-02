@@ -11,11 +11,11 @@ Without further ado, let's begin.
 </p>
 
 # Organized Codes
-The code collection is found on the top screen of the main menu. Each menu entry comes with a description that can be viewed by clicking the blue `i` icon on the bottom screen. These descriptions detail whether the menu entry is compatible in multiplayer, what hotkeys are used to activate the code (if applicable), and other important usage notes.
+The code collection is found on the top screen of the main menu. Each menu entry comes with a description that can be viewed by clicking the [![2Zv8due.png](https://iili.io/2Zv8due.png)](https://freeimage.host/) icon on the bottom screen. These descriptions detail whether the menu entry is compatible in multiplayer, what hotkeys are used to activate the code (if applicable), and other important usage notes.
 
 The menu entries are grouped into folders for each of the following major categories.
 
-## [Costumes]
+## [Costumes](https://github.com/IcefirePhoenix/Tricord_3DS_Plugin/wiki/Costumes)
 These codes focus on manipulating the player Links' current costume model and/or abilities associated with costumes. You can easily swap between costumes whenever you want, add in any custom costume models you may have installed to your game, or even restore the unused Great Fairy costume. We also have costume randomizers you can use to spice things up!
 <details>
 <summary>List of Menu Entries</summary>
@@ -82,7 +82,7 @@ These codes focus on manipulating the player Links' current costume model and/or
 
 </details>
 
-## [Emotes]
+## [Emotes](https://github.com/IcefirePhoenix/Tricord_3DS_Plugin/wiki/Emotes)
 These codes focus on the game's emotes, the means of communication to other players online. Some of these emotes are normally exclusive to the lobby, such as "Hello!" and "Let's go!", while some others are exclusive to levels, such as "Item!" and "Throw!". We have developed codes that allow you to access any emote anywhere when connected online. These emote swappers even allow for the use of an unused leftover emote graphic in the game's files, and can also allow you to send a blank emote.
 <details>
 <summary>List of Menu Entries</summary>
@@ -240,7 +240,7 @@ A tool that allows you to manipulate the in-game camera's position and angle and
 # Game Modes
 Play Tri Force Heroes in new ways with custom-made game modes! Currently, only Turbo Mode is available, but more game modes are planned to be developed and released in the future.
 
-## [Turbo Mode]
+## [Turbo Mode](https://github.com/IcefirePhoenix/Tricord_3DS_Plugin/wiki/Turbo-Mode)
 This code speeds up all of Link's actions and animations, and speeds up a few other things as well, such as the BGM playback speed and the speed at which dialogue text displays onscreen. It's great fun when you're feeling hyper! This game mode can even be played in online multiplayer as long as everyone in the group enables the code on their end.
 
 ***
@@ -252,7 +252,7 @@ This code speeds up all of Link's actions and animations, and speeds up a few ot
 # CTRPF Functionality & Tricord Settings
 As this plugin was built off of CTRPF, it has inherited all of the blank plugin's core features that are not game-specific. Most of these features have been left unchanged, and many tools are designed only for developers to use. However, there are a few features that are added for general quality of life.
 
-First, there is the **Favorites** functionality. While hovering over any menu folder or menu entry, if you click on the star icon on the bottom screen, you will add it to the favorites list. You can then access your favorites using the corresponding menu found on the bottom screen. This allows you to keep all of your most frequently used cheat codes in one place for easy access.
+First, there is the **Favorites** functionality. While hovering over any menu folder or menu entry, if you click on the [![2ZvSpp9.png](https://iili.io/2ZvSpp9.png)](https://freeimage.host/) star icon on the bottom screen, you will add it to the favorites list, filling in the [![2ZvUTCJ.png](https://iili.io/2ZvUTCJ.png)](https://freeimage.host/) star icon. You can then access your favorites using the corresponding menu found on the bottom screen. This allows you to keep all of your most frequently used cheat codes in one place for easy access.
 
 Second, there is the **Search** feature, also found on the bottom screen of the main menu. This is not to be confused with a searching tool to help you find menu entries or settings in the plugin. This search tool is for searching addresses in the RAM, and is for developers to use.
 
@@ -265,7 +265,7 @@ Lastly, there is the **Tools** menu. In here, you can find:
 * Miscellaneous - A few options to display FPS, a touchscreen cursor, and more.
 * Settings - For configuring Tricord preferences and more.
 
-The **Settings** menu also contains some options that are added functionality in Tricord. For more details, please visit the [Tricord Settings wiki page].
+The **Settings** menu also contains some options that are added functionality in Tricord. For more details, please visit the [Tricord Settings wiki page](https://github.com/IcefirePhoenix/Tricord_3DS_Plugin/wiki/Tricord-Settings).
 
 ***
 
