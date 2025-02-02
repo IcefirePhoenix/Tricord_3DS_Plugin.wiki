@@ -1,4 +1,6 @@
-[Banner]
+<p align="center">
+<img src="https://u.cubeupload.com/fuwafuwapankeki/LoadingScreenTricord.png">
+</p>
 
 This page covers some settings added to Tricord that are not present in the CTRPF blank template. These settings improve quality of life for the plugin itself, and in the future, may also include other settings that improve your experience with Tri Force Heroes.
 
@@ -22,18 +24,21 @@ In Tricord, under Tools > Settings, you can find the options to manually create 
 
 If you want to run other background software, such as wumiibo, which also uses a HID handle, you may run into crashing issues. This occurs when too many UIs are trying to load on the bottom screen, causing an "Out of resource" exception. The full error screen will look similar to this:
 
-[example image]
+[![2Zy1jyb.md.jpg](https://iili.io/2Zy1jyb.md.jpg)](https://freeimage.host/i/2Zy1jyb)
 
 ```
 An error occurred (ErrDisp)
 
 Error type:       generic
+
 Process ID:       16
 Process name:     hid
 Process title ID: 0004013000001d02
 
 Address:          0x00108af0
 Error code:       0xd8601837
+
+Press any button to reboot.
 ```
 
 This ErrDisp error message typically appears on the bottom screen when the following happens:
