@@ -1,0 +1,74 @@
+[banner]
+
+The Player folder is where you will find toggles of various kinds, enabling or disabling common player properties used by the game. It also contains a few other codes that revolve around the player Links.
+
+***
+
+# Bypass Doppel Master Dialogue Cutscene
+
+Normally, whenever you want to play in single player, you have to sit and wait through a dialogue cutscene where the Doppel Master activates the Doppels. It's tedious and unnecessary, given that there are no options to configure by talking to the NPC, unlike in multiplayer where you can choose between Local and Online, between Friends and Unknown Heroes, etc. Therefore, it is beneficial to skip talking to the Doppel Master completely.
+
+By activating this entry outside of the single player lobby, you can then enter the single player lobby to find that the Doppels have already been activated and are sitting on the Triforce portal waiting for you. All you have to do is step onto the portal yourself when you're ready to set off into the Drablands.
+
+This code doesn't affect multiplayer and therefore is safe to have enabled before connecting online.
+
+**Demonstration:**
+
+[video/gif]
+
+***
+
+# Enable Position Save/Load Touchscreen Toggle
+
+This menu entry allows you to save and load the XYZ coordinate position of your player using small buttons added to the touchscreen. First, you must save a position using the [![2ZSndle.png](https://iili.io/2ZSndle.png)](https://freeimage.host/) camera icon. It stores the coordinates of the currently controlled player. You will know if it succeeded, as the plugin will display a success message on the top screen confirming when a position has been saved. Then, at any time, you can update the saved position with [![2ZSndle.png](https://iili.io/2ZSndle.png)](https://freeimage.host/), or, you can load the saved position with the [![2ZSnhb4.png](https://iili.io/2ZSnhb4.png)](https://freeimage.host/) reticle icon. Loading the saved position will instantly teleport the currently controlled player to the saved coordinates for that player, along with displaying a confirmation message on the top screen.
+
+Note that the functionality is *not* shared among all three players. Each player Link will have his own saved coordinates.
+
+This code is not compatible with online.
+
+**Demonstration:**
+
+[video/gif]
+
+***
+
+# Bring Doppels to Your Position
+
+This menu entry activates a button combination you can use to instantly teleport whichever two players are currently not controlled, to the one you are currently controlling. This can be useful if you wish to freely explore a stage, without having to drag the Doppels with you everywhere you go just to be able to solve puzzles requiring them. This code is designed for single player only; not safe for online.
+
+The button combination is `X + D-pad Down`.
+
+**Demonstration:**
+
+[video/gif]
+
+***
+
+# Toggle Player Status Edits
+
+These codes focus on toggling player properties on and off. Each toggle allows you to select which of the three players you want to enable the property for. These codes are (theoretically) compatible with online if everyone in the group enables the same entries and selections.
+
+The following properties are available to toggle:
+- **Collision** - The player's collision with terrain. Disabling terrain collision allows the player to walk through walls and other terrain. This effect is experimental; it may be problematic to use.
+- **Animation storage** - Whether the player has the "jumping out of water" animation stored or not. Effectively allows you to activate the Water Storage glitch at will.
+- **Player spawn** - Whether the player is spawned into the stage or not. An unspawned player cannot be seen, controlled, nor interacted with. Note: Some strange behaviour may occur when despawning players that are part of a totem.
+- **Jinxed model** - The player's dark model used when cursed by a dark enemy from the Den of Trials. The sword and items can still be used, but the energy gauge will not refill on its own.
+- **Player visibility** - Whether the player is visible or invisible. Invisible players can still be controlled and interacted with as normal.
+- **Player invincibility** - The player's invincibility status normally gained for a few seconds after taking damage.
+- **PvP damage** - Normally active in the Coliseum. Determines whether players can harm other players. Note: Some strange behaviour may occur while trying to use items on another player while this effect is toggled.
+
+**Demonstration:**
+
+[videos/gifs]
+
+***
+
+# Set Custom Player Model Size
+
+This code allows you to adjust the model size of the player Links. It adjusts the size for all three at once. Ever wanted to know what it's like to be a giant? Or how about a Minish? Now you can fulfill that dream!
+
+This code should be compatible online as long as everyone sets the custom player model size to the same value. However, it is quite possible that changing player sizes will prevent you from being able to solve certain puzzles requiring the Links to be at certain heights.
+
+**Demonstration:**
+
+[video/gif]
