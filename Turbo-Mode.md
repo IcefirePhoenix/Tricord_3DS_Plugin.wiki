@@ -1,4 +1,6 @@
-[Banner]
+<p align="center">
+<img src="https://u.cubeupload.com/fuwafuwapankeki/LoadingScreenTurboMo.png"/>
+</p>
 
 # Demonstration Video
 
