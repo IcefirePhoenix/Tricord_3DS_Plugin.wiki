@@ -1,4 +1,6 @@
-[banner]
+<p align="center">
+<img src="https://u.cubeupload.com/fuwafuwapankeki/LoadingScreenPlayer.png"/>
+</p>
 
 The Player folder is where you will find toggles of various kinds, enabling or disabling common player properties used by the game. It also contains a few other codes that revolve around the player Links.
 
@@ -36,7 +38,7 @@ This code is not compatible with online.
 
 This menu entry activates a button combination you can use to instantly teleport whichever two players are currently not controlled, to the one you are currently controlling. This can be useful if you wish to freely explore a stage, without having to drag the Doppels with you everywhere you go just to be able to solve puzzles requiring them. This code is designed for single player only; not safe for online.
 
-The button combination is `X + D-pad Down`.
+The button combination is X + D-pad Down.
 
 **Demonstration:**
 
