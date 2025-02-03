@@ -16,22 +16,31 @@ Freecam, when engaged, locks player movement so you can use all the buttons of t
 
 Press L to enable and disable Freecam. It must be enabled for you to use the ABXY, D-pad and Circle Pad camera manipulators. Doing so will also lock your player Link's movement.
 
+\
 **Locking the Camera**
 
 Press R to lock the camera. This prevents it from moving, even after disabling Freecam and beginning to move your player.
 
+\
 **Resetting the Camera**
 
 Press L+R to reset the camera. This puts the camera's position at the standard angle above your player's head.
 
+\
 **Horizontal Shifts**
 
 Use the ABXY buttons to shift the camera laterally (i.e. along the XZ-plane). Think of the buttons as directions. A is east, B is south, X is north and Y is west.
 
+[gif]
+
+\
 **Vertical Shifts**
 
 Press D-pad up to raise the camera, and D-pad Down to lower the camera (i.e. up and down along the Y-axis).
 
+[gif]
+
+\
 **Zoom**
 
 Press D-pad Left to zoom in, and D-pad Right to zoom out.
@@ -39,8 +48,9 @@ Press D-pad Left to zoom in, and D-pad Right to zoom out.
 > [!NOTE]
 > Your zoom type, by default, is **Perspective Zoom.** This zoom type will cause objects to become distorted, stretched out, as you zoom out further and further. You can use the `Swap to Orthographic Zoom` entry to use **Orthographic Zoom** instead, which will *not* stretch objects while you zoom out.
 
-[screenshots to compare perspective vs orthographic zoom]
+[gifs to compare perspective vs orthographic zoom]
 
+\
 **Rotation**
 
 Use the Circle Pad to rotate the camera. Think of it like pointing the Circle Pad in the direction that you want the camera to move around Link (assuming it is focused on Link).
@@ -48,10 +58,14 @@ Use the Circle Pad to rotate the camera. Think of it like pointing the Circle Pa
 > [!NOTE]
 > Rotating the camera far enough to tip it upside down will cause the camera to flip back upright. This will invert the up/down controls.
 
+[gif]
+
+\
 **Hotkeys**
 
 You can always click the [![2Zv8due.png](https://iili.io/2Zv8due.png)](https://freeimage.host/) icon on the bottom screen while hovering over the `Use Freecam button controls` entry to remind yourself of the hotkeys. You may also choose to customize the hotkeys using the `Edit button controls` entry. This can be especially useful if you would like to make use of the C stick available on New 2/3DS consoles.
 
+\
 **Editing Sensitivity**
 
 You can change how quickly the camera is manipulated with the `Edit sensitivity` entry. This can be useful when you are adjusting the camera on a much bigger or much smaller scale than the default positioning.
