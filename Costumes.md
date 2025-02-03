@@ -1,4 +1,6 @@
-[banner]
+<p align="center">
+<img src="https://u.cubeupload.com/fuwafuwapankeki/LoadingScreenCostume.png"/>
+</p>
 
 The Costumes folder has all kinds of codes for manipulating Link's costume model, costume abilities, and more.
 
@@ -40,7 +42,8 @@ These custom costumes are safe to use online, however, the custom costumes are o
 
 This menu entry is as simple and straightforward as it sounds. Select one of the three Links and change his costume. The change will occur internally immediately, however, you will need to pass through a loading zone (reset the area or enter a new area) in order for the model to change.
 
-Note: In single player, the game is programmed to reset the two Doppels' costumes to the Hero's Tunic at *every* loading zone. On boot, Tricord overwrites these instructions with no-op instructions. This does not impact casual gameplay, offline or online. However, there is *another* time where Doppels are reset to the Hero's Tunic. This occurs whenever you load into the single player lobby. This can also be disabled using the extra menu entry, `Preserve Doppel costume edits in single player lobby`. Enabling this entry will make it so the game never overwrites the Doppels' costumes. Since this only impacts single player, it is safe to have enabled before playing online.
+> [!NOTE]
+> In single player, the game is programmed to reset the two Doppels' costumes to the Hero's Tunic at *every* loading zone. On boot, Tricord overwrites these instructions with no-op instructions. This does not impact casual gameplay, offline or online. However, there is *another* time where Doppels are reset to the Hero's Tunic. This occurs whenever you load into the single player lobby. This can also be disabled using the extra menu entry, `Preserve Doppel costume edits in single player lobby`. Enabling this entry will make it so the game never overwrites the Doppels' costumes. Since this only impacts single player, it is safe to have enabled before playing online.
 
 **Demonstration:**
 
@@ -54,7 +57,8 @@ These codes allow you to set a costume model, along with other associated visual
 
 With `Set Cosmetic Costume`, you can select a player and select a cosmetic costume for that player. These settings will be saved until reset, or until the game is closed. You can then toggle the cosmetic costumes on and off using the `Enable Cosmetic Costumes` entry.
 
-Note: While it is possible to enable auras (Bear Maxmimum's sparkles, Showstopper's shine, or Fierce Deity Armor's blue glow) via cosmetic costumes, it is not possible to turn them off when they come from an effective costume. Therefore, if your effective costume is one with an aura, you may be stuck with that aura even if you set a cosmetic costume that does not have an aura.
+> [!NOTE]
+> While it is possible to enable auras (Bear Maximum's sparkles, Showstopper's shine, or Fierce Deity Armor's blue glow) via cosmetic costumes, it is not possible to turn them off when they come from an effective costume. Therefore, if your effective costume is one with an aura, you may be stuck with that aura even if you set a cosmetic costume that does not have an aura.
 
 Additionally, you can manually set a specific sword model for each player, using the `Set Custom Sword Model(s)` menu entry.
 
@@ -140,7 +144,8 @@ This menu entry allows you to enable/disable costume randomizers for one or more
 
 Costume randomizers are available for both effective and cosmetic costumes. You could active only an effective randomizer, only a cosmetic randomizer, *or* both randomizers at once, and you can make this choice for each player. Ensure to turn on `Enable Cosmetic Costumes` if you would like to randomize cosmetic costumes. Effective costume randomizers are incompatible online. Cosmetic costume randomizers are untested online.
 
-Note: Some unintended behaviour may occur if both an effective and cosmetic randomizer are used at the same time, causing delays in models loaded.
+> [!NOTE]
+> Some unintended behaviour may occur if both an effective and cosmetic randomizer are used at the same time, causing delays in models loaded.
 
 **Demonstration:**
 
@@ -154,7 +159,7 @@ The Bear Minimum refers to the regular version of the costume, where you take do
 
 Normally, your version of this costume is determined by the number of Hero Points you have; 30 or more Hero Points changes the costume to the upgraded version. However, with this menu entry, you can force the game to load one version or the other. This can be useful for testing a modded version of the costume, without having to edit your Hero Point count.
 
-Note that this is client-side only. It is unsafe to use online if you force a version that conflicts with your Hero Point count.
+This is client-side only. It is unsafe to use online if you force a version that conflicts with your Hero Point count.
 
 **Demonstration:**
 
