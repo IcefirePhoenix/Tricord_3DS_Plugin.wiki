@@ -11,7 +11,7 @@ Without further ado, let's begin.
 </p>
 
 # Organized Codes
-The code collection is found on the top screen of the main menu. Each menu entry comes with a description that can be viewed by clicking the [![2Zv8due.png](https://iili.io/2Zv8due.png)](https://freeimage.host/) icon on the bottom screen. These descriptions detail whether the menu entry is compatible in multiplayer, what hotkeys are used to activate the code (if applicable), and other important usage notes.
+The code collection is found on the top screen of the main menu. Each menu entry comes with a description that can be viewed by clicking the [![blue i](https://iili.io/2Zv8due.png)](https://freeimage.host/) icon on the bottom screen. These descriptions detail whether the menu entry is compatible in multiplayer, what hotkeys are used to activate the code (if applicable), and other important usage notes.
 
 The menu entries are grouped into folders for each of the following major categories.
 
@@ -92,7 +92,7 @@ These codes focus on the game's emotes, the means of communication to other play
 
 </details>
 
-## [Player]
+## [Player](https://github.com/IcefirePhoenix/Tricord_3DS_Plugin/wiki/Player)
 These codes allow the manipulation of various player status variables, such as whether PvP is enabled (which is usually only in effect in the Coliseum), or whether the player is currently cursed by an enemy and unable to use their sword or items. Unlike the Gameplay folder, this folder primarily focuses on toggling effects that are normally found in-game, rather than enabling customized effects.
 <details>
 <summary>List of Menu Entries</summary>
@@ -259,11 +259,11 @@ Second, there is the **Search** feature, also found on the bottom screen of the 
 Third, there is the **Action Replay** menu. Import Action Replay cheat codes from a text file, and use them here. Tricord also creates backups of your AR cheat text file in the case of file corruption/loss during crashes.
 
 Lastly, there is the **Tools** menu. In here, you can find:
-* (For developers) Hex Editor - Edit values in RAM.
-* (For developers) Gateway RAM Dumper - Dump the contents of the RAM to a file for later inspection.
-* Screenshots - Configure capturing the top screen, bottom screen, or both, with the chosen button combination.
-* Miscellaneous - A few options to display FPS, a touchscreen cursor, and more.
-* Settings - For configuring Tricord preferences and more.
+* (For developers) **Hex Editor** - Edit values in RAM.
+* (For developers) **Gateway RAM Dumper** - Dump the contents of the RAM to a file for later inspection.
+* **Screenshots** - Configure capturing the top screen, bottom screen, or both, with the chosen button combination.
+* **Miscellaneous** - A few options to display FPS, a touchscreen cursor, and more.
+* **Settings** - For configuring Tricord preferences and more.
 
 The **Settings** menu also contains some options that are added functionality in Tricord. For more details, please visit the [Tricord Settings wiki page](https://github.com/IcefirePhoenix/Tricord_3DS_Plugin/wiki/Tricord-Settings).
 
