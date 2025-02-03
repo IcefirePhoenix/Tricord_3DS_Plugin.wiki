@@ -10,6 +10,10 @@ Freecam allows the user to manipulate the camera. Change its XYZ position, its a
 
 Freecam, when engaged, locks player movement so you can use all the buttons of the 3DS to manipulate the camera as desired without having to worry about where your character is going. You can then disengage Freecam when you’ve got the camera where you want it, restoring your ability to move while the camera is still locked in place.
 
+Since all this code does is manipulate the camera on your client, it is safe to use online.
+
+***
+
 # Detailed Usage Instructions
 
 **Enabling and Disabling Freecam**
@@ -72,11 +76,11 @@ You can change how quickly the camera is manipulated with the `Edit sensitivity`
 
 ***
 
+# Gallery
+
 This code is great for taking screenshots in scenic spots!
 
 Here’s a gallery of screenshots taken with the help of Freecam (+ the HUD toggle).
-
-# Gallery
 
 <p align="center">
 <img src = "https://i.postimg.cc/nLmfhKsL/Img2.png" width="400" height="240"/>
