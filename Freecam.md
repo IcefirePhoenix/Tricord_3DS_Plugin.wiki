@@ -11,7 +11,50 @@ Freecam allows the user to manipulate the camera. Change its XYZ position, its a
 Freecam, when engaged, locks player movement so you can use all the buttons of the 3DS to manipulate the camera as desired without having to worry about where your character is going. You can then disengage Freecam when you’ve got the camera where you want it, restoring your ability to move while the camera is still locked in place.
 
 # Detailed Usage Instructions
-WIP
+
+**Enabling and Disabling Freecam**
+
+Press L to enable and disable Freecam. It must be enabled for you to use the ABXY, D-pad and Circle Pad camera manipulators. Doing so will also lock your player Link's movement.
+
+**Locking the Camera**
+
+Press R to lock the camera. This prevents it from moving, even after disabling Freecam and beginning to move your player.
+
+**Resetting the Camera**
+
+Press L+R to reset the camera. This puts the camera's position at the standard angle above your player's head.
+
+**Horizontal Shifts**
+
+Use the ABXY buttons to shift the camera laterally (i.e. along the XZ-plane). Think of the buttons as directions. A is east, B is south, X is north and Y is west.
+
+**Vertical Shifts**
+
+Press D-pad up to raise the camera, and D-pad Down to lower the camera (i.e. up and down along the Y-axis).
+
+**Zoom**
+
+Press D-pad Left to zoom in, and D-pad Right to zoom out.
+
+> [!NOTE]
+> Your zoom type, by default, is **Perspective Zoom.** This zoom type will cause objects to become distorted, stretched out, as you zoom out further and further. You can use the `Swap to Orthographic Zoom` entry to use **Orthographic Zoom** instead, which will *not* stretch objects while you zoom out.
+
+[screenshots to compare perspective vs orthographic zoom]
+
+**Rotation**
+
+Use the Circle Pad to rotate the camera. Think of it like pointing the Circle Pad in the direction that you want the camera to move around Link (assuming it is focused on Link).
+
+> [!NOTE]
+> Rotating the camera far enough to tip it upside down will cause the camera to flip back upright. This will invert the up/down controls.
+
+**Hotkeys**
+
+You can always click the [![2Zv8due.png](https://iili.io/2Zv8due.png)](https://freeimage.host/) icon on the bottom screen while hovering over the `Use Freecam button controls` entry to remind yourself of the hotkeys. You may also choose to customize the hotkeys using the `Edit button controls` entry. This can be especially useful if you would like to make use of the C stick available on New 2/3DS consoles.
+
+**Editing Sensitivity**
+
+You can change how quickly the camera is manipulated with the `Edit sensitivity` entry. This can be useful when you are adjusting the camera on a much bigger or much smaller scale than the default positioning.
 
 ***
 
@@ -23,12 +66,12 @@ Here’s a gallery of screenshots taken with the help of Freecam (+ the HUD togg
 
 <p align="center">
 <img src = "https://i.postimg.cc/nLmfhKsL/Img2.png" width="400" height="240"/>
-<img src = "https://i.postimg.cc/sDHkPH7X/Img3.png" width="400" height="240"/>
+<img src = "https://u.cubeupload.com/fuwafuwapankeki/Img3.png" width="400" height="240"/>
 </p>
 
 <p align="center">
 <img src = "https://i.postimg.cc/GmZ6VBMn/11.png"/>
-<img src = "https://i.postimg.cc/NMtSG3qN/Img4.png" width="400" height="240"/>
+<img src = "https://u.cubeupload.com/fuwafuwapankeki/Img4.png" width="400" height="240"/>
 </p>
 
 <p align="center">
