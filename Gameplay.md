@@ -300,10 +300,12 @@ With both codes, the Circle Pad can be used to move Link laterally, albeit in on
 
 [gifs]
 
+\
 `Keep uncontrolled players hovering in place` will prevent your two Doppels from being affected by gravity. This can be useful if you want to keep them in a specific position while moving another Link around, as you only move one player Link at a time while Moon Jump / Flight is active (unless you totem your Doppels).
 
 [gif]
 
+\
 The last three menu entries in this folder will adjust the speed at which you ascend, descend, or travel laterally. Each speed has a Weak, Medium and Strong setting; each is Medium by default.
 
 [gifs comparing speed settings]
