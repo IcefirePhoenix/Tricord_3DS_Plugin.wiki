@@ -179,11 +179,19 @@ After making your selection and closing the plugin menu, the game will immediate
 > [!NOTE]
 > The game does not initialize Player 2 and Player 3 as Doppels until you enter the single player lobby. When it is your first warp since booting the game, you will be asked whether you'd like your Doppels to be initialized with Hero's Tunics. If you decline, and warp into the Drablands straight from Hytopia without initializing the Doppels, they will spawn in wearing the Bear Minimum costume.
 
+[gif]
+
 `Warp to any stage in current Drablands level` provides an identical warping effect to the first menu entry, however, it is simpler to use when all you want to do is travel between stages of the same level. Instead of navigating through `Warp to any location`'s deep lists, you can immediately pick your desired stage and warp there. This code will not work if you are not in a Drablands level that has stages.
+
+[gif]
 
 `Return to previous warp` will store the location you selected in your most recent warp, allowing you to travel back there at will without having to navigate any location lists.
 
+[gif]
+
 `Reset the current area (trigger via hotkey)` allows you to activate a warp sequence that re-warps you into the same location you are already in, effectively reloading/resetting the area. This is triggered with L+R. This code can be useful when testing things in a particular stage that can only be done once before needing to reload it.
+
+[gif]
 
 ***
 
@@ -212,6 +220,97 @@ These codes manipulate your health and fairy count. These codes can't be used on
 
 Energy refers to the energy gauge, also known as the magic meter. It fuels your items, as well as your ability to boost while swimming. 
 
-`Infinite energy` constantly sets your current energy to its maximum value, letting you spam items as much as you'd like. This code is incompatible with online, as it only edits Player 1 (Green)'s energy gauge, which is shared with the Doppels in single player. (It is unlikely a version made for multiplayer could work, either.)
+`Infinite energy` constantly sets your current energy to the max, letting you spam items as much as you'd like. This code is incompatible with online, as it only edits Player 1 (Green)'s energy gauge, which is shared with the Doppels in single player. (It is unlikely a version made for multiplayer could work, either.)
 
-WIP
+[gif]
+
+`Set maximum energy` allows you to set a custom maximum amount of energy for your gauge. The default maximum value of the energy gauge is 600, or 900 when under the effects of the Energy Gear / Cheer Outfit / Tri Suit. With this in mind, you can set a higher or lower maximum. (Zero, or negative values, will make items completely unusable, even with infinite energy enabled.) Lowering the maximum will stretch the purple bar to fit inside the gauge proportionally. Raising the maximum will not compress the bar; instead, the bar will appear to remain full until it decreases below 600 (normal gauge) or 900 (large gauge). This should be safe for online as long as everyone in the room enables it and makes the same selection.
+
+[gif]
+
+`Set energy consumption multiplier` allows you to change the rate at which items and swim boosting consumes energy. By editing this and maximum energy, it is possible to create an illusion of a "faster energy recovery rate", which is accomplished by having less maximum energy and a lowered energy consumption rate, while the recovery rate remains the same and the bar is stretched to fill in the whole gauge. This is the implementation used in Turbo Mode, for instance. This code should be safe for online as long as everyone in the room enables it and makes the same selection.
+
+[gif]
+
+`Use large energy gauge graphic` forces the energy gauge to be the large one normally used when under the effects of the Energy Gear / Cheer Outfit / Tri Suit. It is 50% larger. If you're already in a location where the energy gauge is visible, you must pass through a loading zone to see the new energy gauge rendered. The larger gauge does not inherently come with a higher energy maximum. This code should be safe for online even when you use it alone, as it is only a visual change, though it is untested.
+
+[gif]
+
+***
+
+# Ground Physics
+
+This subfolder contains one menu entry for each player Link, allowing you to change what type of ground he is currently interacting with. This code is not compatible online if you are the only one activating it. Having everyone in the room make the same selections and then play online is untested, but likely unsafe.
+
+Your options are the following:
+- **Reset** - Stops editing the ground physics.
+- **Water** - Link swims. Swimming is improved with the Zora Costume.
+- **Lava** - Link is harmed, or swims if wearing the Goron Garb.
+- **Ice** - Link slides when moving, unless wearing the Cozy Parka.
+- **Quicksand** - Link sinks, unless wearing the Dunewalker Duds.
+
+The ground physics only applies while the player Link is touching ground. It does not apply while in midair or while touching water or lava that is naturally found in the stage.
+
+This code may be used to challenge yourself by activating ice everywhere. Or, you may want to use it if you want to test something that requires a certain collision type, and you can't be bothered to warp to a stage that naturally has it.
+
+[gifs of each physics type]
+
+***
+
+# Moon Jump & Flight
+
+This subfolder contains configurations for a couple of custom movement options: Moon jumping, and flying. Moon Jump and Flight are *mutually exclusive*, meaning that you cannot have both active at once. These codes are incompatible with online.
+
+With `Enable Moon Jump`, you can press X to make your currently controlled player Link ascend into the air. Release X to make him fall due to gravity.
+
+With `Enable Flight`, you can press X to ascend like with Moon Jump, but releasing the button will hold you in place in the air. You must descend manually with B.
+
+With both codes, the Circle Pad can be used to move Link laterally, albeit in only 8 directions due to controller input limitations within the plugin.
+
+[gifs]
+
+`Keep uncontrolled players hovering in place` will prevent your two Doppels from being affected by gravity. This can be useful if you want to keep them in a specific position while moving another Link around, as you only move one player Link at a time while Moon Jump / Flight is active (unless you totem your Doppels).
+
+[gif]
+
+The last three menu entries in this folder will adjust the speed at which you ascend, descend, or travel laterally. Each speed has a Weak, Medium and Strong setting; each is Medium by default.
+
+[gifs comparing speed settings]
+
+***
+
+# Control All Players
+
+This menu entry allows you to control all three player Links at once. This code is not compatible with online.
+
+When you activate this, all players will shift to have the appearance and properties of Doppels. They will have a Doppel mask, and the idle stance of a Doppel. Enemies will ignore them and cannot harm them. Using the Doppel Panels on the bottom screen will only change which Doppel the camera is focused on. When you disable the code, control will be restored to Player 1 (Green).
+
+This code can be used for some neat single player screenshot potential if combined with Freecam, the HUD toggle, and the Doppel Mask visibility toggle.
+
+Alternatively, you could use this code to challenge yourself. Controlling everyone at once is harder than you think. It's difficult enough to form a full totem when the button for picking someone up is the same for throwing them!
+
+[gif]
+
+***
+
+# Infinite Time
+
+This code sets the amount of time left in a timed challenge to a very high number, ensuring you will never run out of time. This can be handy if you want to explore or test things in a timed challenge (perhaps you'd like to scope out all the hourglass spawn locations...) and don't want to run out of time while doing so. This code is not compatible online if you are using it by yourself. Online compatibility with everyone in the group enabling the code is untested.
+
+[gif]
+
+***
+
+# Set Custom Movement Speed
+
+This menu entry lets you change the player Link's general movement speed multiplier. Make him fast or slow, whatever you like! This code should be safe to use online as long as everyone in the room enables the code on their end and enters the same value.
+
+In total, this code affects:
+- Walking
+- Strafing while charging a spin attack
+- Strafing while prepping an item
+- Dashing
+- Swimming
+- Swim boosting
+
+[gif]
