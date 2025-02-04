@@ -1,5 +1,5 @@
 <p align="center">
-<img src="https://i.postimg.cc/0yPj73CS/Loading-Screen2.png"/>
+<img src="https://github.com/user-attachments/assets/db44af51-e09c-48b5-b4be-12bf91a90db2"/>
 </p>
 
 # Demonstration Video
@@ -83,24 +83,24 @@ This code is great for taking screenshots in scenic spots!
 Here’s a gallery of screenshots taken with the help of Freecam (+ the HUD toggle).
 
 <p align="center">
-<img src = "https://i.postimg.cc/nLmfhKsL/Img2.png" width="400" height="240"/>
-<img src = "https://u.cubeupload.com/fuwafuwapankeki/Img3.png" width="400" height="240"/>
+<img src = "https://github.com/user-attachments/assets/fc6bd182-7717-4e66-828a-fcbadaf39f22" width="400" height="240"/>
+<img src = "https://github.com/user-attachments/assets/a9a04604-f05e-4cfc-a643-9f1a104022b3" width="400" height="240"/>
 </p>
 
 <p align="center">
-<img src = "https://i.postimg.cc/GmZ6VBMn/11.png"/>
-<img src = "https://u.cubeupload.com/fuwafuwapankeki/Img4.png" width="400" height="240"/>
+<img src = "https://github.com/user-attachments/assets/bbebdbb3-ca2a-40cf-a7d1-57cff68a5fc9"/>
+<img src = "https://github.com/user-attachments/assets/b1dd20bd-a28d-44cc-afd3-768655dacbc4" width="400" height="240"/>
 </p>
 
 <p align="center">
-<img src = "https://i.postimg.cc/8cK0HsF3/35.png"/>
-<img src = "https://i.postimg.cc/G3qVrgMQ/1909-10-04-16-05-26-584-top.png"/>
+<img src = "https://github.com/user-attachments/assets/c56af8f1-d216-4c19-af0b-3099bc1665cd"/>
+<img src = "https://github.com/user-attachments/assets/f3035260-b13d-421a-8bf3-d29f56baceea"/>
 </p>
 
 It’s also handy when you need to replace preview images for a level that you modded. There are a couple levels whose image previews include coloured platforms which match the colours of the three players. Some mods change the player colours, so the modder may want to update the platforms to match, and then they’d need to edit these preview images, too. Here is an example:
 
 <p align="center">
-<img src = "https://i.postimg.cc/JhVdKfn1/Illusory-Mansion.png"/>
+<img src = "https://github.com/user-attachments/assets/2982e8c1-c944-4989-8655-dff7f40e3b8d"/>
 </p>
 
 Lastly, it’s fun just to swing the camera way out of bounds to see where the edge of the map is and what it looks like! Sometimes you can even see some interesting things near the boundaries of the levels, like the snow Zelda pictured in the gallery above!
