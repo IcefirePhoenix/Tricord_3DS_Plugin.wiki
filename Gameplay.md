@@ -293,6 +293,9 @@ With `Enable Moon Jump`, you can press <kbd>X</kbd> to make your currently contr
 
 With `Enable Flight`, you can press <kbd>X</kbd> to ascend like with Moon Jump, but releasing the button will hold you in place in the air. You must descend manually with <kbd>B</kbd>.
 
+> [!WARNING]
+> Avoid holding <kbd>B</kbd> during teleportation sequences to prevent crashes.
+
 With both codes, the Circle Pad can be used to move Link laterally, albeit in only 8 directions due to controller input limitations within the plugin.
 
 [gifs]
