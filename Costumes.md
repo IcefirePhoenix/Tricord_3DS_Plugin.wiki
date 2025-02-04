@@ -1,5 +1,5 @@
 <p align="center">
-<img src="https://u.cubeupload.com/fuwafuwapankeki/LoadingScreenCostume.png"/>
+<img src="https://github.com/user-attachments/assets/9299f5a9-7876-499d-8942-ca6d767c0d11"/>
 </p>
 
 The Costumes folder has all kinds of codes for manipulating Link's costume model, costume abilities, and more.
