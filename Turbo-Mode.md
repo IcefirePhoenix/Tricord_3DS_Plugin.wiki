@@ -1,5 +1,5 @@
 <p align="center">
-<img src="https://u.cubeupload.com/fuwafuwapankeki/LoadingScreenTurboMo.png"/>
+<img src="https://github.com/user-attachments/assets/181c0324-0ccf-4858-856f-f0bc9f25573c"/>
 </p>
 
 # Demonstration Video
@@ -20,6 +20,7 @@ Turbo Mode includes:
 - And more!
 
 Note: The video above is from the first build of Turbo Mode and doesn't have all described effects.
+[TODO: Re-record video and update link above.]
 
 ***
 
@@ -35,4 +36,5 @@ Enable the mode, and you'll get pumped as soon as you hear the music go into ove
 
 This code is compatible online as long as everyone in the group enables the code on their end. It is advised to ensure all party members are on the same version of Tricord when playing together in the case that this game mode gets updated and loses compatibility with other versions.
 
-**Warning:** Spawning too many sword beams at once can easily cause crashes online. It is recommended not to have more than one player with a sword beam costume at a time.
+> [!WARNING]
+> Spawning too many sword beams at once can easily cause crashes online. It is recommended not to have more than one player with a sword beam costume at a time.
