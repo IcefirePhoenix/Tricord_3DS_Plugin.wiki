@@ -3,7 +3,7 @@
 This wiki serves as a directory of all of Tricord's features, with full descriptions of their functionality, along with usage instructions and visual demonstrations where necessary. On this home page, you'll find a brief summary of each section and links to the wiki pages containing further details.
 
 > [!IMPORTANT]
-> **The description for each code includes online compatibility, and whether edits are visible on all connected clients or only the one with the code enabled.** If a menu entry can only be used in single player, it means that it will cause a desync error forcing a disconnection when playing online with the code enabled. However, even some codes that function online still pose this risk. Lastly, it is important to note that opening the plugin menu while connected online will stall the connection and cause a disconnect if the plugin menu is kept open for more than a few seconds.
+> **The description for each code includes online compatibility, and whether edits are visible on all connected clients or only the one with the code enabled.** If a menu entry can only be used in single player, it means one of two things: Either the code only has an impact on single player, or, it will cause a desync error forcing a disconnection when playing online with the code enabled. However, even some codes that function online still pose this risk. Lastly, it is important to note that opening the plugin menu while connected online will stall the connection and cause a disconnect if the plugin menu is kept open for more than a few seconds.
 
 Without further ado, let's begin.
 
