@@ -22,7 +22,7 @@ This code doesn't affect multiplayer and therefore is safe to have enabled befor
 
 # Enable Position Save/Load Touchscreen Toggle
 
-This menu entry allows you to save and load the XYZ coordinate position of your player using small buttons added to the touchscreen. First, you must save a position using the [![2ZSndle.png](https://iili.io/2ZSndle.png)](https://freeimage.host/) camera icon. It stores the coordinates of the currently controlled player. You will know if it succeeded, as the plugin will display a success message on the top screen confirming when a position has been saved. Then, at any time, you can update the saved position with [![2ZSndle.png](https://iili.io/2ZSndle.png)](https://freeimage.host/), or, you can load the saved position with the [![2ZSnhb4.png](https://iili.io/2ZSnhb4.png)](https://freeimage.host/) reticle icon. Loading the saved position will instantly teleport the currently controlled player to the saved coordinates for that player, along with displaying a confirmation message on the top screen.
+This menu entry allows you to save and load the XYZ coordinate position of your player using small buttons added to the touchscreen. First, you must save a position using the ![camera](https://github.com/user-attachments/assets/02de8aa5-f892-49fd-aa00-79fe67402bf6) icon. It stores the coordinates of the currently controlled player. You will know if it succeeded, as the plugin will display a success message on the top screen confirming when a position has been saved. Then, at any time, you can update the saved position with ![the camera icon](https://github.com/user-attachments/assets/02de8aa5-f892-49fd-aa00-79fe67402bf6), or, you can load the saved position with the ![reticle](https://github.com/user-attachments/assets/d96cac39-6707-4d2c-88f0-31beb1623809) icon. Loading the saved position will instantly teleport the currently controlled player to the saved coordinates for that player, along with displaying a confirmation message on the top screen.
 
 Note that the functionality is *not* shared among all three players. Each player Link will have his own saved coordinates.
 
@@ -38,7 +38,7 @@ This code is not compatible with online.
 
 This menu entry activates a button combination you can use to instantly teleport whichever two players are currently not controlled, to the one you are currently controlling. This can be useful if you wish to freely explore a stage, without having to drag the Doppels with you everywhere you go just to be able to solve puzzles requiring them. This code is designed for single player only; not safe for online.
 
-The button combination is X + D-pad Down.
+The button combination is <kbd>X</kbd> + <kbd>D-pad Down</kbd>.
 
 **Demonstration:**
 
