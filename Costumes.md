@@ -47,7 +47,7 @@ This menu entry is as simple and straightforward as it sounds. Select one of the
 <table><tr><td>Can only be used in single player.</td></tr></table>
 
 > [!NOTE]
-> In single player, the game is programmed to reset the two Doppels' costumes to the Hero's Tunic at *every* loading zone. On boot, Tricord overwrites these instructions with no-op instructions. This does not impact casual gameplay, offline or online. However, there is *another* time where Doppels are reset to the Hero's Tunic. This occurs whenever you load into the single player lobby. This can also be disabled using the extra menu entry, `Preserve Doppel costume edits in single player lobby`. Enabling this entry will make it so the game never overwrites the Doppels' costumes. Since this only impacts single player, it is safe to have enabled before playing online.
+> In single player, the game is programmed to reset the two Doppels' costumes to the Hero's Tunic at *every* loading zone. On boot, Tricord overwrites these instructions with no-op instructions. This does not impact casual gameplay, offline or online. However, there is *another* time where Doppels are reset to the Hero's Tunic. This occurs whenever you load into the single player lobby. This can also be disabled using the extra menu entry, `Preserve Doppel costume edits in single player lobby`. Enabling this entry will make it so the game never overwrites the Doppels' costumes.
 
 **Demonstration:**
 
