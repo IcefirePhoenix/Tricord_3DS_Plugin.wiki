@@ -1,4 +1,6 @@
-[banner]
+<p align="center">
+<img src="https://u.cubeupload.com/fuwafuwapankeki/LoadingScreenGamepla.png"/>
+</p>
 
 The Gameplay folder contains codes for manipulating main game data such as your location, or your health and energy, as well as enabling some minor custom gameplay effects.
 
