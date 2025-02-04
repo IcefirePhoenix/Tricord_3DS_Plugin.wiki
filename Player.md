@@ -8,11 +8,11 @@ The Player folder is where you will find toggles of various kinds, enabling or d
 
 # Bypass Doppel Master Dialogue Cutscene
 
-Normally, whenever you want to play in single player, you have to sit and wait through a dialogue cutscene where the Doppel Master activates the Doppels. It's tedious and unnecessary, given that there are no options to configure by talking to the NPC, unlike in multiplayer where you can choose between Local and Online, between Friends and Unknown Heroes, etc. Therefore, it is beneficial to skip talking to the Doppel Master completely.
+Normally, whenever you want to play in single player, you have to sit and wait through a dialogue cutscene where the Doppel Master activates the Doppels. It's tedious and unnecessary, given that there are no options to configure by talking to the NPC, unlike in multiplayer where you can choose between Local and Online, between Friends and Unknown Heroes, etc. Therefore, it is beneficial to skip talking to the Doppel Master completely. This code does this for you.
+
+<table><tr><td>Can only be used in single player.</td></tr></table>
 
 By activating this entry outside of the single player lobby, you can then enter the single player lobby to find that the Doppels have already been activated and are sitting on the Triforce portal waiting for you. All you have to do is step onto the portal yourself when you're ready to set off into the Drablands.
-
-This code doesn't affect multiplayer and therefore is safe to have enabled before connecting online.
 
 **Demonstration:**
 
@@ -26,7 +26,7 @@ This menu entry allows you to save and load the XYZ coordinate position of your 
 
 Note that the functionality is *not* shared among all three players. Each player Link will have his own saved coordinates.
 
-This code is not compatible with online.
+<table><tr><td>Can only be used in single player.</td></tr></table>
 
 **Demonstration:**
 
@@ -36,7 +36,9 @@ This code is not compatible with online.
 
 # Bring Doppels to Your Position
 
-This menu entry activates a button combination you can use to instantly teleport whichever two players are currently not controlled, to the one you are currently controlling. This can be useful if you wish to freely explore a stage, without having to drag the Doppels with you everywhere you go just to be able to solve puzzles requiring them. This code is designed for single player only; not safe for online.
+This menu entry activates a button combination you can use to instantly teleport whichever two players are currently not controlled, to the one you are currently controlling. This can be useful if you wish to freely explore a stage, without having to drag the Doppels with you everywhere you go just to be able to solve puzzles requiring them.
+
+<table><tr><td>Can only be used in single player.</td></tr></table>
 
 The button combination is <kbd>X</kbd> + <kbd>D-pad Down</kbd>.
 
@@ -48,7 +50,9 @@ The button combination is <kbd>X</kbd> + <kbd>D-pad Down</kbd>.
 
 # Toggle Player Status Edits
 
-These codes focus on toggling player properties on and off. Each toggle allows you to select which of the three players you want to enable the property for. These codes are (theoretically) compatible with online if everyone in the group enables the same entries and selections.
+These codes focus on toggling player properties on and off. Each toggle allows you to select which of the three players you want to enable the property for.
+
+<table><tr><td>Can be used in single-player OR multiplayer if all players apply the same selection(s). This entry is observable across all connected clients.</td></tr></table>
 
 The following properties are available to toggle:
 - **Collision** - The player's collision with terrain. Disabling terrain collision allows the player to walk through walls and other terrain. This effect is experimental; it may be problematic to use.
@@ -69,7 +73,10 @@ The following properties are available to toggle:
 
 This code allows you to adjust the model size of the player Links. It adjusts the size for all three at once. Ever wanted to know what it's like to be a giant? Or how about a Minish? Now you can fulfill that dream!
 
-This code should be compatible online as long as everyone sets the custom player model size to the same value. However, it is quite possible that changing player sizes will prevent you from being able to solve certain puzzles requiring the Links to be at certain heights.
+<table><tr><td>Can be used in single-player OR multiplayer if all players apply the same value. This entry is observable across all connected clients.</td></tr></table>
+
+> [!WARNING]
+> It is quite possible that changing player sizes will prevent you from being able to solve certain puzzles requiring the Links to be at certain heights. You may end up softlocking yourself. If this happens online: Break totem formation, have every player stand still and reset their model size quickly. Ensure the reset is finished on each player's client before anyone moves/acts again, to minimize the risk of a desync.
 
 **Demonstration:**
 
