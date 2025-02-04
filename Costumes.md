@@ -10,6 +10,8 @@ The Costumes folder has all kinds of codes for manipulating Link's costume model
 
 Tricord is able to manage custom costumes you have installed to your game. You may find custom costumes / character models as part of a mod from Gamebanana, for instance, or perhaps you have created a custom costume yourself! Note that these costumes will not have any ability like other costumes do, they are just for cosmetic purposes.
 
+<table><tr><td>Can be used in single player OR multiplayer. This entry is only observable client-side.</td></tr></table>
+
 **How to Install Custom Costumes on Console:**
 1. Rename your custom costume file(s) according to the naming convention. Tricord configures the game to read up to four custom costumes with the following specific file names:
     * `costume_customA.bch`
@@ -42,6 +44,8 @@ These custom costumes are safe to use online, however, the custom costumes are o
 
 This menu entry is as simple and straightforward as it sounds. Select one of the three Links and change his costume. The change will occur internally immediately, however, you will need to pass through a loading zone (reset the area or enter a new area) in order for the model to change.
 
+<table><tr><td>Can only be used in single player.</td></tr></table>
+
 > [!NOTE]
 > In single player, the game is programmed to reset the two Doppels' costumes to the Hero's Tunic at *every* loading zone. On boot, Tricord overwrites these instructions with no-op instructions. This does not impact casual gameplay, offline or online. However, there is *another* time where Doppels are reset to the Hero's Tunic. This occurs whenever you load into the single player lobby. This can also be disabled using the extra menu entry, `Preserve Doppel costume edits in single player lobby`. Enabling this entry will make it so the game never overwrites the Doppels' costumes. Since this only impacts single player, it is safe to have enabled before playing online.
 
@@ -53,7 +57,9 @@ This menu entry is as simple and straightforward as it sounds. Select one of the
 
 # Cosmetic Costumes
 
-These codes allow you to set a costume model, along with other associated visuals (sword, aura, etc.) to load on your player(s) on your client only. Your real, effective costume is hidden, but still provides you with its usual ability. Online compatibility for these codes is untested.
+These codes allow you to set a costume model, along with other associated visuals (sword, aura, etc.) to load on your player(s) on your client only. Your real, effective costume is hidden, but still provides you with its usual ability.
+
+<table><tr><td>Can be used in single player OR multiplayer. This entry is only observable client-side.</td></tr></table>
 
 With `Set Cosmetic Costume`, you can select a player and select a cosmetic costume for that player. These settings will be saved until reset, or until the game is closed. You can then toggle the cosmetic costumes on and off using the `Enable Cosmetic Costumes` entry.
 
@@ -70,7 +76,9 @@ Additionally, you can manually set a specific sword model for each player, using
 
 # Costume Effects
 
-These menu entries offer toggles for almost every costume ability in the game. All of these codes are incompatible with online play.
+These menu entries offer toggles for almost every costume ability in the game.
+
+<table><tr><td>Can be used in single player OR multiplayer if all players apply the same selection(s) or value(s). This entry is observable across all connected clients.</td></tr></table>
 
 It is important to note that the game handles costume effects in two different ways.
 
@@ -140,9 +148,13 @@ Lastly, there are some costume effects that can be customized in new ways that c
 
 # Costume Randomizers
 
-This menu entry allows you to enable/disable costume randomizers for one or more player Links. While enabled, the randomizer is triggered every time you step onto a Triforce portal to travel to a new stage. This means that you must be playing through levels normally, or at least using the Triforce portals to transition between stages, in order for the randomizer to function. In this transition between stages, each player Link for which the randomizer is enabled, will be randomly generated a new costume, and it will be set accordingly. This means that having the randomizer enabled for multiple players will, in most cases, result in *different* generated costumes for each player.
+This menu entry allows you to enable/disable costume randomizers for one or more player Links.
 
-Costume randomizers are available for both effective and cosmetic costumes. You could active only an effective randomizer, only a cosmetic randomizer, *or* both randomizers at once, and you can make this choice for each player. Ensure to turn on `Enable Cosmetic Costumes` if you would like to randomize cosmetic costumes. Effective costume randomizers are incompatible online. Cosmetic costume randomizers are untested online.
+<table><tr><td>Effective costume randomizers can only be used in single player. Cosmetic costume randomizers can be used in single player OR multiplayer, but changes are only observable client-side.</td></tr></table>
+
+While enabled, the randomizer is triggered every time you step onto a Triforce portal to travel to a new stage. This means that you must be playing through levels normally, or at least using the Triforce portals to transition between stages, in order for the randomizer to function. In this transition between stages, each player Link for which the randomizer is enabled, will be randomly generated a new costume, and it will be set accordingly. This means that having the randomizer enabled for multiple players will, in most cases, result in *different* generated costumes for each player. The loading zone that follows will allow the new models to load in.
+
+Costume randomizers are available for both effective and cosmetic costumes. You could active only an effective randomizer, only a cosmetic randomizer, *or* both randomizers at once, and you can make this choice for each player. Ensure you turn on `Enable Cosmetic Costumes` if you would like to randomize cosmetic costumes.
 
 > [!NOTE]
 > Some unintended behaviour may occur if both an effective and cosmetic randomizer are used at the same time, causing delays in models loaded.
@@ -159,7 +171,7 @@ The Bear Minimum refers to the regular version of the costume, where you take do
 
 Normally, your version of this costume is determined by the number of Hero Points you have; 30 or more Hero Points changes the costume to the upgraded version. However, with this menu entry, you can force the game to load one version or the other. This can be useful for testing a modded version of the costume, without having to edit your Hero Point count.
 
-This is client-side only. It is unsafe to use online if you force a version that conflicts with your Hero Point count.
+<table><tr><td>Can be used in single-player OR multiplayer if all players enable this entry. This entry is observable across all connected clients.</td></tr></table>
 
 **Demonstration:**
 
