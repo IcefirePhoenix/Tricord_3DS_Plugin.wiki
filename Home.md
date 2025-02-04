@@ -2,6 +2,9 @@
 
 This wiki serves as a directory of all of Tricord's features, with full descriptions of their functionality, along with usage instructions and visual demonstrations where necessary. On this home page, you'll find a brief summary of each section and links to the wiki pages containing further details.
 
+> [!IMPORTANT]
+> **The description for each code includes online compatibility, and whether edits are visible on all connected clients or only the one with the code enabled.** If a code is listed as "incompatible" or "unsafe" for online play, it means that there is a risk of a desync error forcing a disconnection when playing online with the code enabled. Button-triggered codes are always unsafe online due to the inability to transmit button inputs to other connected clients. Codes that dynamically edit RAM addresses in real time have varying levels of compatibility online. Codes that run a one-time write on executable addresses when activated are typically safe online as long as everyone enables the code / enters the same values on their end before connecting to each other. Codes that *only* cause a graphical change on the user's client are always safe to use online even without other connected players enabling the same code.
+
 Without further ado, let's begin.
 
 ***
@@ -111,7 +114,7 @@ These codes allow the manipulation of various player status variables, such as w
 
 </details>
 
-## [Gameplay]
+## [Gameplay](https://github.com/IcefirePhoenix/Tricord_3DS_Plugin/wiki/Gameplay)
 These codes allow the manipulation of main game data, such as your health, energy, time remaining (for timed challenges), etc. They also offer a few custom effects, such as editing the ground physics to be a certain kind anywhere (ever wanted to swim in solid ground?) or adding in the ability to jump or fly.
 <details>
 <summary>List of Menu Entries</summary>
