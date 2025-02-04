@@ -1,5 +1,5 @@
 <p align="center">
-<img src="https://u.cubeupload.com/fuwafuwapankeki/LoadingScreenPlayer.png"/>
+<img src="https://github.com/user-attachments/assets/9745e549-d403-461a-9f23-512d650e8788"/>
 </p>
 
 The Player folder is where you will find toggles of various kinds, enabling or disabling common player properties used by the game. It also contains a few other codes that revolve around the player Links.
