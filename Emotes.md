@@ -1,5 +1,5 @@
 <p align="center">
-<img src="https://u.cubeupload.com/fuwafuwapankeki/LoadingScreenEmotes.png"/>
+<img src="https://github.com/user-attachments/assets/ae65b5e9-2daf-4b7d-9b0d-8fbc38049897"/>
 </p>
 
 The Emotes folder is home to all of the emote swappers. These menu entries allow you to adjust which emotes you have access to in online multiplayer, allowing you to use Drablands-exclusive emotes in the lobby, and lobby-exclusive emotes in the Drablands.
@@ -25,7 +25,7 @@ Say goodbye to the exclusivity with these codes!
 
 The codes can also give you access to an unused emote graphic...
 
-![](https://u.cubeupload.com/fuwafuwapankeki/gYawn.png) ![](https://u.cubeupload.com/fuwafuwapankeki/bYawn.png) ![](https://u.cubeupload.com/fuwafuwapankeki/rYawn.png)
+![Green Link yawning](https://github.com/user-attachments/assets/da0dc876-6bdb-4521-8f5c-65367c4106b9) ![Blue Link yawning](https://github.com/user-attachments/assets/008970d3-e17b-4de0-a7c1-421e4a520915) ![Red Link yawning](https://github.com/user-attachments/assets/223d2f7e-7818-40fd-844d-f78bbe5de9ed)
 
 ...and the ability to send a blank emote. These codes are perfectly safe to use online. Other connected clients will even be able to see the unused yawning Link emote image, or a blank emote.
 
