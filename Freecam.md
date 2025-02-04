@@ -10,7 +10,7 @@ Freecam allows the user to manipulate the camera. Change its XYZ position, its a
 
 Freecam, when engaged, locks player movement so you can use all the buttons of the 3DS to manipulate the camera as desired without having to worry about where your character is going. You can then disengage Freecam when you’ve got the camera where you want it, restoring your ability to move while the camera is still locked in place.
 
-Since all this code does is manipulate the camera on your client, it is safe to use online.
+<table><tr><td>Can be used in single player OR multiplayer. This entry is only observable client-side.</td></tr></table>
 
 ***
 
@@ -18,36 +18,36 @@ Since all this code does is manipulate the camera on your client, it is safe to 
 
 **Enabling and Disabling Freecam**
 
-Press L to enable and disable Freecam. It must be enabled for you to use the ABXY, D-pad and Circle Pad camera manipulators. Doing so will also lock your player Link's movement.
+Press <kbd>L</kbd> to enable and disable Freecam. It must be enabled for you to use the ABXY, D-pad and Circle Pad camera manipulators. Doing so will also lock your player Link's movement.
 
 \
 **Locking the Camera**
 
-Press R to lock the camera. This prevents it from moving, even after disabling Freecam and beginning to move your player.
+Press <kbd>R</kbd> to lock the camera. This prevents it from moving, even after disabling Freecam and beginning to move your player.
 
 \
 **Resetting the Camera**
 
-Press L+R to reset the camera. This puts the camera's position at the standard angle above your player's head.
+Press <kbd>L</kbd>+<kbd>R</kbd> to reset the camera. This puts the camera's position at the standard angle above your player's head.
 
 \
 **Horizontal Shifts**
 
-Use the ABXY buttons to shift the camera laterally (i.e. along the XZ-plane). Think of the buttons as directions. A is east, B is south, X is north and Y is west.
+Use the <kbd>A</kbd>, <kbd>B</kbd>, <kbd>X</kbd> and <kbd>Y</kbd> buttons to shift the camera laterally (i.e. along the XZ-plane). Think of the buttons as directions. <kbd>A</kbd> is east, <kbd>B</kbd> is south, <kbd>X</kbd> is north and <kbd>Y</kbd> is west.
 
 [gif]
 
 \
 **Vertical Shifts**
 
-Press D-pad up to raise the camera, and D-pad Down to lower the camera (i.e. up and down along the Y-axis).
+Press <kbd>D-pad Up</kbd> to raise the camera, and <kbd>D-pad Down</kbd> to lower the camera (i.e. up and down along the Y-axis).
 
 [gif]
 
 \
 **Zoom**
 
-Press D-pad Left to zoom in, and D-pad Right to zoom out.
+Press <kbd>D-pad Left</kbd> to zoom in, and <kbd>D-pad Right</kbd> to zoom out.
 
 > [!NOTE]
 > Your zoom type, by default, is **Perspective Zoom.** This zoom type will cause objects to become distorted, stretched out, as you zoom out further and further. You can use the `Swap to Orthographic Zoom` entry to use **Orthographic Zoom** instead, which will *not* stretch objects while you zoom out.
