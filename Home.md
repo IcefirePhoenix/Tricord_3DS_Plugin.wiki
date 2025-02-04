@@ -252,7 +252,7 @@ This code speeds up all of Link's actions and animations, and speeds up a few ot
 <img src="https://i.postimg.cc/0QxVv9GQ/Loading-Screen4.png"/>
 </p>
 
-# CTRPF Functionality & Tricord Settings
+# CTRPF Functionality & [Tricord Settings](https://github.com/IcefirePhoenix/Tricord_3DS_Plugin/wiki/Tricord-Settings)
 As this plugin was built off of CTRPF, it has inherited all of the blank plugin's core features that are not game-specific. Most of these features have been left unchanged, and many tools are designed only for developers to use. However, there are a few features that are added for general quality of life.
 
 First, there is the **Favorites** functionality. While hovering over any menu folder or menu entry, if you click on the [![2ZvSpp9.png](https://iili.io/2ZvSpp9.png)](https://freeimage.host/) star icon on the bottom screen, you will add it to the favorites list, filling in the [![2ZvUTCJ.png](https://iili.io/2ZvUTCJ.png)](https://freeimage.host/) star icon. You can then access your favorites using the corresponding menu found on the bottom screen. This allows you to keep all of your most frequently used cheat codes in one place for easy access.
