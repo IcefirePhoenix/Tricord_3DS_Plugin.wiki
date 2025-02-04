@@ -1,5 +1,5 @@
 <p align="center">
-<img src="https://u.cubeupload.com/fuwafuwapankeki/LoadingScreenItems.png"/>
+<img src="https://github.com/user-attachments/assets/fa4de0e4-63f8-40f3-9df5-4acc114d62f6"/>
 </p>
 
 This folder contains codes pertaining to the game's items: The Bow, Bombs, Water Rod, Boomerang, Fire Gloves, Gust Jar, Gripshot and Hammer.
@@ -15,10 +15,12 @@ Online compatibility is untested, but theoretically would require all three play
 
 [gif]
 
+\
 `Remove current items` will take away your items, making the Y button do nothing.
 
 [gif]
 
+\
 `Freeze current items` will prevent your current items from changing when interacting with an item pedestal or having them removed through warps or cutscenes.
 
 [gif]
