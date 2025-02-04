@@ -3,18 +3,18 @@
 This wiki serves as a directory of all of Tricord's features, with full descriptions of their functionality, along with usage instructions and visual demonstrations where necessary. On this home page, you'll find a brief summary of each section and links to the wiki pages containing further details.
 
 > [!IMPORTANT]
-> **The description for each code includes online compatibility, and whether edits are visible on all connected clients or only the one with the code enabled.** If a code is listed as "incompatible" or "unsafe" for online play, it means that there is a risk of a desync error forcing a disconnection when playing online with the code enabled. Button-triggered codes are always unsafe online due to the inability to transmit button inputs to other connected clients. Codes that dynamically edit RAM addresses in real time have varying levels of compatibility online. Codes that run a one-time write on executable addresses when activated are typically safe online as long as everyone enables the code / enters the same values on their end before connecting to each other. Codes that *only* cause a graphical change on the user's client are always safe to use online even without other connected players enabling the same code. Lastly, it is important to note that opening the plugin menu while connected online will stall the connection and cause a disconnect if the plugin menu is kept open for more than a few seconds.
+> **The description for each code includes online compatibility, and whether edits are visible on all connected clients or only the one with the code enabled.** If a menu entry can only be used in single player, it means that it will cause a desync error forcing a disconnection when playing online with the code enabled. However, even some codes that function online still pose this risk. Lastly, it is important to note that opening the plugin menu while connected online will stall the connection and cause a disconnect if the plugin menu is kept open for more than a few seconds.
 
 Without further ado, let's begin.
 
 ***
 
 <p align="center">
-<img src="https://i.postimg.cc/J7F9sGx9/Loading-Screen1.png"/>
+<img src="https://github.com/user-attachments/assets/20747173-777e-41c5-942a-56d44eb35b62"/>
 </p>
 
 # Organized Codes
-The code collection is found on the top screen of the main menu. Each menu entry comes with a description that can be viewed by clicking the [![blue i](https://iili.io/2Zv8due.png)](https://freeimage.host/) icon on the bottom screen. These descriptions detail whether the menu entry is compatible in multiplayer, what hotkeys are used to activate the code (if applicable), and other important usage notes.
+The code collection is found on the top screen of the main menu. Each menu entry comes with a description that can be viewed by clicking the ![blue i](https://github.com/user-attachments/assets/73dfe7df-dfc6-4fec-8128-58d38fd6267f) icon on the bottom screen. These descriptions detail whether the menu entry is compatible in multiplayer, what hotkeys are used to activate the code (if applicable), and other important usage notes.
 
 The menu entries are grouped into folders for each of the following major categories.
 
@@ -228,7 +228,7 @@ All other codes that don't fit into one of the categories above are in this fold
 ***
 
 <p align="center">
-<img src="https://i.postimg.cc/0yPj73CS/Loading-Screen2.png"/>
+<img src="https://github.com/user-attachments/assets/db44af51-e09c-48b5-b4be-12bf91a90db2"/>
 </p>
 
 # [Freecam](https://github.com/IcefirePhoenix/Tricord_3DS_Plugin/wiki/Freecam)
@@ -237,7 +237,7 @@ A tool that allows you to manipulate the in-game camera's position and angle and
 ***
 
 <p align="center">
-<img src="https://i.postimg.cc/MH9PtgQG/Loading-Screen3.png"/>
+<img src="https://github.com/user-attachments/assets/d56c8521-f724-40f2-a512-d1091a78b916"/>
 </p>
 
 # Game Modes
@@ -249,13 +249,13 @@ This code speeds up all of Link's actions and animations, and speeds up a few ot
 ***
 
 <p align="center">
-<img src="https://i.postimg.cc/0QxVv9GQ/Loading-Screen4.png"/>
+<img src="https://github.com/user-attachments/assets/64e058d7-f2e7-481e-8799-ec936a6cef5e"/>
 </p>
 
 # CTRPF Functionality & [Tricord Settings](https://github.com/IcefirePhoenix/Tricord_3DS_Plugin/wiki/Tricord-Settings)
 As this plugin was built off of CTRPF, it has inherited all of the blank plugin's core features that are not game-specific. Most of these features have been left unchanged, and many tools are designed only for developers to use. However, there are a few features that are added for general quality of life.
 
-First, there is the **Favorites** functionality. While hovering over any menu folder or menu entry, if you click on the [![2ZvSpp9.png](https://iili.io/2ZvSpp9.png)](https://freeimage.host/) star icon on the bottom screen, you will add it to the favorites list, filling in the [![2ZvUTCJ.png](https://iili.io/2ZvUTCJ.png)](https://freeimage.host/) star icon. You can then access your favorites using the corresponding menu found on the bottom screen. This allows you to keep all of your most frequently used cheat codes in one place for easy access.
+First, there is the **Favorites** functionality. While hovering over any menu folder or menu entry, if you click on the ![star](https://github.com/user-attachments/assets/a288bb48-5405-449e-a57d-cc604f429a4f) icon on the bottom screen, you will add it to the favorites list, filling in the ![star](https://github.com/user-attachments/assets/3cb549a9-7abd-4296-b067-aa817e022a5d) icon. You can then access your favorites using the corresponding menu found on the bottom screen. This allows you to keep all of your most frequently used cheat codes in one place for easy access.
 
 Second, there is the **Search** feature, also found on the bottom screen of the main menu. This is not to be confused with a searching tool to help you find menu entries or settings in the plugin. This search tool is for searching addresses in the RAM, and is for developers to use.
 
