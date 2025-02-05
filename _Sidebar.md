@@ -2,6 +2,8 @@
 
 ## [Home](https://github.com/IcefirePhoenix/Tricord_3DS_Plugin/wiki)
 
+***
+
 ## Organized Codes
 
 ### [Costumes](https://github.com/IcefirePhoenix/Tricord_3DS_Plugin/wiki/Costumes)
@@ -22,10 +24,16 @@
 
 ### [Miscellaneous](https://github.com/IcefirePhoenix/Tricord_3DS_Plugin/wiki/Miscellaneous)
 
+***
+
 ## [Freecam](https://github.com/IcefirePhoenix/Tricord_3DS_Plugin/wiki/Freecam)
+
+***
 
 ## Game Modes
 
 ### [Turbo Mode](https://github.com/IcefirePhoenix/Tricord_3DS_Plugin/wiki/Turbo-Mode)
+
+***
 
 ## CTRPF Functionality & [Tricord Settings](https://github.com/IcefirePhoenix/Tricord_3DS_Plugin/wiki/Tricord-Settings)
