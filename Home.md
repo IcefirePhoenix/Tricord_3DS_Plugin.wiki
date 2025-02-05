@@ -176,7 +176,7 @@ This refers to the items you pick up at the beginning of each level and use to s
 
 </details>
 
-## [Rendering]
+## [Rendering](https://github.com/IcefirePhoenix/Tricord_3DS_Plugin/wiki/Rendering)
 These codes focus on elements of the UI or the model scene that can be toggled on or off. For example, the HUD can be hidden to make screenshots look cleaner, or the Cheer Outfit's pom poms can be forced to always be visible despite them usually only being seen in Madame Couture's.
 <details>
 <summary>List of Menu Entries</summary>
