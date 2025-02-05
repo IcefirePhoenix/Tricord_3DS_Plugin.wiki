@@ -196,7 +196,7 @@ These codes focus on elements of the UI or the model scene that can be toggled o
 
 </details>
 
-## [Save Data Editors]
+## [Save Data Editors](https://github.com/IcefirePhoenix/Tricord_3DS_Plugin/wiki/Save-Data-Editors)
 These codes manipulate the save file that is loaded into memory. Save data such as your Link's randomly generated voice can be edited, along with progression data such as your Hero Point count.
 <details>
 <summary>List of Menu Entries</summary>
