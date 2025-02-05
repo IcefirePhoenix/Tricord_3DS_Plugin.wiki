@@ -10,8 +10,6 @@ The BGM & SFX folder contains everything focused on audio, whether that be backg
 
 The lobby ball refers to the purple and gold bouncy ball found in the multiplayer lobby, which has a chance of spawning whenever a player dashes into a wall (or even when crashing into another player, strangely). Keep it in the air with your sword, and it will play a song, which is normally randomly selected between 23 different songs.
 
-This entry allows you to select the song you want the lobby ball to play. This can be nice to have if you have a favorite that you'd like to listen to while waiting for other players to join the lobby.
-
 This code can even be used in the middle of playing a song on the lobby ball, and it will update to the new selection immediately.
 
 <details><summary>Song List</summary>
@@ -42,7 +40,7 @@ This code can even be used in the middle of playing a song on the lobby ball, an
 
 </details>
 
-<table><tr><td>Can be used in single player OR multiplayer. This entry is only observable client-side.</td></tr></table>
+<table><tr><td>Can only be used in single player.</td></tr></table>
 
 [TODO: Test online]
 
