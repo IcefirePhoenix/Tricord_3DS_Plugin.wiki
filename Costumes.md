@@ -154,7 +154,7 @@ This menu entry allows you to enable/disable costume randomizers for one or more
 
 While enabled, the randomizer is triggered every time you step onto a Triforce portal to travel to a new stage. This means that you must be playing through levels normally, or at least using the Triforce portals to transition between stages, in order for the randomizer to function. In this transition between stages, each player Link for which the randomizer is enabled, will be randomly generated a new costume, and it will be set accordingly. This means that having the randomizer enabled for multiple players will, in most cases, result in *different* generated costumes for each player. The loading zone that follows will allow the new models to load in.
 
-Costume randomizers are available for both effective and cosmetic costumes. You could active only an effective randomizer, only a cosmetic randomizer, *or* both randomizers at once, and you can make this choice for each player. Ensure you turn on `Enable Cosmetic Costumes` if you would like to randomize cosmetic costumes.
+Costume randomizers are available for both effective and cosmetic costumes. You could activate only an effective randomizer, only a cosmetic randomizer, *or* both randomizers at once, and you can make this choice for each player. Ensure you turn on `Enable Cosmetic Costumes` if you would like to randomize cosmetic costumes.
 
 > [!NOTE]
 > Some unintended behaviour may occur if both an effective and cosmetic randomizer are used at the same time, causing delays in models loaded.
