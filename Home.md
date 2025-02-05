@@ -232,7 +232,7 @@ These codes focus on audio. BGM volume can be edited here. The BGMs can also be 
 
 </details>
 
-## [Miscellaneous]
+## [Miscellaneous](https://github.com/IcefirePhoenix/Tricord_3DS_Plugin/wiki/Miscellaneous)
 All other codes that don't fit into one of the categories above are in this folder.
 <details>
 <summary>List of Menu Entries</summary>
