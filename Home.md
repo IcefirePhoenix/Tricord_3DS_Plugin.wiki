@@ -119,28 +119,44 @@ These codes allow the manipulation of main game data, such as your health, energ
 <details>
 <summary>List of Menu Entries</summary>
 
-* Instant Warp
+* <details><summary>Instant Warp</summary>
+
   * Warp to any location
   * Warp to any stage in current Drablands level
   * Return to previous warp
   * Reset the current area (trigger via hotkey)
-* Health & Fairies
+
+  </details>
+
+* <details><summary>Health & Fairies</summary>
+
   * Set maximum heart containers
   * Infinite health
   * Infinite fairies
-* Energy
+
+  </details>
+
+* <details><summary>Energy</summary>
+
   * Infinite energy
   * Set maximum energy
   * Set energy consumption multiplier
   * Use large energy gauge graphic
+
+  </details>
+
 * Ground Physics - Player 1 (Green) | Player 2 (Blue) | Player 3 (Red) (3 menu entries)
-* Moon Jump & Flight
+* <details><summary>Moon Jump & Flight</summary>
+
   * Enable Moon Jump
   * Enable Flight
   * Keep uncontrolled players hovering in place
   * Adjust ascent speed
   * Adjust descent speed
   * Adjust lateral speed
+
+  </details>
+
 * Control all players
 * Infinite time
 * Set custom movement speed
@@ -189,13 +205,16 @@ These codes manipulate the save file that is loaded into memory. Save data such 
 * Set Main Voice
 * Set Hero Point count
 * Set Coliseum Win count
-* Street Merchant Codes
+* <details><summary>Street Merchant Codes</summary>
+
   * Force re-stock Street Merchant stall
   * Set 1st material slot
   * Set 2nd material slot
   * Set 3rd material slot
   * Set 4th material slot
   * Set 5th material slot
+
+  </details>
 
 </details>
 
