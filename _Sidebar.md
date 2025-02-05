@@ -1,27 +1,29 @@
-# Organized Codes
+# Table of Contents
 
-## [Costumes](https://github.com/IcefirePhoenix/Tricord_3DS_Plugin/wiki/Costumes)
+## Organized Codes
 
-## [Emotes](https://github.com/IcefirePhoenix/Tricord_3DS_Plugin/wiki/Emotes)
+### [Costumes](https://github.com/IcefirePhoenix/Tricord_3DS_Plugin/wiki/Costumes)
 
-## [Player](https://github.com/IcefirePhoenix/Tricord_3DS_Plugin/wiki/Player)
+### [Emotes](https://github.com/IcefirePhoenix/Tricord_3DS_Plugin/wiki/Emotes)
 
-## [Gameplay](https://github.com/IcefirePhoenix/Tricord_3DS_Plugin/wiki/Gameplay)
+### [Player](https://github.com/IcefirePhoenix/Tricord_3DS_Plugin/wiki/Player)
 
-## [Items](https://github.com/IcefirePhoenix/Tricord_3DS_Plugin/wiki/Items)
+### [Gameplay](https://github.com/IcefirePhoenix/Tricord_3DS_Plugin/wiki/Gameplay)
 
-## [Rendering](https://github.com/IcefirePhoenix/Tricord_3DS_Plugin/wiki/Rendering)
+### [Items](https://github.com/IcefirePhoenix/Tricord_3DS_Plugin/wiki/Items)
 
-## [Save Data Editors](https://github.com/IcefirePhoenix/Tricord_3DS_Plugin/wiki/Save-Data-Editors)
+### [Rendering](https://github.com/IcefirePhoenix/Tricord_3DS_Plugin/wiki/Rendering)
 
-## [BGM & SFX](https://github.com/IcefirePhoenix/Tricord_3DS_Plugin/wiki/BGM-&-SFX)
+### [Save Data Editors](https://github.com/IcefirePhoenix/Tricord_3DS_Plugin/wiki/Save-Data-Editors)
 
-## [Miscellaneous](https://github.com/IcefirePhoenix/Tricord_3DS_Plugin/wiki/Miscellaneous)
+### [BGM & SFX](https://github.com/IcefirePhoenix/Tricord_3DS_Plugin/wiki/BGM-&-SFX)
 
-# [Freecam](https://github.com/IcefirePhoenix/Tricord_3DS_Plugin/wiki/Freecam)
+### [Miscellaneous](https://github.com/IcefirePhoenix/Tricord_3DS_Plugin/wiki/Miscellaneous)
 
-# Game Modes
+## [Freecam](https://github.com/IcefirePhoenix/Tricord_3DS_Plugin/wiki/Freecam)
 
-## [Turbo Mode](https://github.com/IcefirePhoenix/Tricord_3DS_Plugin/wiki/Turbo-Mode)
+## Game Modes
 
-# CTRPF Functionality & [Tricord Settings](https://github.com/IcefirePhoenix/Tricord_3DS_Plugin/wiki/Tricord-Settings)
+### [Turbo Mode](https://github.com/IcefirePhoenix/Tricord_3DS_Plugin/wiki/Turbo-Mode)
+
+## CTRPF Functionality & [Tricord Settings](https://github.com/IcefirePhoenix/Tricord_3DS_Plugin/wiki/Tricord-Settings)
