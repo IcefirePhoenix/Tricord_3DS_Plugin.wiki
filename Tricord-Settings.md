@@ -12,11 +12,11 @@ Some users may experience their AR cheat file being lost in the event of a crash
 
 Tricord automatically creates a new backup of your AR cheat file on each fresh boot of the game, overwriting the existing autosave. This backup can be found under `cheats/TricordBackup/auto/` on the SD card. However, if Tricord detects an empty cheat file, it will not create a backup of it, and instead will alert you that it detected a blank cheat file. It will prompt you to restore from a backup.
 
+[gif]
+
 In Tricord, under Tools > Settings, you can find the options to manually create a new backup of your AR cheat file, which will be stored under `cheats/TricordBackup/manual/`, or to restore a backup.
 
-**Demonstration:**
-
-[video/gif]
+[gif]
 
 ***
 
