@@ -285,7 +285,7 @@ This code may be used to challenge yourself by activating ice everywhere. Or, yo
 
 # Moon Jump & Flight
 
-This subfolder contains configurations for a couple of custom movement options: Moon jumping, and flying. Moon Jump and Flight are *mutually exclusive*, meaning that you cannot have both active at once.
+This subfolder contains configurations for a couple of custom movement options: Moon jumping, and flying. Moon Jump and Flight are *mutually exclusive*, meaning that you cannot have both active at once. Activating either one will disable the <kbd>X</kbd> button camera to ensure the hotkey can be used without distraction.
 
 <table><tr><td>Can only be used in single player.</td></tr></table>
 
