@@ -218,7 +218,7 @@ These codes manipulate the save file that is loaded into memory. Save data such 
 
 </details>
 
-## [BGM & SFX]
+## [BGM & SFX](https://github.com/IcefirePhoenix/Tricord_3DS_Plugin/wiki/BGM-&-SFX)
 These codes focus on audio. BGM volume can be edited here. The BGMs can also be forcefully swapped to normal or 8-bit, where 8-bit BGMs are usually only granted by the Timeless Tunic costume. Other SFX can be found here as well.
 <details>
 <summary>List of Menu Entries</summary>
