@@ -1,5 +1,7 @@
 # Table of Contents
 
+## [Home](https://github.com/IcefirePhoenix/Tricord_3DS_Plugin/wiki)
+
 ## Organized Codes
 
 ### [Costumes](https://github.com/IcefirePhoenix/Tricord_3DS_Plugin/wiki/Costumes)
