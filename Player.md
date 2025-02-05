@@ -14,9 +14,7 @@ Normally, whenever you want to play in single player, you have to sit and wait t
 
 By activating this entry outside of the single player lobby, you can then enter the single player lobby to find that the Doppels have already been activated and are sitting on the Triforce portal waiting for you. All you have to do is step onto the portal yourself when you're ready to set off into the Drablands.
 
-**Demonstration:**
-
-[video/gif]
+[gif]
 
 ***
 
@@ -28,9 +26,7 @@ Note that the functionality is *not* shared among all three players. Each player
 
 <table><tr><td>Can only be used in single player.</td></tr></table>
 
-**Demonstration:**
-
-[video/gif]
+[gif]
 
 ***
 
@@ -42,9 +38,7 @@ This menu entry activates a button combination you can use to instantly teleport
 
 The button combination is <kbd>X</kbd> + <kbd>D-pad Down</kbd>.
 
-**Demonstration:**
-
-[video/gif]
+[gif]
 
 ***
 
@@ -63,9 +57,7 @@ The following properties are available to toggle:
 - **Player invincibility** - The player's invincibility status normally gained for a few seconds after taking damage.
 - **PvP damage** - Normally active in the Coliseum. Determines whether players can harm other players. Note: Some strange behaviour may occur while trying to use items on another player while this effect is toggled.
 
-**Demonstration:**
-
-[videos/gifs]
+[gifs]
 
 ***
 
@@ -75,9 +67,7 @@ This code allows you to adjust the model size of the player Links. It adjusts th
 
 <table><tr><td>Can be used in single-player OR multiplayer if all players apply the same value. This entry is observable across all connected clients.</td></tr></table>
 
+[gif]
+
 > [!WARNING]
 > It is quite possible that changing player sizes will prevent you from being able to solve certain puzzles requiring the Links to be at certain heights. You may end up softlocking yourself. If this happens online: Break totem formation, have every player stand still and reset their model size quickly. Ensure the reset is finished on each player's client before anyone moves/acts again, to minimize the risk of a desync.
-
-**Demonstration:**
-
-[video/gif]
