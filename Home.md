@@ -1,4 +1,8 @@
-**Welcome to the Tricord Wiki!**
+<p align="center">
+<img src="https://github.com/user-attachments/assets/22007ae1-ee7c-4038-a249-c5cbf524240f" width="750" height="315"/>
+</p>
+
+**Welcome to the ![TricordIconTiny](https://github.com/user-attachments/assets/c7ceebae-f447-4e34-b082-db3184780409) Tricord Wiki!**
 
 This wiki serves as a directory of all of Tricord's features, with full descriptions of their functionality, along with usage instructions and visual demonstrations where necessary. On this home page, you'll find a brief summary of each section and links to the wiki pages containing further details.
 
