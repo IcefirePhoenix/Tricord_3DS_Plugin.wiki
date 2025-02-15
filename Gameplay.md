@@ -214,7 +214,9 @@ These codes manipulate your health and fairy count.
 [gif]
 
 \
-`Infinite health` is a simple code that constantly sets your current health to match your maximum health value, ensuring you never die and that your sword beams always work, too.
+`Infinite health` is a simple code that constantly sets your current health to match your maximum health value, ensuring you never die* and that your sword beams always work, too.
+
+*You can only die while this code is active if your max health is 1 heart container, and you take damage.
 
 <table><tr><td>Can be used in single player OR multiplayer if all players enable this entry. This entry is observable across all connected clients.</td></tr></table>
 
