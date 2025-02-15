@@ -204,7 +204,7 @@ After making your selection and closing the plugin menu, the game will immediate
 
 These codes manipulate your health and fairy count.
 
-`Set maximum heart containers` will edit the base heart container max to the value you desire, within the game's limitations of the integer size (allowing up to 63 hearts) and graphic display (allowing up to 18 visible hearts). Selecting more than 18 hearts may result in graphical glitches. Using this entry **overrides** effects from costumes (Jack of Hearts, Queen of Hearts, Lady's Ensemble, Bear Minimum/Maximum), as well as the "Fewer Heart Containers!" challenge.
+`Set maximum heart containers` will edit your heart container max to the value you desire, within the game's limitations of the integer size (allowing up to 63 hearts) and graphic display (allowing up to 18 visible hearts). Selecting more than 18 hearts may result in graphical glitches. Using this entry **overrides** effects from costumes (Jack of Hearts, Queen of Hearts, Lady's Ensemble, Bear Minimum/Maximum), as well as the "Fewer Heart Containers!" challenge.
 
 <table><tr><td>Can be used in single player OR multiplayer if all players apply the same value. This entry is observable across all connected clients.</td></tr></table>
 
