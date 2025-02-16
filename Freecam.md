@@ -6,9 +6,11 @@
 
 [![Freecam YouTube Video](https://img.youtube.com/vi/cGjGwb8Mr8o/0.jpg)](https://www.youtube.com/watch?v=cGjGwb8Mr8o)
 
-Freecam allows the user to manipulate the camera. Change its XYZ position, its angle, and its zoom. Either perspective zoom or orthographic zoom can be manipulated.
+Freecam allows the user to manipulate the camera. Change its XYZ position, its angle, and its zoom. Either orthographic zoom or perspective zoom can be manipulated.
 
 Freecam, when engaged, locks player movement so you can use all the buttons of the 3DS to manipulate the camera as desired without having to worry about where your character is going. You can then disengage Freecam when you’ve got the camera where you want it, restoring your ability to move while the camera is still locked in place.
+
+Activating Freecam will disable the <kbd>X</kbd> button camera to avoid conflicts with the hotkeys.
 
 <table><tr><td>Can be used in single player OR multiplayer. This entry is only observable client-side.</td></tr></table>
 
@@ -18,17 +20,17 @@ Freecam, when engaged, locks player movement so you can use all the buttons of t
 
 **Enabling and Disabling Freecam**
 
-Press <kbd>L</kbd> to enable and disable Freecam. It must be enabled for you to use the ABXY, D-pad and Circle Pad camera manipulators. Doing so will also lock your player Link's movement.
+Press <kbd>L</kbd> to engage and disengage Freecam. It must be enabled for you to use the ABXY, D-pad and Circle Pad camera manipulators. Doing so will also lock your player Link's movement.
 
 \
-**Locking the Camera**
+**Locking the Camera / Re-attaching it to the Player**
 
-Press <kbd>R</kbd> to lock the camera. This prevents it from moving, even after disabling Freecam and beginning to move your player.
+While Freecam is disengaged, press <kbd>Start</kbd> to toggle whether the camera is locked in place or actively following the player Link you're controlling. Note that by default, if you just moved the camera around and then disengaged Freecam, the camera will already be locked in place, and pressing <kbd>Start</kbd> will then re-attach it to the player.
 
 \
 **Resetting the Camera**
 
-Press <kbd>L</kbd>+<kbd>R</kbd> to reset the camera. This puts the camera's position at the standard angle above your player's head.
+Press <kbd>R</kbd> to reset the camera. This puts the camera at the standard position & angle above your player's head. This can be used both while Freecam is engaged or disengaged.
 
 \
 **Horizontal Shifts**
@@ -50,17 +52,16 @@ Press <kbd>D-pad Up</kbd> to raise the camera, and <kbd>D-pad Down</kbd> to lowe
 Press <kbd>D-pad Left</kbd> to zoom in, and <kbd>D-pad Right</kbd> to zoom out.
 
 > [!NOTE]
-> Your zoom type, by default, is **Perspective Zoom.** This zoom type will cause objects to become distorted, stretched out, as you zoom out further and further. You can use the `Swap to Orthographic Zoom` entry to use **Orthographic Zoom** instead, which will *not* stretch objects while you zoom out.
+> Your zoom type, by default, is **Orthographic Zoom.** This zoom type will *not* cause objects to become distorted. You can use the `Swap to Perspective Zoom` entry to use **Perspective Zoom** instead, which *will* distort/stretch objects if you zoom out an extreme amount.
 
 [gifs to compare perspective vs orthographic zoom]
 
 \
-**Rotation**
+**Rotation / Orbiting**
 
-Use the Circle Pad to rotate the camera. Think of it like pointing the Circle Pad in the direction that you want the camera to move around Link (assuming it is focused on Link).
+Use the Circle Pad to rotate the camera. Think of it like pointing the Circle Pad in the direction that you want the camera to orbit around Link (assuming it is focused on Link). The camera can be rotated vertically strictly between an angle where it is facing directly forward, and an angle where it faces directly top-down. The camera can be rotated horizontally all the way around, but note that a lot of terrain/objects are not textured/rendered from behind, as the player was never meant to see terrain from such an angle.
 
-> [!NOTE]
-> Rotating the camera far enough to tip it upside down will cause the camera to flip back upright. This will invert the up/down controls.
+Freecam will automatically factor in a movement rotation compensation to your inputs, so that no matter which new direction the camera is pointing, your movement input will always naturally match up from Circle Pad to screen.
 
 [gif]
 
