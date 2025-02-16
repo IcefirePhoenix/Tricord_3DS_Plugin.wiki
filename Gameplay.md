@@ -287,7 +287,9 @@ This code may be used to challenge yourself by activating ice everywhere. Or, yo
 
 # Moon Jump & Flight
 
-This subfolder contains configurations for a couple of custom movement options: Moon jumping, and flying. Moon Jump and Flight are *mutually exclusive*, meaning that you cannot have both active at once. Activating either one will disable the <kbd>X</kbd> button camera to ensure the hotkey can be used without distraction.
+This subfolder contains configurations for a couple of custom movement options: Moon jumping, and flying. This can be used for level exploration and more! However, do note that you won't be able to act (with your sword, items, etc.) while airborne.
+
+Moon Jump and Flight are *mutually exclusive*, meaning that you cannot have both active at once. Activating either one will disable the <kbd>X</kbd> button camera to ensure the hotkey can be used without distraction.
 
 <table><tr><td>Can only be used in single player.</td></tr></table>
 
@@ -295,10 +297,10 @@ With `Enable Moon Jump`, you can press <kbd>X</kbd> to make your currently contr
 
 With `Enable Flight`, you can press <kbd>X</kbd> to ascend like with Moon Jump, but releasing the button will hold you in place in the air. You must descend manually with <kbd>B</kbd>.
 
-> [!WARNING]
-> Avoid holding <kbd>B</kbd> during teleportation sequences to prevent crashes.
+With both codes, the Circle Pad can be used to move Link laterally while airborne with full 360 degree movement.
 
-With both codes, the Circle Pad can be used to move Link laterally, albeit in only 8 directions due to controller input limitations within the plugin.
+> [!NOTE]
+> Using the Circle Pad while stepping onto a Triforce Gateway to warp to the next stage, may cause unintended behaviour. It is advised not to touch the controls while using these portals to progress.
 
 [gifs]
 
