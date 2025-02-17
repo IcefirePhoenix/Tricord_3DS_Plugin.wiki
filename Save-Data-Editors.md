@@ -70,10 +70,14 @@ These codes will affect the Street Merchant's stall. You can `Force re-stock Str
 
 # Level Completion Editor
 
-This menu entry allows you to edit your level completion, including every level and every challenge, as well as Den of Trials. You can edit both single player and multiplayer completion.
+This menu entry allows you to edit your level completion, including every level and every challenge. You can edit both single player and multiplayer completion.
 
-[TODO: Is this implemented yet?]
+Currently, the progression through the Den of Trials cannot be edited, but this functionality is planned for the future. [TODO]
 
 <table><tr><td>Can be used in single player OR multiplayer. This entry is observable across all connected clients.</td></tr></table>
+
+To use this entry, you first select one of the eight worlds. Next, select your game mode: Single player, multiplayer, or both at once. Then, on the bottom screen, you will be able to check or uncheck boxes corresponding to the levels and associated challenges. This interface is designed to match the level completion boards found in the multiplayer or single player lobby.
+
+[picture showing the interface with labels]
 
 [gif]
