@@ -6,7 +6,23 @@ The Miscellaneous folder holds a small collection of codes that don't quite fit 
 
 ***
 
+# Button Spammer
+
+This entry allows you to configure a button spammer with customizable keys to spam and spamming speed.
+
+Use `Enable button spam` to activate the button spammer. Hold down the desired button(s), and your input will be manipulated such that it spams the button(s) instead.
+
+`Set custom timer interval` will adjust the speed at which a button is spammed. The button will be pressed every X ms. This means that larger values slow down the rate (by increasing the amount of time between subsequent presses). Your options are 10 ms (fastest), 50 ms, 100 ms, and 150 ms (slowest).
+
+`Set button spammer keys` will allow you to choose which buttons on your controller you want to be spammable, and which will remain unaffected by the button spammer code. [TODO: Check which keys work and which don't / bug fix]
+
+[TODO: Check online compatibility]
+
+[gif]
+
 # Photo Bro's Camera Codes
+
+[TODO: Revise / match with plugin subfolder name]
 
 This refers to the 'camera' you can use to take photos in the Drablands by pressing <kbd>X</kbd>. Normally, these photos are saved to an album holding up to 100 photos, and were used for Miiverse functionality in the Miiverse Gallery building found in Hytopia.
 
