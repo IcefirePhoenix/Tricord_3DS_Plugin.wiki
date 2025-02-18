@@ -52,9 +52,9 @@ Only two items do not have strafing speeds: Bombs, and the Boomerang. This leave
 
 These codes allow you to set the items wielded by the Shadow Links in the fourth stage of the Baneful Zone. Challenge yourself by going up against Shadow Links with a custom item set selected by you! Or maybe you just want to observe their behaviour with a certain item...
 
-The first entry is `Disable Shadow Link item usage`, which causes Shadow Links to only attack with their sword and never use items. This overrides selections made with the other entries. It must be used *before* entering Baneful Zone Stage 4.
+The first entry is `Disable Shadow Link item usage`, which causes Shadow Links to only attack with their sword and never use items. This overrides selections made with the other entries (however, activating other entries will automatically disable this entry). It must be used *before* entering Baneful Zone Stage 4.
 
-`Set Shadow Link item` allows you to customize the items used by each Shadow Link. Among the rest of the item choices, you can also choose to randomize the items used *each time the Shadow Link attacks with an item.* This entry can only be used after spawning into Baneful Zone Stage 4, in order for the plugin to be able to manipulate the Shadow Links' data after initialization. The stage must be reset before changes are observed.
+`Set Shadow Link item` allows you to customize the items used by each Shadow Link. Among the eight item choices, you can also choose to randomize the items used *each time the Shadow Link attacks with an item.* This entry can only be used after spawning into Baneful Zone Stage 4, in order for the plugin to be able to manipulate the Shadow Links' data after initialization. The stage must be reset before changes are observed.
 
 Lastly, you can `Reset Shadow Link items` to revert custom selections made with `Set Shadow Link item`. The Shadow Links will be generated a new random set of three non-repeating items. Like the above entry, this can only be used after spawning into Baneful Zone Stage 4.
 
