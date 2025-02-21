@@ -137,16 +137,348 @@ For each level, you can further select the desired stage.
 
   </details>
 
-For each stage, you can further select the desired challenge.
+For each stage, you can further select the desired challenge. Challenges available vary by level; only challenges naturally found in the chosen level can be activated with this code.
 
-- <details><summary>Challenges</summary>
+<details><summary>Full breakdown of challenges in every level</summary>
 
-  - No challenge
-  - Challenge 1
-  - Challenge 2
-  - Challenge 3
+<table><thead>
+  <tr>
+    <th>Area</th>
+    <th>Level</th>
+    <th>Challenges</th>
+  </tr></thead>
+<tbody>
+  <tr>
+    <td rowspan="12">Woodlands</td>
+    <td rowspan="3">Deku Forest</td>
+    <td>Fewer Heart Containers!</td>
+  </tr>
+  <tr>
+    <td>Clear within the time limit!</td>
+  </tr>
+  <tr>
+    <td>Guard the orb!</td>
+  </tr>
+  <tr>
+    <td rowspan="3">Buzz Blob Cave</td>
+    <td>Pop all balloons!</td>
+  </tr>
+  <tr>
+    <td>Clear within the time limit!</td>
+  </tr>
+  <tr>
+    <td>Clear using only Bombs!</td>
+  </tr>
+  <tr>
+    <td rowspan="3">Moblin Base</td>
+    <td>Pop all balloons!</td>
+  </tr>
+  <tr>
+    <td>Defeat all foes sans sword!</td>
+  </tr>
+  <tr>
+    <td>Transport the orb quickly!</td>
+  </tr>
+  <tr>
+    <td rowspan="3">Forest Temple</td>
+    <td>Adventure in the dark!</td>
+  </tr>
+  <tr>
+    <td>Clear within the time limit!</td>
+  </tr>
+  <tr>
+    <td>Fewer Heart Containers!</td>
+  </tr>
+  <tr>
+    <td rowspan="12">Riverside</td>
+    <td rowspan="3">Secret Fortress</td>
+    <td>Pop all balloons!</td>
+  </tr>
+  <tr>
+    <td>Clear with halved energy!</td>
+  </tr>
+  <tr>
+    <td>Evade the Wallmaster!</td>
+  </tr>
+  <tr>
+    <td rowspan="3">Abyss of Agony</td>
+    <td>Halved attack and defense!</td>
+  </tr>
+  <tr>
+    <td>Guard the orb!</td>
+  </tr>
+  <tr>
+    <td>Clear within the time limit!</td>
+  </tr>
+  <tr>
+    <td rowspan="3">Cove of Transition</td>
+    <td>Halved attack and defense!</td>
+  </tr>
+  <tr>
+    <td>Evade the Wallmaster!</td>
+  </tr>
+  <tr>
+    <td>Clear within the time limit!</td>
+  </tr>
+  <tr>
+    <td rowspan="3">Water Temple</td>
+    <td>Fewer Heart Containers!</td>
+  </tr>
+  <tr>
+    <td>Clear with halved energy!</td>
+  </tr>
+  <tr>
+    <td>Transport the orb quickly!</td>
+  </tr>
+  <tr>
+    <td rowspan="12">Volcano</td>
+    <td rowspan="3">Blazing Trail</td>
+    <td>Pop all balloons!</td>
+  </tr>
+  <tr>
+    <td>Evade the Wallmaster!</td>
+  </tr>
+  <tr>
+    <td>Transport the orb quickly!</td>
+  </tr>
+  <tr>
+    <td rowspan="3">Hinox Mine</td>
+    <td>Clear within the time limit!</td>
+  </tr>
+  <tr>
+    <td>Pop all balloons!</td>
+  </tr>
+  <tr>
+    <td>Don't pop any balloons!</td>
+  </tr>
+  <tr>
+    <td rowspan="3">Den of Flames</td>
+    <td>Fewer Heart Containers!</td>
+  </tr>
+  <tr>
+    <td>Avoid the volcanic rocks!</td>
+  </tr>
+  <tr>
+    <td>Clear within the time limit!</td>
+  </tr>
+  <tr>
+    <td rowspan="3">Fire Temple</td>
+    <td>Clear within the time limit!</td>
+  </tr>
+  <tr>
+    <td>Evade the Wallmaster!</td>
+  </tr>
+  <tr>
+    <td>Only Bombs—no swords!</td>
+  </tr>
+  <tr>
+    <td rowspan="12">Ice Cavern</td>
+    <td rowspan="3">Frozen Plateau</td>
+    <td>Don't get hit by snowballs!</td>
+  </tr>
+  <tr>
+    <td>Pop all balloons!</td>
+  </tr>
+  <tr>
+    <td>Guard the orb!</td>
+  </tr>
+  <tr>
+    <td rowspan="3">Snowball Ravine</td>
+    <td>Adventure in the dark!</td>
+  </tr>
+  <tr>
+    <td>Fewer Heart Containers!</td>
+  </tr>
+  <tr>
+    <td>Transport the orb quickly!</td>
+  </tr>
+  <tr>
+    <td rowspan="3">Silver Shrine</td>
+    <td>Win without using a sword!</td>
+  </tr>
+  <tr>
+    <td>Halved attack and defense!</td>
+  </tr>
+  <tr>
+    <td>Evade the Wallmaster!</td>
+  </tr>
+  <tr>
+    <td rowspan="3">Ice Temple</td>
+    <td>Fewer Heart Containers!</td>
+  </tr>
+  <tr>
+    <td>Don't get hit by snowballs!</td>
+  </tr>
+  <tr>
+    <td>Transport the orb quickly!</td>
+  </tr>
+  <tr>
+    <td rowspan="12">Fortress</td>
+    <td rowspan="3">Sealed Gateway</td>
+    <td>Don't drop the pot!</td>
+  </tr>
+  <tr>
+    <td>Evade the Wallmaster!</td>
+  </tr>
+  <tr>
+    <td>Halved attack and defense!</td>
+  </tr>
+  <tr>
+    <td rowspan="3">Bomb Storage</td>
+    <td>Win without using a sword!</td>
+  </tr>
+  <tr>
+    <td>Transport the orb quickly!</td>
+  </tr>
+  <tr>
+    <td>Don't fall at all!</td>
+  </tr>
+  <tr>
+    <td rowspan="3">Training Ground</td>
+    <td>Clear within the time limit!</td>
+  </tr>
+  <tr>
+    <td>Halved attack and defense!</td>
+  </tr>
+  <tr>
+    <td>Don't drop the pot!</td>
+  </tr>
+  <tr>
+    <td rowspan="3">The Lady's Lair</td>
+    <td>Evade the Wallmaster!</td>
+  </tr>
+  <tr>
+    <td>Fewer Heart Containers!</td>
+  </tr>
+  <tr>
+    <td>Only Bombs—no swords!</td>
+  </tr>
+  <tr>
+    <td rowspan="12">The Dunes</td>
+    <td rowspan="3">Infinity Dunes</td>
+    <td>Adventure in the dark!</td>
+  </tr>
+  <tr>
+    <td>Guard the orb!</td>
+  </tr>
+  <tr>
+    <td>Fewer Heart Containers!</td>
+  </tr>
+  <tr>
+    <td rowspan="3">Stone Corridors</td>
+    <td>Clear within the time limit!</td>
+  </tr>
+  <tr>
+    <td>Evade the Wallmaster!</td>
+  </tr>
+  <tr>
+    <td>Don't fall at all!</td>
+  </tr>
+  <tr>
+    <td rowspan="3">Gibdo Mausoleum</td>
+    <td>Clear within the time limit!</td>
+  </tr>
+  <tr>
+    <td>Avoid falling and quicksand!</td>
+  </tr>
+  <tr>
+    <td>Only Bombs—no swords!</td>
+  </tr>
+  <tr>
+    <td rowspan="3">Desert Temple</td>
+    <td>Fewer Heart Containers!</td>
+  </tr>
+  <tr>
+    <td>Don't pop any balloons!</td>
+  </tr>
+  <tr>
+    <td>Clear within the time limit!</td>
+  </tr>
+  <tr>
+    <td rowspan="12">The Ruins</td>
+    <td rowspan="3">Illusory Mansion</td>
+    <td>Fewer Heart Containers!</td>
+  </tr>
+  <tr>
+    <td>Don't fall at all!</td>
+  </tr>
+  <tr>
+    <td>Clear within the time limit!</td>
+  </tr>
+  <tr>
+    <td rowspan="3">Palace Noir</td>
+    <td>Pop all balloons!</td>
+  </tr>
+  <tr>
+    <td>Halved attack and defense!</td>
+  </tr>
+  <tr>
+    <td>Transport the orb quickly!</td>
+  </tr>
+  <tr>
+    <td rowspan="3">Lone Labyrinth</td>
+    <td>Don't drop the pot!</td>
+  </tr>
+  <tr>
+    <td>Guard the orb!</td>
+  </tr>
+  <tr>
+    <td>Adventure in the dark!</td>
+  </tr>
+  <tr>
+    <td rowspan="3">Grim Temple</td>
+    <td>Fewer Heart Containers!</td>
+  </tr>
+  <tr>
+    <td>Don't fall at all!</td>
+  </tr>
+  <tr>
+    <td>Clear within the time limit!</td>
+  </tr>
+  <tr>
+    <td rowspan="12">Sky Realm</td>
+    <td rowspan="3">Floating Garden</td>
+    <td>Win without using a sword!</td>
+  </tr>
+  <tr>
+    <td>Evade the Wallmaster!</td>
+  </tr>
+  <tr>
+    <td>Don't fall at all!</td>
+  </tr>
+  <tr>
+    <td rowspan="3">Deception Castle</td>
+    <td>Clear within the time limit!</td>
+  </tr>
+  <tr>
+    <td>Don't fall at all!</td>
+  </tr>
+  <tr>
+    <td>Don't pop any balloons!</td>
+  </tr>
+  <tr>
+    <td rowspan="3">Dragon Citadel</td>
+    <td>Avoid the volcanic rocks!</td>
+  </tr>
+  <tr>
+    <td>Halved attack and defense!</td>
+  </tr>
+  <tr>
+    <td>Don't fall at all!</td>
+  </tr>
+  <tr>
+    <td rowspan="3">Sky Temple</td>
+    <td>Clear within the time limit!</td>
+  </tr>
+  <tr>
+    <td>Clear without any items!</td>
+  </tr>
+  <tr>
+    <td>Fewer Heart Containers!</td>
+  </tr>
+</tbody></table>
 
-  </details>
+</details>
 
 </details>
 
@@ -179,7 +511,10 @@ For the above eight DoT zones, you can further select the desired stage.
 After making your selection and closing the plugin menu, the game will immediately enter a warp sequence, taking you to the new location, at a default spawn point.
 
 > [!NOTE]
-> The game does not initialize Player 2 and Player 3 as Doppels until you enter the single player lobby. When it is your first warp since booting the game, you will be asked whether you'd like your Doppels to be initialized with Hero's Tunics. If you decline, and warp into the Drablands straight from Hytopia without initializing the Doppels, they will spawn in wearing the Bear Minimum costume.
+> The game does not initialize Player 2 and Player 3 as Doppels until you enter the single player lobby. When it is your first warp since booting the game, you will be asked whether you'd like your Doppels to be initialized with Hero's Tunics. If you decline, and warp into the Drablands straight from Hytopia without initializing the Doppels, they will spawn in wearing the Bear Minimum costume. You may want to select "No" if you have already given the Doppels different costumes, however.
+
+> [!WARNING]
+> Attempting to change the active challenge, and reloading the current stage or warping to a different stage of the same level, may not produce expected behaviour. It is generally required to travel to an entirely new level/area first, in order to observe changes in the active challenge. This includes disabling challenges altogether.
 
 [gif]
 
@@ -235,7 +570,7 @@ These codes manipulate your health and fairy count.
 
 Energy refers to the energy gauge, also known as the magic meter. It fuels your items, as well as your ability to boost while swimming. 
 
-`Infinite energy` constantly sets your current energy to the max, letting you spam items as much as you'd like. [TODO: Ensure edits apply to all player gauges to support multiplayer compatibility.]
+`Infinite energy` constantly sets your current energy to the max, letting you spam items as much as you'd like.
 
 <table><tr><td>Can be used in single player OR multiplayer if all players enable this entry. This entry is observable across all connected clients.</td></tr></table>
 
@@ -261,6 +596,33 @@ Energy refers to the energy gauge, also known as the magic meter. It fuels your 
 <table><tr><td>Can be used in single player OR multiplayer. This entry is only observable client-side.</td></tr></table>
 
 [gif]
+
+***
+
+# Enemies
+
+These codes can manipulate health data belonging to the currently spawned enemies, when the hotkeys are pressed. These two entries are *mutually exclusive,* meaning only one of them can be active at once.
+
+<table><tr><td>Can only be used in single player.</td></tr></table>
+
+`Insta-kill all spawned enemies` will set each spawned enemy's health to zero, defeating them instantly. The hotkeys are <kbd>L</kbd>+<kbd>B</kbd>.
+
+`Make all spawned enemies invincible` will set each spawned enemy's health to the maximum possible value. They can still be struck by attacks and take damage, but their health would take decades to reach zero from plain attacks, so they're effectively invincible. The hotkeys are <kbd>R</kbd>+<kbd>B</kbd>.
+
+> [!CAUTION]
+> Using either of these codes on certain enemies may cause crashes.
+
+## Known Issues
+
+### Enemy Insta-kill
+
+- Shadow Links
+
+### Enemy Invincibility
+
+- Blobs from Buzz Blob Cave Stage 2
+
+[TODO: Verify above, search for more problematic enemies, try to fix crashes]
 
 ***
 
