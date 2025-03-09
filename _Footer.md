@@ -10,4 +10,4 @@ If you come across a consistent crash, be sure to upload the crash log.
 
 ### Contact
 
-For inquiries and assistance, please contact Wintenix on Discord @wintenix, via the [TFH Modding Discord server](http://tiny.cc/TFHmodding). You may also join this server for an alternate means of submitting bug reports, to see updates on the Tricord plugin, and to chat with the TFH modding community.
+For inquiries and assistance, please contact Wintenix on Discord @wintenix, via the [TFH Modding Discord server](https://tinyurl.com/TFHmodding). You may also join this server for an alternate means of submitting bug reports, to see updates on the Tricord plugin, and to chat with the TFH modding community.
