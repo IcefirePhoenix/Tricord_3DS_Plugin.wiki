@@ -6,8 +6,8 @@ Submit a bug report by opening an Issue on the repository with the following det
 - Description of the issue
 - Exact steps to replicate the issue
 
-If you come across a consistent crash, be sure to upload an image of the crash screen / upload the crash log.
+If you come across a consistent crash, be sure to upload the crash log.
 
 ### Contact
 
-For inquiries and assistance, please contact Wintenix on Discord @wintenix, via the [TFH Modding Discord server](https://discord.gg/P6csr4jc5U). You may also join this server to see updates on the Tricord plugin and chat with the TFH modding community.
+For inquiries and assistance, please contact Wintenix on Discord @wintenix, via the [TFH Modding Discord server](http://tiny.cc/TFHmodding). You may also join this server for an alternate means of submitting bug reports, to see updates on the Tricord plugin, and to chat with the TFH modding community.
