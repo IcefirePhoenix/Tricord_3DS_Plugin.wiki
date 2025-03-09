@@ -38,3 +38,13 @@ This code is compatible online as long as everyone in the group enables the code
 
 > [!WARNING]
 > Spawning too many sword beams at once can easily cause crashes online. It is recommended not to have more than one player with a sword beam costume at a time.
+
+Lastly, it should be noted that Turbo Mode will write some edits to the executable that may override changes from other entries. This includes:
+- `Costume/Costume Effects/Bonus Effects/Cheetah Costume - Set speed mult.`
+- `Costume/Costume Effects/Bonus Effects/Toggle sword beam cooldown`
+- `Gameplay/Set custom movement speed`
+- `Gameplay/Energy/Set maximum energy`
+- `Gameplay/Energy/Set energy consumption multiplier`
+- [TODO] `Gameplay/Energy/Set energy consumption by item/action`
+- `Items/Player Items/Set strafing speed`
+- `Miscellaneous/Force instant text boxes`
