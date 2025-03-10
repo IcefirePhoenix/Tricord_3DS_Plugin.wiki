@@ -1,6 +1,7 @@
 ### Are any of these codes not working as expected?
 
 Submit a bug report by opening an Issue on the repository with the following details:
+- Your Tri Force Heroes region
 - Your Tricord version
 - Your hardware model and CFW version, *or* your Citra emulator build
 - Description of the issue
