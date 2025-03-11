@@ -6,7 +6,9 @@ This folder contains codes pertaining to the game's items: The Bow, Bombs, Water
 
 ***
 
-# Current Items
+# Player Items
+
+## Current Items
 
 There are three menu entries related to your current items. These codes are designed to be used while exploring / testing in single player.
 Online compatibility would require all three players to add/remove the same items for each player on their end, ensuring all edits are synced before pressing <kbd>Y</kbd> again. This would also have to be done fast enough before the network connection is lost from having the plugin menu open for too long.
@@ -36,7 +38,7 @@ Online compatibility would require all three players to add/remove the same item
 
 ***
 
-# Set Strafing Speeds
+## Set Strafing Speeds
 
 This code lets you edit the strafing speeds for each individual item. The strafing speed refers to the speed that you walk while prepping the item; i.e. while holding <kbd>Y</kbd>, before releasing to fire the item. Normally, this strafing speed is slower than your usual walking speed. With this entry, you can make this speed as fast or slow as you want!
 
