@@ -13,7 +13,7 @@ This menu entry is as simple and straightforward as it sounds. Select one of the
 <table><tr><td>Can only be used in single player.</td></tr></table>
 
 > [!NOTE]
-> In single player, the game is programmed to reset the two Doppels' costumes to the Hero's Tunic for two independent conditions. First, they are reset at *every* loading zone while in the Drablands. This can be bypassed by enabling an entry found in the [Tricord Settings](https://github.com/IcefirePhoenix/Tricord_3DS_Plugin/wiki/Tricord-Settings) page: `Enable QoL patches`. Second, they are reset upon loading into the single player lobby. This can also be disabled using the extra menu entry found in this very folder, `Prevent Doppel Costume resets`. These two entries are separated since having only the QoL patch enabled has no impact on casual gameplay, offline or online. However, enabling `Prevent Doppel Costume resets` *can* impact casual gameplay.
+> In single player, the game is programmed to reset the two Doppels' costumes to the Hero's Tunic for two independent conditions. First, they are reset at *every* loading zone while in the Drablands. This can be bypassed by enabling an entry found in the Tricord Settings page: [Enable QoL patches](https://github.com/IcefirePhoenix/Tricord_3DS_Plugin/wiki/Tricord-Settings#enable-qol-patches). Second, they are reset upon loading into the single player lobby. This can also be disabled using the extra menu entry found in this very folder, `Prevent Doppel Costume resets`. These two entries are separated since having only the QoL patch enabled has no impact on casual gameplay, offline or online. However, enabling `Prevent Doppel Costume resets` *can* impact casual gameplay.
 
 **Demonstration:**
 
