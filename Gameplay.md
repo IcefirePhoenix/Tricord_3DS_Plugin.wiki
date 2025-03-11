@@ -706,16 +706,18 @@ This code sets the amount of time left in a timed challenge to a very high numbe
 
 # Set Custom Movement Speed
 
-This menu entry lets you change the player Link's general movement speed multiplier. Make him fast or slow, whatever you like! [TODO: Just enter a number you'd like Link's speed to be multiplied by.]
+This menu entry lets you change the player Link's general movement speed multiplier. Make him fast or slow, whatever you like! This entry will stack with edits made to the [item strafing speeds](https://github.com/IcefirePhoenix/Tricord_3DS_Plugin/wiki/Items#set-strafing-speeds), but will not stack with edits made to the [Cheetah speed multiplier](https://github.com/IcefirePhoenix/Tricord_3DS_Plugin/wiki/Costumes#costume-effects).
 
 <table><tr><td>Can be used in single-player OR multiplayer if all players apply the same value. This entry is observable across all connected clients.</td></tr></table>
 
 In total, this code affects:
 - Walking
-- [TODO] Strafing while charging a spin attack
-- [TODO] Strafing while prepping an item
-- [TODO] Dashing
-- [TODO] Swimming
-- [TODO] Swim boosting
+- Strafing while charging a spin attack
+- Strafing while prepping an item
+
+This code currently does not affect:
+- Dashing
+- Swimming
+- Swim boosting
 
 [gif]
