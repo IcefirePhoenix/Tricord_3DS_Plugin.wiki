@@ -6,40 +6,6 @@ The Costumes folder has all kinds of codes for manipulating Link's costume model
 
 ***
 
-# Custom Costumes
-
-Tricord is able to manage custom costumes you have installed to your game. You may find custom costumes / character models as part of a mod from Gamebanana, for instance, or perhaps you have created a custom costume yourself! Note that these costumes will not have any ability like other costumes do, they are just for cosmetic purposes.
-
-<table><tr><td>Can be used in single player OR multiplayer. This entry is only observable client-side.</td></tr></table>
-
-**How to Install Custom Costumes on Console:**
-1. Rename your custom costume file(s) according to the naming convention. Tricord configures the game to read up to four custom costumes with the following specific file names:
-    * `costume_customA.bch`
-    * `costume_customB.bch`
-    * `costume_customC.bch`
-    * `costume_customD.bch`
-2. Place the .bch file(s) under `luma/titles/<Title ID>/romfs/Common/Costume/` on your SD card. The title ID depends on your region of Tri Force Heroes:
-    * 0004000000176F00 - North America
-    * 0004000000177000 - Europe / Australia
-    * 0004000000176E00 - Japan
-3. In the Luma configuration menu, ensure "Enable game patching" is checked on.
-
-**How to Install Custom Costumes on Citra:**
-1. Rename your custom costume file(s) according to the naming convention (read step 1 for consoles).
-2. Right-click on Tri Force Heroes and select "Open Mods Location". In the window that opens, place the .bch file(s) under `romfs/Common/Costume/`, creating missing folders as needed.
-
-Using the `Open Custom Costume Slots` menu entry, you can configure one of the game's four unused DLC costume slots to use your custom costume. (Alternatively, you can duplicate one of the game's original costumes into a custom slot.) After doing so, you can access the costume in the dressing room in Madame Couture's.
-
-The North American, European and Japanese versions of Tri Force Heroes also all come with an unused .bch file, the Great Fairy Costume. Tricord allows you to restore this costume with the `Restore Great Fairy Costume` entry, putting it into Custom Costume Slot A.
-
-These custom costumes are safe to use online, however, the custom costumes are only visible on your client. Other connected clients will see the custom costumes as unnamed costumes using the Hero's Tunic model.
-
-**Demonstration:**
-
-[video/gif]
-
-***
-
 # Change Player Costume
 
 This menu entry is as simple and straightforward as it sounds. Select one of the three Links and change his costume. The change will occur internally immediately, however, you will need to pass through a loading zone (reset the area or enter a new area) in order for the model to change.
@@ -47,7 +13,7 @@ This menu entry is as simple and straightforward as it sounds. Select one of the
 <table><tr><td>Can only be used in single player.</td></tr></table>
 
 > [!NOTE]
-> In single player, the game is programmed to reset the two Doppels' costumes to the Hero's Tunic at *every* loading zone. On boot, Tricord overwrites these instructions with no-op instructions. This does not impact casual gameplay, offline or online. However, there is *another* time where Doppels are reset to the Hero's Tunic. This occurs whenever you load into the single player lobby. This can also be disabled using the extra menu entry, `Preserve Doppel costume edits in single player lobby`. Enabling this entry will make it so the game never overwrites the Doppels' costumes.
+> In single player, the game is programmed to reset the two Doppels' costumes to the Hero's Tunic for two independent conditions. First, they are reset at *every* loading zone while in the Drablands. This can be bypassed by enabling an entry found in the [Tricord Settings](https://github.com/IcefirePhoenix/Tricord_3DS_Plugin/wiki/Tricord-Settings) page: `Enable QoL Patch`. Second, they are reset upon loading into the single player lobby. This can also be disabled using the extra menu entry found in this very folder, `Prevent Doppel Costume resets`. These two entries are separated since having only the QoL patch enabled has no impact on casual gameplay, offline or online. However, enabling `Prevent Doppel Costume resets` *can* impact casual gameplay.
 
 **Demonstration:**
 
@@ -152,12 +118,11 @@ This menu entry allows you to enable/disable costume randomizers for one or more
 
 <table><tr><td>Effective costume randomizers can only be used in single player. Cosmetic costume randomizers can be used in single player OR multiplayer, but changes are only observable client-side.</td></tr></table>
 
-While enabled, the randomizer is triggered every time you step onto a Triforce portal to travel to a new stage. This means that you must be playing through levels normally, or at least using the Triforce portals to transition between stages, in order for the randomizer to function. In this transition between stages, each player Link for which the randomizer is enabled, will be randomly generated a new costume, and it will be set accordingly. This means that having the randomizer enabled for multiple players will, in most cases, result in *different* generated costumes for each player. The loading zone that follows will allow the new models to load in.
+While enabled, the randomizer is triggered every loading zone. During the loading zone, each player Link for which the randomizer is enabled, will be randomly generated a new costume, and it will be set accordingly. This means that having the randomizer enabled for multiple players will, in most cases, result in *different* generated costumes for each player.
 
 Costume randomizers are available for both effective and cosmetic costumes. You could activate only an effective randomizer, only a cosmetic randomizer, *or* both randomizers at once, and you can make this choice for each player. Ensure you turn on `Enable Cosmetic Costumes` if you would like to randomize cosmetic costumes.
 
-> [!NOTE]
-> Some unintended behaviour may occur if both an effective and cosmetic randomizer are used at the same time, causing delays in models loaded.
+`Preserve costumes upon defeat` will modify the logic so that the randomizer does not trigger when you lose all your hearts / lose a fairy in the Drablands and need to retry the stage. Enable this entry if you would rather commit to a certain set of randomized costumes on a per-stage basis. Keep this disabled if you like having a new set of costumes to retry the stage with.
 
 **Demonstration:**
 
@@ -171,7 +136,42 @@ The Bear Minimum refers to the regular version of the costume, where you take do
 
 Normally, your version of this costume is determined by the number of Hero Points you have; 30 or more Hero Points changes the costume to the upgraded version. However, with this menu entry, you can force the game to load one version or the other. This can be useful for testing a modded version of the costume, without having to edit your Hero Point count.
 
-<table><tr><td>Can be used in single-player OR multiplayer if all players enable this entry. This entry is observable across all connected clients.</td></tr></table>
+<table><tr><td>Can be used in single player OR multiplayer if all players enable this entry. This entry is observable across all connected clients.</td></tr></table>
+
+**Demonstration:**
+
+[video/gif]
+
+
+***
+
+# Custom Costumes
+
+Tricord is able to manage custom costumes you have installed to your game. You may find custom costumes / character models as part of a mod from Gamebanana, for instance, or perhaps you have created a custom costume yourself! Note that these costumes will not have any ability like other costumes do, they are just for cosmetic purposes.
+
+<table><tr><td>Can be used in single player OR multiplayer. This entry is only observable client-side.</td></tr></table>
+
+**How to Install Custom Costumes on Console:**
+1. Rename your custom costume file(s) according to the naming convention. Tricord configures the game to read up to four custom costumes with the following specific file names:
+    * `costume_customA.bch`
+    * `costume_customB.bch`
+    * `costume_customC.bch`
+    * `costume_customD.bch`
+2. Place the .bch file(s) under `luma/titles/<Title ID>/romfs/Common/Costume/` on your SD card. The title ID depends on your region of Tri Force Heroes:
+    * 0004000000176F00 - North America
+    * 0004000000177000 - Europe / Australia
+    * 0004000000176E00 - Japan
+3. In the Luma configuration menu, ensure "Enable game patching" is checked on.
+
+**How to Install Custom Costumes on Citra:**
+1. Rename your custom costume file(s) according to the naming convention (read step 1 for consoles).
+2. Right-click on Tri Force Heroes and select "Open Mods Location". In the window that opens, place the .bch file(s) under `romfs/Common/Costume/`, creating missing folders as needed.
+
+Using the `Open Custom Costume Slots` menu entry, you can configure one of the game's four unused DLC costume slots to use your custom costume. (Alternatively, you can duplicate one of the game's original costumes into a custom slot.) After doing so, you can access the costume in the dressing room in Madame Couture's.
+
+The North American, European and Japanese versions of Tri Force Heroes also all come with an unused .bch file, the Great Fairy Costume. Tricord allows you to restore this costume with the `Restore Great Fairy Costume` entry, putting it into Custom Costume Slot A.
+
+These custom costumes are safe to use online, however, the custom costumes are only visible on your client. Other connected clients will see the custom costumes as unnamed costumes using the Hero's Tunic model.
 
 **Demonstration:**
 
