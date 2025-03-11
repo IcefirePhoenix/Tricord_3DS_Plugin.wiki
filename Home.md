@@ -287,11 +287,11 @@ Third, there is the **Action Replay** menu. Import Action Replay cheat codes fro
 Lastly, there is the **Tools** menu. In here, you can find:
 * (For developers) **Hex Editor** - Edit values in RAM.
 * (For developers) **Gateway RAM Dumper** - Dump the contents of the RAM to a file for later inspection.
-* **Screenshots** - Configure capturing the top screen, bottom screen, or both, with the chosen button combination.
+* **Screenshot Options** - Configure capturing the top screen, bottom screen, or both, with the chosen button combination.
 * **Miscellaneous** - A few options to display FPS, a touchscreen cursor, and more.
-* **Settings** - For configuring Tricord preferences and more.
+* **Tricord Settings** - For configuring Tricord preferences and more.
 
-The **Settings** menu also contains some options that are added functionality in Tricord. For more details, please visit the [Tricord Settings wiki page](https://github.com/IcefirePhoenix/Tricord_3DS_Plugin/wiki/Tricord-Settings).
+The **Tricord Settings** menu contains some options that improve your experience with the plugin and with Tri Force Heroes. For more details, please visit the [Tricord Settings wiki page](https://github.com/IcefirePhoenix/Tricord_3DS_Plugin/wiki/Tricord-Settings).
 
 ***
 
