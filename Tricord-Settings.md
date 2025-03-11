@@ -2,21 +2,46 @@
 <img src="https://github.com/user-attachments/assets/dc8d78bd-e47a-4eda-a270-474320a2df9b">
 </p>
 
-This page covers some settings added to Tricord that are not present in the CTRPF blank template. These settings improve quality of life for the plugin itself, and in the future, may also include other settings that improve your experience with Tri Force Heroes.
+This page covers all options found under Tricord Settings, some of which are directly from the CTRPF blank template, or are modified. Remaining options here are added with Tricord. These settings improve quality of life for the plugin itself, or improve your experience with Tri Force Heroes. **All changes made here persist between reboots.**
 
 ***
 
-# Action Replay Cheat File Backup System
+# Change Tricord menu hotkeys
 
-Some users may experience their AR cheat file being lost in the event of a crash. This risk is particularly high if the console crashes while the cheat file is being saved. For this reason, it is highly recommended to wait for the file to be saved before unpausing the game / taking any risky actions immediately after closing the plugin menu. Look for the ![blue floppy disk](https://github.com/user-attachments/assets/f597cb0d-afa6-4e4a-88ca-503c22682ca1) icon, located in the upper left corner of the top screen after closing the plugin menu. This indicates that the plugin is working in the background to save plugin/cheat data and activate cheats. Once it disappears, all saving succeeded.
+This allows you to edit the button(s) used to open and close the Tricord plugin menu. By default, this hotkey is Select.
 
-Tricord automatically creates a new backup of your AR cheat file on each fresh boot of the game, overwriting the existing autosave. This backup can be found under `cheats/TricordBackup/auto/` on the SD card. However, if Tricord detects an empty cheat file, it will not create a backup of it, and instead will alert you that it detected a blank cheat file. It will prompt you to restore from a backup.
+***
+
+# Set backlight (Experimental)
+
+An experimental tool to adjust your 3DS console's backlight. As the name suggests, it is an experimental feature. This feature is directly from CTRPF, unmodified.
+
+***
+
+# Enable QoL patches
+
+This entry bundles all TFH-specific quality of life patches. This entry is enabled by default upon installing Tricord for the first time, but it can be manually disabled.
+
+> [!CAUTION]
+> This entry is enabled by default for a reason. It ensures online compatibility with other Tricord users. Disabling this entry can and will cause online compatibility problems.
+
+Currently, this entry includes the following patches:
+
+## Pretendo Online Region-Free Patch
+
+While the Pretendo servers already allow region-free matchmaking, there are known desync issues on levels where you encounter a cutscene with Lady Maud. These desyncs are caused by mismatched dialogue timings between different regions/languages. This patch syncs the timings back up, preventing disconnections.
+
+Credit goes to Dimitri (dimitripilot3) for creating the [original .msbt patch files](https://gamebanana.com/wips/87180) this code is based on.
+
+## Disable 5-degree Rotation Offset
+
+The game normally offsets all movement input by 5 degrees counter-clockwise. This is especially noticeable on Citra when using the keyboard to control Link's movement. This patch will disable this offset, allowing your inputs to perfectly match the direction Link moves.
 
 [gif]
 
-In Tricord, under Tools > Settings, you can find the options to manually create a new backup of your AR cheat file, which will be stored under `cheats/TricordBackup/manual/`, or to restore a backup.
+## Disable Doppel Costume Resets Between Stages
 
-[gif]
+The game normally resets the two Doppels' costumes to the Hero's Tunic at every loading zone while in the Drablands. This patch will disable this forced reset. This has no impact on casual gameplay, offline or online. However, the benefit is that you can freely edit the Doppels' costumes using `Costumes/Change Player Costume` without them changing back to the Hero's Tunic at the next loading zone in the Drablands. Note that the costumes will still reset upon loading into the single player lobby, unless you also enable `Costumes/Prevent Doppel Costume resets`. For more information, see the [Costumes](https://github.com/IcefirePhoenix/Tricord_3DS_Plugin/wiki/Costumes#change-player-costume) page.
 
 ***
 
@@ -51,3 +76,27 @@ In essence, anything that opens a keyboard on the touchscreen or pops up a syste
 However, these crashes may be prevented by toggling `Disable HID Memory Allocation` on. When you do toggle it on, you must restart your console for the changes to take effect. It makes the plugin use the game HID memory allocation instead, preventing the overlap that causes the crash.
 
 Do note that this toggle may have its own limitations. It has not been extensively tested.
+
+***
+
+# Automatically re-enable currently active cheats on launch
+
+If this setting is enabled, upon closing the game, any cheats left on will be saved to the settings. These cheats will be re-enabled the next time the plugin launches. This can be useful if there are certain codes you would like to have turned on whenever you play the game.
+
+Two notes:
+- This only applies to **checkbox** entries. Gearbox entries are unaffected by this.
+- This does not apply to Action Replay cheat codes. It only applies to the plugin's code collection.
+
+***
+
+# Action Replay Cheat File Backup System
+
+Some users may experience their AR cheat file being lost in the event of a crash. This risk is particularly high if the console crashes while the cheat file is being saved. For this reason, it is highly recommended to wait for the file to be saved before unpausing the game / taking any risky actions immediately after closing the plugin menu. Look for the ![blue floppy disk](https://github.com/user-attachments/assets/f597cb0d-afa6-4e4a-88ca-503c22682ca1) icon, located in the upper left corner of the top screen after closing the plugin menu. This indicates that the plugin is working in the background to save plugin/cheat data and activate cheats. Once it disappears, all saving succeeded.
+
+Tricord automatically creates a new backup of your AR cheat file on each fresh boot of the game, overwriting the existing autosave. This backup can be found under `cheats/TricordBackup/auto/` on the SD card. However, if Tricord detects an empty cheat file, it will not create a backup of it, and instead will alert you that it detected a blank cheat file. It will prompt you to restore from a backup.
+
+[gif]
+
+In Tricord Settings, you can find the options to manually create a new backup of your AR cheat file, which will be stored under `cheats/TricordBackup/manual/`, or to restore a backup.
+
+[gif]
