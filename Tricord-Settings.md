@@ -8,7 +8,7 @@ This page covers all options found under Tricord Settings, some of which are dir
 
 # Change Tricord menu hotkeys
 
-This allows you to edit the button(s) used to open and close the Tricord plugin menu. By default, this hotkey is Select.
+This allows you to edit the button(s) used to open and close the Tricord plugin menu. By default, this hotkey is <kbd>Select</kbd>.
 
 ***
 
@@ -75,7 +75,22 @@ In essence, anything that opens a keyboard on the touchscreen or pops up a syste
 
 However, these crashes may be prevented by toggling `Disable HID Memory Allocation` on. When you do toggle it on, you must restart your console for the changes to take effect. It makes the plugin use the game HID memory allocation instead, preventing the overlap that causes the crash.
 
-Do note that this toggle may have its own limitations. It has not been extensively tested.
+Do note that this toggle may have its own limitations. It has not been extensively tested. An alternate solution would be to disable or uninstall wumiibo, or whatever other process that is using the HID handle.
+
+***
+
+# Disable on-screen notification messages
+
+Enabling this will hide all notification messages that appear on the top screen when using certain entries' hotkeys. This includes but is not limited to:
+- Freecam
+- Photo viewer toggle
+- Position save/load
+
+Removing these distractions can be handy if you're already familiar with the entry and don't need constant reminders that the buttons you're pressing are being registered. Additionally, it is known that displaying these messages on Citra will reduce the resolution temporarily.
+
+If you find yourself struggling to use these entries with the notifications disabled, you can easily turn them back on here.
+
+[gif]
 
 ***
 
