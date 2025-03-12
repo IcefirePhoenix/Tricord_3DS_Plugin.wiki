@@ -7,7 +7,12 @@
 This wiki serves as a directory of all of Tricord's features, with full descriptions of their functionality, along with usage instructions and visual demonstrations where necessary. On this home page, you'll find a brief summary of each section and links to the wiki pages containing further details.
 
 > [!IMPORTANT]
-> **The description for each code includes online compatibility, and whether edits are visible on all connected clients or only the one with the code enabled.** If a menu entry can only be used in single player, it means one of two things: Either the code only has an impact on single player, or, it will cause a desync error forcing a disconnection when playing online with the code enabled. However, even some codes that function online still pose this risk. Lastly, it is important to note that opening the plugin menu while connected online will stall the connection and cause a disconnect if the plugin menu is kept open for more than a few seconds.
+> **Please keep in mind the following notes.**
+
+- **Each menu entry comes with a description** that can be viewed by clicking the ![blue i](https://github.com/user-attachments/assets/73dfe7df-dfc6-4fec-8128-58d38fd6267f) icon on the bottom screen. These descriptions detail whether the menu entry is compatible in multiplayer, whether edits are observable client-side only or across all connected clients, what hotkeys are used to activate the code (if applicable), and other important usage notes.
+  - If a menu entry can only be used in single player, it means one of two things: Either the code only has an impact on single player, or, it will cause a desync error forcing a disconnection when playing online with the code enabled. However, even some codes that function online still pose this risk.
+  - In addition, opening the plugin menu while connected online will stall the connection and cause a disconnect if the plugin menu is kept open for more than a few seconds.
+- **Each entry that is activated by hotkeys allows you to edit the hotkeys.** You can do this using the ![Game Controller](https://github.com/user-attachments/assets/b95f1ab9-4b8e-4073-8273-10be1a002d9f) button that will appear on the bottom screen. However, in this wiki, all entries with hotkeys will be detailed using their *default* hotkeys.
 
 Without further ado, let's begin.
 
@@ -18,9 +23,7 @@ Without further ado, let's begin.
 </p>
 
 # Organized Codes
-The code collection is found on the top screen of the main menu. Each menu entry comes with a description that can be viewed by clicking the ![blue i](https://github.com/user-attachments/assets/73dfe7df-dfc6-4fec-8128-58d38fd6267f) icon on the bottom screen. These descriptions detail whether the menu entry is compatible in multiplayer, what hotkeys are used to activate the code (if applicable), and other important usage notes.
-
-The menu entries are grouped into folders for each of the following major categories.
+The code collection is found on the top screen of the main menu. The menu entries are grouped into folders for each of the following major categories.
 
 ## [Costumes](https://github.com/IcefirePhoenix/Tricord_3DS_Plugin/wiki/Costumes)
 These codes focus on manipulating the player Links' current costume model and/or abilities associated with costumes. You can easily swap between costumes whenever you want, add in any custom costume models you may have installed to your game, or even restore the unused Great Fairy costume. We also have costume randomizers you can use to spice things up!
