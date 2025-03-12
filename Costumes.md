@@ -136,7 +136,7 @@ The Bear Minimum refers to the regular version of the costume, where you take do
 
 Normally, your version of this costume is determined by the number of Hero Points you have; 30 or more Hero Points changes the costume to the upgraded version. However, with this menu entry, you can force the game to load one version or the other. This can be useful for testing a modded version of the costume, without having to edit your Hero Point count.
 
-<table><tr><td>Can be used in single player OR multiplayer if all players enable this entry. This entry is observable across all connected clients.</td></tr></table>
+<table><tr><td>Can be used in single player OR multiplayer if all players apply the same selection. This entry is observable across all connected clients.</td></tr></table>
 
 **Demonstration:**
 
