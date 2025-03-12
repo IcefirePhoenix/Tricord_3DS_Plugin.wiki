@@ -508,7 +508,9 @@ For the above eight DoT zones, you can further select the desired stage.
 
 </details>
 
-After making your selection and closing the plugin menu, the game will immediately enter a warp sequence, taking you to the new location, at a default spawn point.
+After making your selection and closing the plugin menu, the game will immediately enter a warp sequence, taking you to the new location.
+
+The exact spawn position in the new location is generally a default set of spawn points, and in the Drablands this typically puts each player in a different spot closeby (or distant in levels like Buzz Blob Cave). However, on occasion, this code may position all three players onto the same spawn point. The cause of this behaviour is unknown.
 
 > [!NOTE]
 > The game does not initialize Player 2 and Player 3 as Doppels until you enter the single player lobby. When it is your first warp since booting the game, you will be asked whether you'd like your Doppels to be initialized with Hero's Tunics. If you decline, and warp into the Drablands straight from Hytopia without initializing the Doppels, they will spawn in wearing the Bear Minimum costume. You may want to select "No" if you have already given the Doppels different costumes, however.
@@ -519,7 +521,7 @@ After making your selection and closing the plugin menu, the game will immediate
 [gif]
 
 \
-`Warp to any stage in current Drablands level` provides an identical warping effect to the first menu entry, however, it is simpler to use when all you want to do is travel between stages of the same level. Instead of navigating through `Warp to any location`'s deep lists, you can immediately pick your desired stage and warp there. This code will not work if you are not in a Drablands level that has stages.
+`Warp to any stage in current Drablands level` provides an identical warping effect to the first menu entry, however, it is simpler to use when all you want to do is travel between stages of the same level. Instead of navigating through `Warp to any location`'s deep lists, you can immediately pick your desired stage and warp there. This code will not work if you are not in a Drablands level that has multiple stages.
 
 [gif]
 
