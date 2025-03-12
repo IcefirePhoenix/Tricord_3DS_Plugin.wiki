@@ -54,7 +54,7 @@ The following properties are available to toggle:
 - **Player spawn** - Whether the player is spawned into the stage or not. An unspawned player cannot be seen, controlled, nor interacted with. Note: Some strange behaviour may occur when despawning players that are part of a totem.
 - **Jinxed model** - The player's dark model used when cursed by a dark enemy from the Den of Trials. The sword and items can still be used, but the energy gauge will not refill on its own.
 - **Player visibility** - Whether the player is visible or invisible. Invisible players can still be controlled and interacted with as normal.
-- **Player invincibility** - The player's invincibility status normally gained for a few seconds after taking damage.
+- **Player invincibility** - Whether the player can take damage from touching / being attacked by enemies. Allows players to pass straight through enemies unharmed.
 - **PvP damage** - Normally active in the Coliseum. Determines whether players can harm other players. Note: Some strange behaviour may occur while trying to use items on another player while this effect is toggled.
 
 [gifs]
