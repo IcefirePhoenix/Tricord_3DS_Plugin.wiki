@@ -588,7 +588,14 @@ Energy refers to the energy gauge, also known as the magic meter. It fuels your 
 \
 `Set energy consumption multiplier` allows you to change the rate at which items and swim boosting consumes energy. By editing this and maximum energy, it is possible to create an illusion of a "faster energy recovery rate", which is accomplished by having less maximum energy and a lowered energy consumption rate, while the recovery rate remains the same and the bar is stretched to fill in the whole gauge. This is the implementation used in Turbo Mode, for instance.
 
-<table><tr><td>Can be used in single-player OR multiplayer if all players apply the same value. This entry is observable across all connected clients.</td></tr></table>
+<table><tr><td>Can be used in single player OR multiplayer if all players apply the same value. This entry is observable across all connected clients.</td></tr></table>
+
+[gif]
+
+\
+`Set energy consumption by item / action` allows you to change the individual energy cost of each item, or swim boosting. This offers more flexibility than the entry directly above, if you want to take the time to tweak each item/action's cost value.
+
+<table><tr><td>Can be used in single player OR multiplayer if all players apply the same value(s). This entry is observable across all connected clients.</td></tr></table>
 
 [gif]
 
@@ -632,7 +639,7 @@ These codes can manipulate health data belonging to the currently spawned enemie
 
 This subfolder contains one menu entry for each player Link, allowing you to change what type of ground he is currently interacting with.
 
-<table><tr><td>Can be used in single-player OR multiplayer if all players apply the same selection(s). This entry is observable across all connected clients.</td></tr></table>
+<table><tr><td>Can be used in single player OR multiplayer if all players apply the same selection(s). This entry is observable across all connected clients.</td></tr></table>
 
 Your options are the following:
 - **Reset** - Stops editing the ground physics.
@@ -700,7 +707,7 @@ Alternatively, you could use this code to challenge yourself. Controlling everyo
 
 This code sets the amount of time left in a timed challenge to a very high number, ensuring you will never run out of time. This can be handy if you want to explore or test things in a timed challenge (perhaps you'd like to scope out all the hourglass spawn locations...) and don't want to run out of time while doing so.
 
-<table><tr><td>Can be used in single-player OR multiplayer if all players enable this entry. This entry is observable across all connected clients.</td></tr></table>
+<table><tr><td>Can be used in single player OR multiplayer if all players enable this entry. This entry is observable across all connected clients.</td></tr></table>
 
 [gif]
 
@@ -710,7 +717,7 @@ This code sets the amount of time left in a timed challenge to a very high numbe
 
 This menu entry lets you change the player Link's general movement speed multiplier. Make him fast or slow, whatever you like! This entry will stack with edits made to the [item strafing speeds](https://github.com/IcefirePhoenix/Tricord_3DS_Plugin/wiki/Items#set-strafing-speeds), but will not stack with edits made to the [Cheetah speed multiplier](https://github.com/IcefirePhoenix/Tricord_3DS_Plugin/wiki/Costumes#costume-effects).
 
-<table><tr><td>Can be used in single-player OR multiplayer if all players apply the same value. This entry is observable across all connected clients.</td></tr></table>
+<table><tr><td>Can be used in single player OR multiplayer if all players apply the same value. This entry is observable across all connected clients.</td></tr></table>
 
 In total, this code affects:
 - Walking
