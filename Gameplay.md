@@ -695,7 +695,7 @@ This menu entry allows you to control all three player Links at once.
 
 When you activate this, all players will shift to have the appearance and properties of Doppels. They will have a Doppel mask, and the idle stance of a Doppel. Enemies will ignore them and cannot harm them. Using the Doppel Panels on the bottom screen will only change which Doppel the camera is focused on. When you disable the code, control will be restored to Player 1 (Green).
 
-This code can be used for some neat single player screenshot potential if combined with Freecam, the HUD toggle, and the [TODO] Doppel Mask visibility toggle.
+This code can be used for some neat single player screenshot potential if combined with [Freecam](https://github.com/IcefirePhoenix/Tricord_3DS_Plugin/wiki/Freecam), the [HUD toggle](https://github.com/IcefirePhoenix/Tricord_3DS_Plugin/wiki/Rendering#hide-hud), and the [Doppel Mask visibility toggle](https://github.com/IcefirePhoenix/Tricord_3DS_Plugin/wiki/Rendering#hide-doppel-masks).
 
 Alternatively, you could use this code to challenge yourself. Controlling everyone at once is harder than you think. It's difficult enough to form a full totem when the button for picking someone up is the same for throwing them!
 
