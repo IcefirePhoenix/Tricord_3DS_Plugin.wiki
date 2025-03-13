@@ -20,9 +20,7 @@ Use `Enable button spam` to activate the button spammer. Hold down the desired b
 
 [gif]
 
-# Photo Bro's Camera Codes
-
-[TODO: Revise / match with plugin subfolder name]
+# Screenshots - Photo Bro's Camera
 
 This refers to the 'camera' you can use to take photos in the Drablands by pressing <kbd>X</kbd>. Normally, these photos are saved to an album holding up to 100 photos, and were used for Miiverse functionality in the Miiverse Gallery building found in Hytopia.
 
