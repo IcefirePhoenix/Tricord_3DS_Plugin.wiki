@@ -526,12 +526,12 @@ The exact spawn position in the new location is generally a default set of spawn
 [gif]
 
 \
-`Return to previous warp` will store the location you selected in your most recent warp, allowing you to travel back there at will without having to navigate any location lists.
+`Return to last warp` will store the location you selected in your most recent warp, allowing you to travel back there at will without having to navigate any location lists.
 
 [gif]
 
 \
-`Reset the current area (trigger via hotkey)` allows you to activate a warp sequence that re-warps you into the same location you are already in, effectively reloading/resetting the area. This is triggered with <kbd>L</kbd>+<kbd>R</kbd>. This code can be useful when testing things in a particular stage that can only be done once before needing to reload it.
+`Reset the current area via hotkey` allows you to activate a warp sequence that re-warps you into the same location you are already in, effectively reloading/resetting the area. This is triggered with <kbd>L</kbd>+<kbd>R</kbd>. This code can be useful when testing things in a particular stage that can only be done once before needing to reload it.
 
 [gif]
 
