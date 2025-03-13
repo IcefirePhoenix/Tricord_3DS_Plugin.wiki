@@ -45,6 +45,6 @@ Lastly, it should be noted that Turbo Mode will write some edits to the executab
 - `Gameplay/Set custom movement speed`
 - `Gameplay/Energy/Set maximum energy`
 - `Gameplay/Energy/Set energy consumption multiplier`
-- [TODO] `Gameplay/Energy/Set energy consumption by item/action`
+- `Gameplay/Energy/Set energy consumption by item / action`
 - `Items/Player Items/Set strafing speed`
 - `Miscellaneous/Force instant text boxes`
