@@ -109,7 +109,7 @@ This code will disable the rendering of fog in stages. Fog makes distant objects
 
 [gif]
 
-## Force Visibility of a Costume Aura
+## Force Costume Aura Visibility
 
 This entry can be used to force one of the three existing costume auras to be visible on all players. Only one aura can be enabled at a time. The options are:
 * Bear Maximum - Colorful sparkles
