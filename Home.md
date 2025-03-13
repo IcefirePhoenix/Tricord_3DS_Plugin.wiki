@@ -236,12 +236,6 @@ These codes focus on elements of the UI or the model scene that can be toggled o
 
 * <details><summary>Textures</summary>
 
-  * <details><summary>Facial Expressions</summary>
-
-    * TODO
-
-    </details>
-
   * Swap Link textures
   * Force visibility of Cheer Outfit pom poms
   * Hide Doppel masks
