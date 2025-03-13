@@ -58,17 +58,7 @@ Your number of Coliseum Wins is tracked and can be checked by talking to the NPC
 
 ***
 
-# Street Merchant Codes
-
-These codes will affect the Street Merchant's stall. You can `Force re-stock Street Merchant stall` to generate a new set of materials, as if a day had passed. You can also individually set each of the 5 material slots. Note that slot 1 and slot 5 are only available if SpotPass is enabled. Requires a loading zone to load the new materials in.
-
-<table><tr><td>Can only be used in single player.</td></tr></table>
-
-[gif + screenshot of the stall showing each slot and its corresponding number]
-
-***
-
-# Level Completion Editor
+# Edit Level Completion
 
 This menu entry allows you to edit your level completion, including every level and every challenge. You can edit both single player and multiplayer completion.
 
@@ -81,3 +71,13 @@ To use this entry, you first select one of the eight worlds. Next, select your g
 [picture showing the interface with labels]
 
 [gif]
+
+***
+
+# Street Merchant Codes
+
+These codes will affect the Street Merchant's stall. You can `Force re-stock Street Merchant stall` to generate a new set of materials, as if a day had passed. You can also individually set each of the 5 material slots. Note that slot 1 and slot 5 are only available if SpotPass is enabled. Requires a loading zone to load the new materials in.
+
+<table><tr><td>Can only be used in single player.</td></tr></table>
+
+[gif + screenshot of the stall showing each slot and its corresponding number]
