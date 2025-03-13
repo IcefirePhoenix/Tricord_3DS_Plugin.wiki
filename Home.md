@@ -30,14 +30,17 @@ These codes focus on manipulating the player Links' current costume model and/or
 <details>
 <summary>List of Menu Entries</summary>
 
-* Open Custom Costume Slots
-* Restore Great Fairy Costume
 * Change Player Costume
-* Preserve Doppel costume edits in single player lobby
-* Enable Cosmetic Costumes
-* Set Cosmetic Costume
-* Set Custom Sword Model(s)
-* Costume Effects
+* Prevent Doppel Costume resets
+* <details><summary>Cosmetic Costumes</summary>
+
+  * Enable Cosmetic Costumes
+  * Set Cosmetic Costume
+  * Set custom sword model(s)
+
+  </details>
+* <details><summary>Costume Effects</summary>
+
   * <details><summary>Costume Effects - Player 1 (Green) | Player 2 (Blue) | Player 3 (Red) (3 subfolders)</summary>
 
 	* Apply costume effects
@@ -54,7 +57,6 @@ These codes focus on manipulating the player Links' current costume model and/or
 	* Dapper Spinner - 3x(B) to spin attack
 	* Ninja Gi - Instant triple damage dash
 	* Spin Attack Attire - Great Spin Attack
-	* Sword Master Suit - Big sword beam
 
     </details>
   * <details><summary>All-Player Costume Effects</summary>
@@ -87,8 +89,17 @@ These codes focus on manipulating the player Links' current costume model and/or
 	* Toggle sword beam cooldown
 
     </details>
-* Costume Randomizers
+
+  </details>
+* <details><summary>Costume Randomizers</summary>
+
+  * Toggle Costume Randomizers
+  * Preserve costumes upon defeat
+
+  </details>
 * Force Bear Minimum / Maximum
+* Open Custom Costume Slots
+* Restore Great Fairy Costume
 
 </details>
 
@@ -109,7 +120,7 @@ These codes allow the manipulation of various player status variables, such as w
 
 * Bypass Doppel Master dialogue cutscene
 * Enable position save/load touchscreen toggle
-* Bring Doppels to your position (with hotkey)
+* Bring Doppels to your position via hotkey
 * Toggle collision edits (experimental!)
 * Toggle animation storage edits
 * Toggle player spawn edits
@@ -130,8 +141,8 @@ These codes allow the manipulation of main game data, such as your health, energ
 
   * Warp to any location
   * Warp to any stage in current Drablands level
-  * Return to previous warp
-  * Reset the current area (trigger via hotkey)
+  * Return to last warp
+  * Reset the current area via hotkey
 
   </details>
 
@@ -148,7 +159,15 @@ These codes allow the manipulation of main game data, such as your health, energ
   * Infinite energy
   * Set maximum energy
   * Set energy consumption multiplier
+  * Set energy consumption by item / action
   * Use large energy gauge graphic
+
+  </details>
+
+* <details><summary>Enemies</summary>
+
+  * Insta-kill all spawned enemies
+  * Make all spawned enemies invincible
 
   </details>
 
@@ -175,11 +194,22 @@ This refers to the items you pick up at the beginning of each level and use to s
 <details>
 <summary>List of Menu Entries</summary>
 
-* Set current item
-* Set Shadow Link item
-* Set strafing speeds
-* Remove current items
-* Freeze current items
+* <details><summary>Player Items</summary>
+
+  * Set current item
+  * Set strafing speeds
+  * Remove current items
+  * Freeze current items
+
+  </details>
+
+* <details><summary>Shadow Link Items</summary>
+
+  * Disable Shadow Link item usage
+  * Set Shadow Link item
+  * Reset Shadow Link items
+
+  </details>
 
 </details>
 
@@ -188,18 +218,44 @@ These codes focus on elements of the UI or the model scene that can be toggled o
 <details>
 <summary>List of Menu Entries</summary>
 
-* Hide HUD
-* Disable fog effects
-* Display current respawn location
-* Edit top screen scrolling text colors
-* Disable top screen scrolling text
-* Force visibility of Treasure Chest contents
-* Swap Link textures
-* Swap single player loading screen
-* Force visibility of Cheer Outfit pom poms
-* Force visibility of a costume aura
-* Force Sword Suit blue sword particles
-* Disable player light sources in dark stages
+* <details><summary>Overlays</summary>
+
+  * <details><summary>Top Screen Scrolling Messages</summary>
+
+    * Edit top screen scrolling text colors
+    * Disable top screen scrolling text
+
+    </details>
+
+  * Hide HUD
+  * Display current respawn location
+  * Force visibility of Treasure Chest contents
+  * Swap single player loading screen
+
+  </details>
+
+* <details><summary>Textures</summary>
+
+  * <details><summary>Facial Expressions</summary>
+
+    * TODO
+
+    </details>
+
+  * Swap Link textures
+  * Force visibility of Cheer Outfit pom poms
+  * Hide Doppel masks
+
+  </details>
+
+* <details><summary>Environment & Other</summary>
+
+  * Disable fog effects
+  * Force costume aura visibility
+  * Force Sword Suit blue sword particles
+  * Disable player light sources in dark stages
+
+  </details>
 
 </details>
 
@@ -212,6 +268,7 @@ These codes manipulate the save file that is loaded into memory. Save data such 
 * Set Main Voice
 * Set Hero Point count
 * Set Coliseum Win count
+* Edit Level Completion
 * <details><summary>Street Merchant Codes</summary>
 
   * Force re-stock Street Merchant stall
@@ -244,10 +301,23 @@ All other codes that don't fit into one of the categories above are in this fold
 <details>
 <summary>List of Menu Entries</summary>
 
-* Use photo viewer touchscreen toggle
+* <details><summary>Button Spammer</summary>
+
+  * Enable button spam
+  * Set custom timer interval
+  * Set button spammer keys
+
+  </details>
+
+* <details><summary>Screenshot</summary>
+
+  * Toggle camera on X button
+  * Disable camera shutter
+  * Use photo viewer touchscreen toggle
+
+  </details>
+
 * Force instant text boxes
-* Toggle camera on X button
-* Disable camera shutter
 
 </details>
 
