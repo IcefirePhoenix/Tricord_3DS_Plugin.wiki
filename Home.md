@@ -12,7 +12,7 @@ This wiki serves as a directory of all of Tricord's features, with full descript
 - **Each menu entry comes with a description** that can be viewed by clicking the ![blue i](https://github.com/user-attachments/assets/73dfe7df-dfc6-4fec-8128-58d38fd6267f) icon on the bottom screen. These descriptions detail whether the menu entry is compatible in multiplayer, whether edits are observable client-side only or across all connected clients, what hotkeys are used to activate the code (if applicable), and other important usage notes.
   - If a menu entry can only be used in single player, it means one of two things: Either the code only has an impact on single player, or, it will cause a desync error forcing a disconnection when playing online with the code enabled. However, even some codes that function online still pose this risk.
   - In addition, opening the plugin menu while connected online will stall the connection and cause a disconnect if the plugin menu is kept open for more than a few seconds.
-- **Each entry that is activated by hotkeys allows you to edit the hotkeys.** You can do this using the ![Game Controller](https://github.com/user-attachments/assets/b95f1ab9-4b8e-4073-8273-10be1a002d9f) button that will appear on the bottom screen. However, in this wiki, all entries with hotkeys will be detailed using their *default* hotkeys.
+- **Each entry that is activated by hotkeys allows you to edit the hotkeys.** You can do this using the ![3DS icon](https://github.com/user-attachments/assets/926d9255-0a05-414b-9487-19e778443951) button that will appear on the bottom screen. However, in this wiki, all entries with hotkeys will be detailed using their *default* hotkeys.
 
 Without further ado, let's begin.
 
