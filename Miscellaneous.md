@@ -44,6 +44,34 @@ These menu entries can manipulate some things about this camera.
 
 ***
 
+# Speedrun Timer
+
+This entry will spawn a timer that will count upwards to record elapsed time. This timer will appear onscreen at all times, except when the plugin menu is open, or while the plugin is saving immediately after closing.
+
+<table><tr><td>Can be used in single player OR multiplayer. This entry is only observable client-side.</td></tr></table>
+
+> [!IMPORTANT]
+> This code is *not* affiliated with nor approved by the moderators at speedrun.com as an official means of recording the duration of a speedrun. It is designed only as an aid, making it easier to measure your personal best times without the use of an external stopwatch.
+
+Use `Enable Onscreen Speedrun Timer` to start displaying the speedrun timer. The timer will always start from 0 when this entry is freshly activated. While active, you can manually reset the timer by pressing <kbd>L</kbd>+<kbd>R</kbd>, and you can display a split right above the timer by pressing <kbd>X</kbd>. Creating a split will take a snapshot of the elapsed time at the moment the hotkey was pressed and display that time for ten seconds.
+
+[TODO: Implement split functionality]
+
+This entry does *not* disable the <kbd>X</kbd> button camera, in case you want to take screenshots with the Photo Bro's camera during a speedrun. Feel free to change the hotkeys to your liking, and/or manually disable the <kbd>X</kbd> button camera.
+
+The timer comes with some configurable settings that determine when the timer can automatically pause/restart:
+- **Pause timer during cutscenes** - Cutscenes that pan the camera around the stage to show points of interest or spawning enemies, the cutscene for picking up items, solving puzzles, boss intros/outros, The Lady's dialogue cutscenes, etc. will all pause the timer until the cutscene is over.
+- **Pause timer during loading screens** - Loading screens will pause the timer. The timer will resume once you have control of your player again.
+- **Pause timer in treasure rooms** - The timer will stay paused whenever you're inside a treasure room. Can be useful if you only consider the first four stages of a level for timing purposes, and want to see your time at the end of a level more easily.
+- **Pause timer while the game is paused** - Pauses the timer whenever you are in the in-game Pause Menu. Note that if your hotkey to open the plugin menu is <kbd>Select</kbd> or <kbd>Start</kbd>, the timer will not pause upon pressing the hotkey that opens the plugin if the game is currently unpaused. Therefore, you will want to pause the game first and *then* open the plugin menu if you want the timer to be paused while you navigate the plugin menu.
+- **Restart timer upon entering a new level** - The timer will reset to a time of 0 the moment you gain control of your player in a level that is different from the level you were in previously. Useful for timing on a per-level basis.
+
+Whenever the timer is paused, it will continue to display onscreen with the frozen time value. It will continue from where it left off when it resumes.
+
+[gif]
+
+***
+
 # Force Instant Text Boxes
 
 This entry will adjust the speed at which text displays in dialogue boxes. It increases the speed as high as possible without inducing graphical glitches. This speed is high enough to make dialogue appear to be instant. This makes navigating through NPC dialogue a breeze.
