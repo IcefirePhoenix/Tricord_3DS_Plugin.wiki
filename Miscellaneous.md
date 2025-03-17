@@ -53,6 +53,9 @@ This entry will spawn a timer that will count upwards to record elapsed time. Th
 > [!IMPORTANT]
 > This code is *not* affiliated with nor approved by the moderators at speedrun.com as an official means of recording the duration of a speedrun. It is designed only as an aid, making it easier to measure your personal best times without the use of an external stopwatch.
 
+> [!NOTE]
+> Usage of other menu entries that display notifications on the top screen will cause the speedrun timer's display to flicker or disappear while the notification messages are visible. If this is an annoyance, consider disabling the notifications via the associated [Tricord Settings option](https://github.com/IcefirePhoenix/Tricord_3DS_Plugin/wiki/Tricord-Settings#disable-on-screen-notification-messages).
+
 Use `Enable Onscreen Speedrun Timer` to start displaying the speedrun timer. The timer will always start from 0 when this entry is freshly activated. While active, you can manually reset the timer by pressing <kbd>L</kbd>+<kbd>R</kbd>, and you can display a split right above the timer by pressing <kbd>X</kbd>. Creating a split will take a snapshot of the elapsed time at the moment the hotkey was pressed and display that time for ten seconds. (Pressing this hotkey again before the ten seconds are up will replace the existing split with a new split.)
 
 This entry does *not* disable the <kbd>X</kbd> button camera, in case you want to take screenshots with the Photo Bro's camera during a speedrun. Feel free to change the hotkeys to your liking, and/or manually disable the <kbd>X</kbd> button camera.
