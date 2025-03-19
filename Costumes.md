@@ -15,8 +15,6 @@ This menu entry is as simple and straightforward as it sounds. Select one of the
 > [!NOTE]
 > In single player, the game is programmed to reset the two Doppels' costumes to the Hero's Tunic for two independent conditions. First, they are reset at *every* loading zone while in the Drablands. This can be bypassed by enabling an entry found in the Tricord Settings page: [Enable QoL patches](https://github.com/IcefirePhoenix/Tricord_3DS_Plugin/wiki/Tricord-Settings#enable-qol-patches). Second, they are reset upon loading into the single player lobby. This can also be disabled using the extra menu entry found in this very folder, `Prevent Doppel Costume resets`. These two entries are separated since having only the QoL patch enabled has no impact on casual gameplay, offline or online. However, enabling `Prevent Doppel Costume resets` *can* impact casual gameplay.
 
-**Demonstration:**
-
 [video/gif]
 
 ***
@@ -32,9 +30,28 @@ With `Set Cosmetic Costume`, you can select a player and select a cosmetic costu
 > [!NOTE]
 > While it is possible to enable auras (Bear Maximum's sparkles, Showstopper's shine, or Fierce Deity Armor's blue glow) via cosmetic costumes, it is not possible to turn them off when they come from an effective costume. Therefore, if your effective costume is one with an aura, you may be stuck with that aura even if you set a cosmetic costume that does not have an aura.
 
-Additionally, you can manually set a specific sword model for each player, using the `Set Custom Sword Model(s)` menu entry.
+\
+Additionally, you can manually set a specific sword model for each player, using the `Set Custom Sword Model(s)` menu entry. Your options are as follows:
+- Default sword
+- Spin Attack Attire's katana
+- Ninja Gi's ninjato
+- Sword Suit's gladius
+- Sword Master Suit's gladius
+- Dapper Spinner's rapier
+- Lady's parasol
+- Tri Suit's cinquedea
+- Timeless Tunic's retro sword
+- Linebeck's telescope
+- Fierce Deity's blade
+- Hide and disable sword
+- Fire Glove - Dev/debug
 
-**Demonstration:**
+Note that setting a custom sword model cannot bypass "No sword" challenges, but it can allow you to use the sword inside Hytopia Shops.
+
+> [!CAUTION]
+> Setting the Sword Master Suit's sword model while you aren't wearing the costume *will* give you increased sword range, and can risk a desync online if other players haven't enabled the same settings to sync players up. (Other sword model swaps that don't affect your sword range should be safe.)
+
+[TODO: Check above.]
 
 [video/gif]
 
@@ -106,8 +123,6 @@ Lastly, there are some costume effects that can be customized in new ways that c
 
 </details>
 
-**Demonstration:**
-
 [video/gif]
 
 ***
@@ -124,8 +139,6 @@ Costume randomizers are available for both effective and cosmetic costumes. You 
 
 `Preserve costumes upon defeat` will modify the logic so that the randomizer does not trigger when you lose all your hearts / lose a fairy in the Drablands and need to retry the stage. Enable this entry if you would rather commit to a certain set of randomized costumes on a per-stage basis. Keep this disabled if you like having a new set of costumes to retry the stage with.
 
-**Demonstration:**
-
 [video/gif]
 
 ***
@@ -137,8 +150,6 @@ The Bear Minimum refers to the regular version of the costume, where you take do
 Normally, your version of this costume is determined by the number of Hero Points you have; 30 or more Hero Points changes the costume to the upgraded version. However, with this menu entry, you can force the game to load one version or the other. This can be useful for testing a modded version of the costume, without having to edit your Hero Point count.
 
 <table><tr><td>Can be used in single player OR multiplayer if all players apply the same selection. This entry is observable across all connected clients.</td></tr></table>
-
-**Demonstration:**
 
 [video/gif]
 
@@ -172,7 +183,5 @@ Using the `Open Custom Costume Slots` menu entry, you can configure one of the g
 The North American, European and Japanese versions of Tri Force Heroes also all come with an unused .bch file, the Great Fairy Costume. Tricord allows you to restore this costume with the `Restore Great Fairy Costume` entry, putting it into Custom Costume Slot A.
 
 These custom costumes are safe to use online, however, the custom costumes are only visible on your client. Other connected clients will see the custom costumes as unnamed costumes using the Hero's Tunic model.
-
-**Demonstration:**
 
 [video/gif]
