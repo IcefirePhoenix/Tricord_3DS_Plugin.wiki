@@ -168,6 +168,7 @@ These codes allow the manipulation of main game data, such as your health, energ
 
   * Insta-kill all spawned enemies
   * Make all spawned enemies invincible
+  * Disable Coliseum Wallmaster
 
   </details>
 
