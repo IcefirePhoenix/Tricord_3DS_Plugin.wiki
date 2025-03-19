@@ -610,28 +610,40 @@ Energy refers to the energy gauge, also known as the magic meter. It fuels your 
 
 # Enemies
 
-These codes can manipulate health data belonging to the currently spawned enemies, when the hotkeys are pressed. These two entries are *mutually exclusive,* meaning only one of them can be active at once.
+The first two codes can manipulate health data belonging to the currently spawned enemies, when the hotkeys are pressed. These two entries are *mutually exclusive,* meaning only one of them can be active at once.
 
 <table><tr><td>Can only be used in single player.</td></tr></table>
 
 `Insta-kill all spawned enemies` will set each spawned enemy's health to zero, defeating them instantly. The hotkeys are <kbd>L</kbd>+<kbd>B</kbd>.
 
+[gif]
+
+\
 `Make all spawned enemies invincible` will set each spawned enemy's health to the maximum possible value. They can still be struck by attacks and take damage, but their health would take decades to reach zero from plain attacks, so they're effectively invincible. The hotkeys are <kbd>R</kbd>+<kbd>B</kbd>.
+
+[gif]
 
 > [!CAUTION]
 > Using either of these codes on certain enemies may cause crashes.
 
-## Known Issues
+### Known Issues
 
-### Enemy Insta-kill
+#### Enemy Insta-kill
 
 - Shadow Links
 
-### Enemy Invincibility
+#### Enemy Invincibility
 
 - Blobs from Buzz Blob Cave Stage 2
 
 [TODO: Verify above, search for more problematic enemies, try to fix crashes]
+
+\
+`Disable Coliseum Wallmaster` will prevent the Wallmaster from spawning when battling in the Coliseum. This Wallmaster normally spawns when only two players start a battle, likely as a means of keeping the two players on their toes in the same way a third player would. However, some players just want to battle one-on-one. This entry allows you to play 1v1s without the Wallmaster getting in the way, and without needing a third player to join the lobby just to spectate.
+
+<table><tr><td>Can be used in single player OR multiplayer if all players enable this entry. This entry is observable across all connected clients.</td></tr></table>
+
+[gif]
 
 ***
 
