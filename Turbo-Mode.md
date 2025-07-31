@@ -37,7 +37,7 @@ Enable the mode, and you'll get pumped as soon as you hear the music go into ove
 This code is compatible online as long as everyone in the group enables the code on their end. It is advised to ensure all party members are on the same version of Tricord when playing together in the case that this game mode gets updated and loses compatibility with other versions.
 
 > [!WARNING]
-> Spawning too many sword beams at once can easily cause crashes online. It is recommended not to have more than one player with a sword beam costume at a time.
+> Spawning too many sword beams at once can easily cause crashes in multiplayer. It is recommended not to have more than one player with a sword beam costume at a time.
 
 Lastly, it should be noted that Turbo Mode will write some edits to the executable that may override changes from other entries. This includes:
 - `Costume/Costume Effects/Bonus Effects/Cheetah Costume - Set speed mult.`
@@ -48,3 +48,5 @@ Lastly, it should be noted that Turbo Mode will write some edits to the executab
 - `Gameplay/Energy/Set energy consumption by item / action`
 - `Items/Player Items/Set strafing speed`
 - `Miscellaneous/Force instant text boxes`
+
+Overrides to these entries are temporary; the original values/settings are restored when you disable Turbo Mode, with the exception of `Toggle sword beam cooldown`, which is simply disabled.
