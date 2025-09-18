@@ -9,7 +9,7 @@ This wiki serves as a directory of all of Tricord's features, with full descript
 > [!IMPORTANT]
 > **Please keep in mind the following notes.**
 
-- **Each menu entry comes with a description** that can be viewed by clicking the ![blue i](https://github.com/user-attachments/assets/73dfe7df-dfc6-4fec-8128-58d38fd6267f) icon on the bottom screen. These descriptions detail whether the menu entry is compatible in multiplayer, whether edits are observable client-side only or across all connected clients, what hotkeys are used to activate the code (if applicable), and other important usage notes.
+- **Each menu entry comes with a description** that can be viewed by clicking the ![i](https://github.com/user-attachments/assets/76dc090f-3dc8-475d-b47d-853961cb9e35) icon on the bottom screen. These descriptions detail whether the menu entry is compatible in multiplayer, whether edits are observable client-side only or across all connected clients, what hotkeys are used to activate the code (if applicable), and other important usage notes.
   - If a menu entry can only be used in single player, it means one of two things: Either the code only has an impact on single player, or, it will cause a desync error forcing a disconnection when playing online with the code enabled. However, even some codes that function online still pose this risk.
   - In addition, opening the plugin menu while connected online will stall the connection and cause a disconnect if the plugin menu is kept open for more than a few seconds.
 - **Each entry that is activated by hotkeys allows you to edit the hotkeys.** You can do this using the ![3DS icon](https://github.com/user-attachments/assets/926d9255-0a05-414b-9487-19e778443951) button on the bottom screen. However, in this wiki, all entries with hotkeys will be detailed using their *default* hotkeys.
@@ -358,20 +358,17 @@ This code speeds up all of Link's actions and animations, and speeds up a few ot
 # CTRPF Functionality & [Tricord Settings](https://github.com/IcefirePhoenix/Tricord_3DS_Plugin/wiki/Tricord-Settings)
 As this plugin was built off of CTRPF, it has inherited all of the blank plugin's core features that are not game-specific. Most of these features have been left unchanged, and many tools are designed only for developers to use. However, there are a few features that are added for general quality of life.
 
-First, there is the **Favorites** functionality. While hovering over any menu folder or menu entry, if you click on the ![star](https://github.com/user-attachments/assets/a288bb48-5405-449e-a57d-cc604f429a4f) icon on the bottom screen, you will add it to the favorites list, filling in the ![star](https://github.com/user-attachments/assets/3cb549a9-7abd-4296-b067-aa817e022a5d) icon. You can then access your favorites using the corresponding menu found on the bottom screen. This allows you to keep all of your most frequently used cheat codes in one place for easy access.
+## Favorites
+While hovering over any menu folder or menu entry, if you click on the ![empty heart](https://github.com/user-attachments/assets/4c60e07b-9b16-455e-acc2-a7211aa0ae82) icon on the bottom screen, you will add it to the favorites list, filling in the ![heart](https://github.com/user-attachments/assets/bb2ea9af-7e47-4167-8550-ce7f2db9d218) icon. You can then access your favorites using the corresponding menu found on the bottom screen. This allows you to keep all of your most frequently used cheat codes in one place for easy access.
 
-Second, there is the **Search** feature, also found on the bottom screen of the main menu. This is not to be confused with a searching tool to help you find menu entries or settings in the plugin. This search tool is for searching addresses in the RAM, and is for developers to use.
+## Action Replay
+Import Action Replay cheat codes from a text file, and use them here. Tricord also creates backups of your AR cheat text file in the case of file corruption/loss during crashes. You can manage your backup in the Settings menu.
 
-Third, there is the **Action Replay** menu. Import Action Replay cheat codes from a text file, and use them here. Tricord also creates backups of your AR cheat text file in the case of file corruption/loss during crashes.
+## Settings
+This is where you can configure Tricord preferences, set up screenshot hotkeys, manage AR backups, and more. For more details, please visit the [Tricord Settings wiki page](https://github.com/IcefirePhoenix/Tricord_3DS_Plugin/wiki/Tricord-Settings).
 
-Lastly, there is the **Tools** menu. In here, you can find:
-* (For developers) **Hex Editor** - Edit values in RAM.
-* (For developers) **Gateway RAM Dumper** - Dump the contents of the RAM to a file for later inspection.
-* **Screenshot Options** - Configure capturing the top screen, bottom screen, or both, with the chosen button combination.
-* **Miscellaneous** - A few options to display FPS, a touchscreen cursor, and more.
-* **Tricord Settings** - For configuring Tricord preferences and more.
-
-The **Tricord Settings** menu contains some options that improve your experience with the plugin and with Tri Force Heroes. For more details, please visit the [Tricord Settings wiki page](https://github.com/IcefirePhoenix/Tricord_3DS_Plugin/wiki/Tricord-Settings).
+## Dev Tools
+This menu contains all manner of tools meant for developers to use. i.e. The Tricord Team, or other cheat/mod developers for TFH. In particular, please do not mess with the Hex Editor if you don't know what you're doing, as you could cause your console to crash. In general, regular users of Tricord will have no use for the Dev Tools menu.
 
 ***
 
