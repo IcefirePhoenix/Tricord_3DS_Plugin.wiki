@@ -12,6 +12,8 @@ These codes offer you the ability to activate a warp sequence and travel to any 
 
 <table><tr><td>Can only be used in single player.</td></tr></table>
 
+The `Bookmarked Locations` folder will allow you to access previously bookmarked locations, or set new bookmarks. You can mark the current location as a bookmark. Not in the place you want to bookmark yet? Travel there first using `Warp to any location`. You can have up to 3 bookmarks saved. These get saved to your settings file and therefore persist between reboots.
+
 `Warp to any location` will take you through a lengthy menu where you can select the following:
 
 <details><summary>Hytopia</summary>
@@ -518,22 +520,14 @@ The exact spawn position in the new location is generally a default set of spawn
 > [!WARNING]
 > Attempting to change the active challenge, and reloading the current stage or warping to a different stage of the same level, may not produce expected behaviour. It is generally required to travel to an entirely new level/area first, in order to observe changes in the active challenge. This includes disabling challenges altogether.
 
-[gif]
-
 \
 `Warp to any stage in current Drablands level` provides an identical warping effect to the first menu entry, however, it is simpler to use when all you want to do is travel between stages of the same level. Instead of navigating through `Warp to any location`'s deep lists, you can immediately pick your desired stage and warp there. This code will not work if you are not in a Drablands level that has multiple stages.
-
-[gif]
 
 \
 `Return to last warp` will store the location you selected in your most recent warp, allowing you to travel back there at will without having to navigate any location lists.
 
-[gif]
-
 \
 `Reset the current area via hotkey` allows you to activate a warp sequence that re-warps you into the same location you are already in, effectively reloading/resetting the area. This is triggered with <kbd>L</kbd>+<kbd>R</kbd>. This code can be useful when testing things in a particular stage that can only be done once before needing to reload it.
-
-[gif]
 
 ***
 
@@ -548,8 +542,6 @@ These codes manipulate your health and fairy count.
 > [!NOTE]
 > The game works in quarter-heart values. In essence, each "heart" you see displayed in the UI is counted as the number 4 in the game's code. This system is likely an artifact from A Link Between Worlds' engine, which was able to display half- and quarter-heart graphics, despite this not being present in Tri Force Heroes, as you only take damage in whole heart multiples (the only exception being the Wallmaster's 12.5 heart damage). In TFH, the display rounds down, so having 2 health would display 0 hearts, or having 6 health would display 1 heart, etc. However, in this menu entry, the conversion to the game's way of reading health is handled for you, and your input is treated as the # whole hearts you desire.
 
-[gif]
-
 \
 `Infinite health` is a simple code that constantly sets your current health to match your maximum health value, ensuring you never die* and that your sword beams always work, too.
 
@@ -557,14 +549,10 @@ These codes manipulate your health and fairy count.
 
 <table><tr><td>Can be used in single player OR multiplayer if all players enable this entry. This entry is observable across all connected clients.</td></tr></table>
 
-[gif]
-
 \
 `Infinite fairies` is another simple code that constantly sets the number of fairies you have to 9, which is the highest number that can be displayed on the UI, as it only fits a single digit. Never worry about running out of fairies again!
 
 <table><tr><td>Can be used in single player OR multiplayer if all players enable this entry. This entry is observable across all connected clients.</td></tr></table>
-
-[gif]
 
 ***
 
@@ -576,78 +564,33 @@ Energy refers to the energy gauge, also known as the magic meter. It fuels your 
 
 <table><tr><td>Can be used in single player OR multiplayer if all players enable this entry. This entry is observable across all connected clients.</td></tr></table>
 
-[gif]
-
 \
 `Set maximum energy` allows you to set a custom maximum amount of energy for your gauge. The default maximum value of the energy gauge is 600, or 900 when under the effects of the Energy Gear / Cheer Outfit / Tri Suit. With this in mind, you can set a higher or lower maximum. (Zero, or negative values, will make items completely unusable, even with infinite energy enabled.) Lowering the maximum will stretch the purple bar to fit inside the gauge proportionally. Raising the maximum will not compress the bar; instead, the bar will appear to remain full until it decreases below 600 (normal gauge) or 900 (large gauge).
 
 <table><tr><td>Can be used in single player OR multiplayer if all players apply the same value. This entry is observable across all connected clients.</td></tr></table>
-
-[gif]
 
 \
 `Set energy consumption multiplier` allows you to change the rate at which items and swim boosting consumes energy. By editing this and maximum energy, it is possible to create an illusion of a "faster energy recovery rate", which is accomplished by having less maximum energy and a lowered energy consumption rate, while the recovery rate remains the same and the bar is stretched to fill in the whole gauge. This is the implementation used in Turbo Mode, for instance.
 
 <table><tr><td>Can be used in single player OR multiplayer if all players apply the same value. This entry is observable across all connected clients.</td></tr></table>
 
-[gif]
-
 \
 `Set energy consumption by item / action` allows you to change the individual energy cost of each item, or swim boosting. This offers more flexibility than the entry directly above, if you want to take the time to tweak each item/action's cost value.
 
 <table><tr><td>Can be used in single player OR multiplayer if all players apply the same value(s). This entry is observable across all connected clients.</td></tr></table>
-
-[gif]
 
 \
 `Use large energy gauge graphic` forces the energy gauge to be the large one normally used when under the effects of the Energy Gear / Cheer Outfit / Tri Suit. It is 50% larger. If you're already in a location where the energy gauge is visible, you must pass through a loading zone to see the new energy gauge rendered. The larger gauge does not inherently come with a higher energy maximum. It is a visual difference only.
 
 <table><tr><td>Can be used in single player OR multiplayer. This entry is only observable client-side.</td></tr></table>
 
-[gif]
-
 ***
 
-# Enemies
+# Movement
 
-The first two codes can manipulate health data belonging to the currently spawned enemies, when the hotkeys are pressed. These two entries are *mutually exclusive,* meaning only one of them can be active at once.
+This folder contains entries pertaining to Link's movement and physics.
 
-<table><tr><td>Can only be used in single player.</td></tr></table>
-
-`Insta-kill all spawned enemies` will set each spawned enemy's health to zero, defeating them instantly. The hotkeys are <kbd>L</kbd>+<kbd>B</kbd>.
-
-[gif]
-
-\
-`Make all spawned enemies invincible` will set each spawned enemy's health to the maximum possible value. They can still be struck by attacks and take damage, but their health would take decades to reach zero from plain attacks, so they're effectively invincible. The hotkeys are <kbd>R</kbd>+<kbd>B</kbd>.
-
-[gif]
-
-> [!CAUTION]
-> Using either of these codes on certain enemies may cause crashes.
-
-### Known Issues
-
-#### Enemy Insta-kill
-
-- Shadow Links
-
-#### Enemy Invincibility
-
-- Blobs from Buzz Blob Cave Stage 2
-
-[TODO: Verify above, search for more problematic enemies, try to fix crashes]
-
-\
-`Disable Coliseum Wallmaster` will prevent the Wallmaster from spawning when battling in the Coliseum. This Wallmaster normally spawns when only two players start a battle, likely as a means of keeping the two players on their toes in the same way a third player would. However, some players just want to battle one-on-one. This entry allows you to play 1v1s without the Wallmaster getting in the way, and without needing a third player to join the lobby just to spectate.
-
-<table><tr><td>Can be used in single player OR multiplayer if all players enable this entry. This entry is observable across all connected clients.</td></tr></table>
-
-[gif]
-
-***
-
-# Ground Physics
+## Ground Physics
 
 This subfolder contains one menu entry for each player Link, allowing you to change what type of ground he is currently interacting with.
 
@@ -664,11 +607,7 @@ The ground physics only applies while the player Link is touching ground. It doe
 
 This code may be used to challenge yourself by activating ice everywhere. Or, you may want to use it if you want to test something that requires a certain collision type, and you can't be bothered to warp to a stage that naturally has it.
 
-[gifs of each physics type]
-
-***
-
-# Moon Jump & Flight
+## Moon Jump & Flight
 
 This subfolder contains configurations for a couple of custom movement options: Moon jumping, and flying. This can be used for level exploration and more! However, do note that you won't be able to act (with your sword, items, etc.) while airborne.
 
@@ -685,21 +624,13 @@ With both codes, the Circle Pad can be used to move Link laterally while airborn
 > [!NOTE]
 > Using the Circle Pad while stepping onto a Triforce Gateway to warp to the next stage, may cause unintended behaviour. It is advised not to touch the controls while using these portals to progress.
 
-[gifs]
-
 \
 `Keep uncontrolled players hovering in place` will prevent your two Doppels from being affected by gravity. This can be useful if you want to keep them in a specific position while moving another Link around, as you only move one player Link at a time while Moon Jump / Flight is active (unless you totem your Doppels).
-
-[gif]
 
 \
 The last three menu entries in this folder will adjust the speed at which you ascend, descend, or travel laterally. Each speed has a Weak, Medium and Strong setting; each is Medium by default.
 
-[gifs comparing speed settings]
-
-***
-
-# Control All Players
+## Control All Players
 
 This menu entry allows you to control all three player Links at once.
 
@@ -711,21 +642,7 @@ This code can be used for some neat single player screenshot potential if combin
 
 Alternatively, you could use this code to challenge yourself. Controlling everyone at once is harder than you think. It's difficult enough to form a full totem when the button for picking someone up is the same for throwing them!
 
-[gif]
-
-***
-
-# Infinite Time
-
-This code sets the amount of time left in a timed challenge to a very high number, ensuring you will never run out of time. This can be handy if you want to explore or test things in a timed challenge (perhaps you'd like to scope out all the hourglass spawn locations...) and don't want to run out of time while doing so.
-
-<table><tr><td>Can be used in single player OR multiplayer if all players enable this entry. This entry is observable across all connected clients.</td></tr></table>
-
-[gif]
-
-***
-
-# Set Custom Movement Speed
+## Set Custom Movement Speed
 
 This menu entry lets you change the player Link's general movement speed multiplier. Make him fast or slow, whatever you like! This entry will stack with edits made to the [item strafing speeds](https://github.com/IcefirePhoenix/Tricord_3DS_Plugin/wiki/Items#set-strafing-speeds), but will not stack with edits made to the [Cheetah speed multiplier](https://github.com/IcefirePhoenix/Tricord_3DS_Plugin/wiki/Costumes#costume-effects).
 
@@ -741,4 +658,32 @@ This code currently does not affect:
 - Swimming
 - Swim boosting
 
-[gif]
+***
+
+# Enemies
+
+The first two codes can manipulate health data belonging to the currently spawned enemies, when the hotkeys are pressed. These two entries are *mutually exclusive,* meaning only one of them can be active at once.
+
+<table><tr><td>Can only be used in single player.</td></tr></table>
+
+`Insta-kill all spawned enemies` will set each spawned enemy's health to zero, defeating them instantly. The hotkeys are <kbd>L</kbd>+<kbd>B</kbd>.
+
+\
+`Make all spawned enemies invincible` will set each spawned enemy's health to the maximum possible value. They can still be struck by attacks and take damage, but their health would take decades to reach zero from plain attacks, so they're effectively invincible. The hotkeys are <kbd>R</kbd>+<kbd>B</kbd>.
+
+\
+`Disable Coliseum Wallmaster` will prevent the Wallmaster from spawning when battling in the Coliseum. This Wallmaster normally spawns when only two players start a battle, likely as a means of keeping the two players on their toes in the same way a third player would. However, some players just want to battle one-on-one. This entry allows you to play 1v1s without the Wallmaster getting in the way, and without needing a third player to join the lobby just to spectate.
+
+<table><tr><td>Can be used in single player OR multiplayer if all players enable this entry. This entry is observable across all connected clients.</td></tr></table>
+
+***
+
+# Challenges
+
+These codes pertain to Drablands Challenges.
+
+## Infinite Time
+
+This code sets the amount of time left in a timed challenge to a very high number, ensuring you will never run out of time. This can be handy if you want to explore or test things in a timed challenge (perhaps you'd like to scope out all the hourglass spawn locations...) and don't want to run out of time while doing so.
+
+<table><tr><td>Can be used in single player OR multiplayer if all players enable this entry. This entry is observable across all connected clients.</td></tr></table>
