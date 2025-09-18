@@ -9,7 +9,7 @@ The Save Data Editors folder contains codes that will edit values found in your 
 
 ***
 
-# Voice Setters
+# Player Voice
 
 In Tri Force Heroes, upon creating a new save file, you will be randomly generated one of four voices:
 * A Link Between Worlds (Mitsuki Saiga)
@@ -27,7 +27,25 @@ Because Voiceless uses a voice ID in the same save file address as the others, i
 
 <table><tr><td>Can be used in single player OR multiplayer. This entry is observable across all connected clients.</td></tr></table>
 
-[video]
+***
+
+# Level Progression
+
+`Edit Level Completion` does exactly what it says. It includes every level and every challenge. You can edit both single player and multiplayer completion.
+
+Currently, the progression through the Den of Trials cannot be edited, but this functionality is planned for the future.
+
+<table><tr><td>Can be used in single player OR multiplayer. This entry is observable across all connected clients.</td></tr></table>
+
+To use this entry, you first select one of the eight worlds. Next, select your game mode: Single player, multiplayer, or both at once. Then, on the bottom screen, you will be able to check ![ClearMarkBright](https://github.com/user-attachments/assets/8a3485fb-a2b4-4ef7-86b0-41c77bddfd5a) or uncheck ![ClearMark](https://github.com/user-attachments/assets/a4d1f0f3-354f-41c3-b947-04ffd8fef005) Triforces corresponding to the levels and associated challenges. This interface is designed to match the level completion boards found in the multiplayer or single player lobby.
+
+***
+
+# Street Merchant
+
+These codes will affect the Street Merchant's stall. You can `Restock Street Merchant stall` to generate a new set of materials, as if a day had passed. You can also individually set each of the 5 material slots. Note that slot 1 and slot 5 are only available if SpotPass is enabled. Requires a loading zone to load the new materials in. You can use `Reset Street Merchant materials` to clear the customizations made to each slot.
+
+<table><tr><td>Can only be used in single player.</td></tr></table>
 
 ***
 
@@ -44,8 +62,6 @@ This is a simple code that edits the number of Hero Points you have. You can sel
 
 <table><tr><td>Can be used in single player OR multiplayer. This entry is observable across all connected clients.</td></tr></table>
 
-[gif]
-
 ***
 
 # Set Coliseum Win Count
@@ -53,31 +69,3 @@ This is a simple code that edits the number of Hero Points you have. You can sel
 Your number of Coliseum Wins is tracked and can be checked by talking to the NPC in the middle of the Coliseum hallway in the castle. Your win count has no influence on any gameplay, but it can be edited here anyway. Like the Hero Point count, you can select a value from 0 to 999.
 
 <table><tr><td>Can only be used in single player.</td></tr></table>
-
-[gif]
-
-***
-
-# Edit Level Completion
-
-This menu entry allows you to edit your level completion, including every level and every challenge. You can edit both single player and multiplayer completion.
-
-Currently, the progression through the Den of Trials cannot be edited, but this functionality is planned for the future. [TODO]
-
-<table><tr><td>Can be used in single player OR multiplayer. This entry is observable across all connected clients.</td></tr></table>
-
-To use this entry, you first select one of the eight worlds. Next, select your game mode: Single player, multiplayer, or both at once. Then, on the bottom screen, you will be able to check or uncheck boxes corresponding to the levels and associated challenges. This interface is designed to match the level completion boards found in the multiplayer or single player lobby.
-
-[picture showing the interface with labels]
-
-[gif]
-
-***
-
-# Street Merchant Codes
-
-These codes will affect the Street Merchant's stall. You can `Force re-stock Street Merchant stall` to generate a new set of materials, as if a day had passed. You can also individually set each of the 5 material slots. Note that slot 1 and slot 5 are only available if SpotPass is enabled. Requires a loading zone to load the new materials in.
-
-<table><tr><td>Can only be used in single player.</td></tr></table>
-
-[gif + screenshot of the stall showing each slot and its corresponding number]
