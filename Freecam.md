@@ -37,14 +37,10 @@ Press <kbd>R</kbd> to reset the camera. This puts the camera at the standard pos
 
 Use the <kbd>A</kbd>, <kbd>B</kbd>, <kbd>X</kbd> and <kbd>Y</kbd> buttons to shift the camera laterally (i.e. along the XZ-plane). Think of the buttons as directions. <kbd>A</kbd> is east, <kbd>B</kbd> is south, <kbd>X</kbd> is north and <kbd>Y</kbd> is west.
 
-[gif]
-
 \
 **Vertical Shifts**
 
 Press <kbd>D-pad Up</kbd> to raise the camera, and <kbd>D-pad Down</kbd> to lower the camera (i.e. up and down along the Y-axis).
-
-[gif]
 
 \
 **Zoom**
@@ -54,8 +50,6 @@ Press <kbd>D-pad Left</kbd> to zoom in, and <kbd>D-pad Right</kbd> to zoom out.
 > [!NOTE]
 > Your zoom type, by default, is **Orthographic Zoom.** This zoom type will *not* cause objects to become distorted. You can use the `Swap to Perspective Zoom` entry to use **Perspective Zoom** instead, which *will* distort/stretch objects if you zoom out an extreme amount.
 
-[gifs to compare perspective vs orthographic zoom]
-
 \
 **Rotation / Orbiting**
 
@@ -63,12 +57,10 @@ Use the Circle Pad to rotate the camera. Think of it like pointing the Circle Pa
 
 Freecam will automatically factor in a movement rotation compensation to your inputs, so that no matter which new direction the camera is pointing, your movement input will always naturally match up from Circle Pad to screen.
 
-[gif]
-
 \
 **Hotkeys**
 
-You can always click the [![2Zv8due.png](https://iili.io/2Zv8due.png)](https://freeimage.host/) icon on the bottom screen while hovering over the `Use Freecam button controls` entry to remind yourself of the hotkeys. You may also choose to customize the hotkeys using the `Edit button controls` entry. This can be especially useful if you would like to make use of the C stick available on New 2/3DS consoles.
+You can always click the ![i](https://github.com/user-attachments/assets/76dc090f-3dc8-475d-b47d-853961cb9e35) icon on the bottom screen while hovering over the `Use Freecam button controls` entry to remind yourself of the hotkeys. You may also choose to customize the hotkeys using the ![3DS icon](https://github.com/user-attachments/assets/926d9255-0a05-414b-9487-19e778443951) icon. This can be especially useful if you would like to make use of the C stick available on New 2/3DS consoles.
 
 \
 **Editing Sensitivity**
