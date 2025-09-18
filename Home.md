@@ -139,16 +139,21 @@ These codes allow the manipulation of various player status variables, such as w
 <details>
 <summary>List of Menu Entries</summary>
 
+* <details><summary>Player Status Toggles</summary>
+
+  * Toggle collision edits (experimental!)
+  * Toggle animation storage edits
+  * Toggle player spawn edits
+  * Toggle jinxed model edits
+  * Toggle player visibility edits
+  * Toggle player invincibility edits
+  * Toggle PvP damage edits
+
+  </details>
+
 * Bypass Doppel Master dialogue cutscene
 * Enable position save/load touchscreen toggle
 * Bring Doppels to your position via hotkey
-* Toggle collision edits (experimental!)
-* Toggle animation storage edits
-* Toggle player spawn edits
-* Toggle jinxed model edits
-* Toggle player visibility edits
-* Toggle player invincibility edits
-* Toggle PvP damage edits
 * Set custom player model size
 
 </details>
@@ -159,6 +164,16 @@ These codes allow the manipulation of main game data, such as your health, energ
 <summary>List of Menu Entries</summary>
 
 * <details><summary>Instant Warp</summary>
+
+  * <details><summary>Bookmarked Locations</summary>
+
+    * Bookmark current location
+    * Reset bookmark list
+    * Bookmark 1
+    * Bookmark 2
+    * Bookmark 3
+
+    </details>
 
   * Warp to any location
   * Warp to any stage in current Drablands level
@@ -185,6 +200,26 @@ These codes allow the manipulation of main game data, such as your health, energ
 
   </details>
 
+* <details><summary>Movement</summary>
+
+  * Ground Physics - Player 1 (Green) | Player 2 (Blue) | Player 3 (Red) (3 menu entries)
+
+  * <details><summary>Moon Jump & Flight</summary>
+
+    * Enable Moon Jump
+    * Enable Flight
+    * Keep uncontrolled players hovering in place
+    * Adjust ascent speed
+    * Adjust descent speed
+    * Adjust lateral speed
+
+    </details>
+
+  * Control all players
+  * Set custom movement speed
+
+  </details>
+
 * <details><summary>Enemies</summary>
 
   * Insta-kill all spawned enemies
@@ -193,21 +228,7 @@ These codes allow the manipulation of main game data, such as your health, energ
 
   </details>
 
-* Ground Physics - Player 1 (Green) | Player 2 (Blue) | Player 3 (Red) (3 menu entries)
-* <details><summary>Moon Jump & Flight</summary>
-
-  * Enable Moon Jump
-  * Enable Flight
-  * Keep uncontrolled players hovering in place
-  * Adjust ascent speed
-  * Adjust descent speed
-  * Adjust lateral speed
-
-  </details>
-
-* Control all players
-* Infinite time
-* Set custom movement speed
+* Challenges/Infinite time
 
 </details>
 
@@ -242,10 +263,11 @@ These codes focus on elements of the UI or the model scene that can be toggled o
 
 * <details><summary>Overlays</summary>
 
-  * <details><summary>Top Screen Scrolling Messages</summary>
+  * <details><summary>Status Messages</summary>
 
-    * Edit top screen scrolling text colors
-    * Disable top screen scrolling text
+    * Edit name colors
+    * Restore default name colors
+    * Disable status messages
 
     </details>
 
@@ -280,14 +302,19 @@ These codes manipulate the save file that is loaded into memory. Save data such 
 <details>
 <summary>List of Menu Entries</summary>
 
-* Use Voiceless
-* Set Main Voice
-* Set Hero Point count
-* Set Coliseum Win count
-* Edit Level Completion
-* <details><summary>Street Merchant Codes</summary>
+* <details><summary>Player Voice</summary>
 
-  * Force re-stock Street Merchant stall
+  * Use Voiceless
+  * Set Main Voice
+
+  </details>
+
+* Level Progression/Edit Level Completion
+
+* <details><summary>Street Merchant</summary>
+
+  * Restock Street Merchant stall
+  * Reset Street Merchant materials
   * Set 1st material slot
   * Set 2nd material slot
   * Set 3rd material slot
@@ -296,6 +323,9 @@ These codes manipulate the save file that is loaded into memory. Save data such 
 
   </details>
 
+* Set Hero Point count
+* Set Coliseum Win count
+
 </details>
 
 ## [BGM & SFX](https://github.com/IcefirePhoenix/Tricord_3DS_Plugin/wiki/BGM-&-SFX)
@@ -303,12 +333,22 @@ These codes focus on audio. BGM volume can be edited here. The BGMs can also be 
 <details>
 <summary>List of Menu Entries</summary>
 
-* Choose Lobby Ball song
-* Master volume
-* BGM volume
+* <details><summary>Volume</summary>
+
+  * Master volume
+  * BGM volume
+
+  </details>
+
+* <details><summary>Sound Effects</summary>
+
+  * Disable Timeless Tunic voice filter
+  * Force 8-bit sword SFX
+
+  </details>
+
+* Lobby Ball/Choose Lobby Ball song
 * Force normal or 8-bit BGM
-* Disable Timeless Tunic voice filter
-* Force 8-bit sword SFX
 
 </details>
 
@@ -336,12 +376,21 @@ All other codes that don't fit into one of the categories above are in this fold
 
 * <details><summary>Speedrun Timer</summary>
 
-  * Enable Onscreen Speedrun Timer
-  * Pause timer during cutscenes
-  * Pause timer during loading screens
-  * Pause timer in treasure rooms
-  * Pause timer while game is paused
-  * Restart timer upon entering a new level
+  * Enable On-screen Speedrun Timer
+
+  * <details><summary>Speedrun Timer Options</summary>
+
+    * Pause timer during cutscenes
+    * Pause timer during loading screens
+    * End timer upon entering treasure room
+    * Pause timer while game is paused
+    * Restart timer upon entering a new level
+    * Auto-split upon entering a new area
+
+    </details>
+
+  * Always show splits on-screen
+  * Set splits display duration
 
   </details>
 
