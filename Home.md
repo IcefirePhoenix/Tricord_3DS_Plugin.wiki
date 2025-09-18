@@ -12,9 +12,30 @@ This wiki serves as a directory of all of Tricord's features, with full descript
 - **Each menu entry comes with a description** that can be viewed by clicking the ![i](https://github.com/user-attachments/assets/76dc090f-3dc8-475d-b47d-853961cb9e35) icon on the bottom screen. These descriptions detail whether the menu entry is compatible in multiplayer, whether edits are observable client-side only or across all connected clients, what hotkeys are used to activate the code (if applicable), and other important usage notes.
   - If a menu entry can only be used in single player, it means one of two things: Either the code only has an impact on single player, or, it will cause a desync error forcing a disconnection when playing online with the code enabled. However, even some codes that function online still pose this risk.
   - In addition, opening the plugin menu while connected online will stall the connection and cause a disconnect if the plugin menu is kept open for more than a few seconds.
-- **Each entry that is activated by hotkeys allows you to edit the hotkeys.** You can do this using the ![3DS icon](https://github.com/user-attachments/assets/926d9255-0a05-414b-9487-19e778443951) button on the bottom screen. However, in this wiki, all entries with hotkeys will be detailed using their *default* hotkeys.
+- **Each entry that is activated by hotkeys allows you to edit the hotkeys.** You can do this using the ![3DS icon](https://github.com/user-attachments/assets/926d9255-0a05-414b-9487-19e778443951) button on the bottom screen. (Note that you will see a greyed out ![3DS icon](https://github.com/user-attachments/assets/4d69e74a-e2f4-4cfb-a822-e0446a98bdfe) if the entry does not have hotkeys.) However, in this wiki, all entries with hotkeys will be detailed using their *default* hotkeys.
+- **We use the terms "menu entry", "entry", "code" and "cheat code" interchangeably** to refer to the items you can select from in the Code Collection part of the menu, or in some side menus such as Freecam and Game Modes. While all of these entries are scripts or "codes", not all of them can really be classified as "cheats" in the sense of getting inauthentic progress in the game. Some of our entries simply offer cosmetic changes or QoL features. It's also useful to distinguish the codes packaged with the plugin from any Action Replay cheat codes a user may import. For these reasons, we generally call our plugin's codes "menu entries".
 
 Without further ado, let's begin.
+
+***
+
+# Main Menu Overview
+
+<p align="center">
+<img src="https://github.com/user-attachments/assets/60aa29b0-bd84-473b-a15d-b215767ab43d" />
+</p>
+
+This annotated screenshot summarizes the main menu. On the top screen, you'll find a plethora of menu entries you can scroll through with the Circle Pad or D-pad. Enter folders or select entries with A, and go back with B. Use the touch screen buttons for various options and additional menus.
+
+Basic usage of the plugin involves:
+1. Opening the plugin menu with Select
+2. Navigating through menu folders, finding the entry you want to enable, then selecting it with A to enable it
+3. Closing the plugin menu with Select or B
+4. Observing the entry's effects on the game
+
+Tada, now you've got our fun and handy codes running on your game!
+
+Next, we'll cover each major section of the plugin's features in more detail.
 
 ***
 
