@@ -119,7 +119,6 @@ These codes focus on manipulating the player Links' current costume model and/or
 
   </details>
 * Force Bear Minimum / Maximum
-* Open Custom Costume Slots
 * Restore Great Fairy Costume
 
 </details>
@@ -442,4 +441,10 @@ This menu contains all manner of tools meant for developers to use. i.e. The Tri
 
 ***
 
-All other menus, tools and settings should be self-explanatory.
+<p align="center">
+<img src="https://github.com/user-attachments/assets/7286043a-9c3d-441f-85e3-cab092bc8883">
+</p>
+
+# [Azahar Emulator Compatibility](https://github.com/IcefirePhoenix/Tricord_3DS_Plugin/wiki/Azahar-Emulator-Compatibility)
+
+While we don't extensively test all of our features on emulator every time we make a release, and we can never guarantee full compatibility on emulator due to memory differences, we at least maintain a page listing which of our features are compatible and which aren't. This isn't frequently updated by us, but you can submit your own findings to us for us to make updates if necessary.
