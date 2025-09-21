@@ -27,3 +27,7 @@
 ***
 
 ### CTRPF Functionality & [Tricord Settings](https://github.com/IcefirePhoenix/Tricord_3DS_Plugin/wiki/Tricord-Settings)
+
+***
+
+### [Azahar Emulator Compatibility](https://github.com/IcefirePhoenix/Tricord_3DS_Plugin/wiki/Azahar-Emulator-Compatibility)
