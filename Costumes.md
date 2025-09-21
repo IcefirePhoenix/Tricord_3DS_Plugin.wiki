@@ -143,30 +143,14 @@ Normally, your version of this costume is determined by the number of Hero Point
 
 ***
 
-# Custom Costumes
+# Restore Great Fairy Costume
 
-Tricord is able to manage custom costumes you have installed to your game. You may find custom costumes / character models as part of a mod from Gamebanana, for instance, or perhaps you have created a custom costume yourself! Note that these costumes will not have any ability like other costumes do, they are just for cosmetic purposes.
+<img width="375" height="325" src="https://models.spriters-resource.com/media/preview_icons/313/316235.png?updated=1755504317">
+
+The North American, European and Japanese versions of Tri Force Heroes all come with an unused .bch file, called `costume_highfairy.bch`, which is seen in-game as a Great Fairy costume. Tricord allows you to restore this costume with the `Restore Great Fairy Costume` entry.
 
 <table><tr><td>Can be used in single player OR multiplayer. This entry is only observable client-side.</td></tr></table>
 
-**How to Install Custom Costumes on Console:**
-1. Rename your custom costume file(s) according to the naming convention. Tricord configures the game to read up to four custom costumes with the following specific file names:
-    * `costume_customA.bch`
-    * `costume_customB.bch`
-    * `costume_customC.bch`
-    * `costume_customD.bch`
-2. Place the .bch file(s) under `luma/titles/<Title ID>/romfs/Common/Costume/` on your SD card. The title ID depends on your region of Tri Force Heroes:
-    * 0004000000176F00 - North America
-    * 0004000000177000 - Europe / Australia
-    * 0004000000176E00 - Japan
-3. In the Luma configuration menu, ensure "Enable game patching" is checked on.
+What Tricord does to make this work is it will populate one of the game's four unused DLC costume slots with the Great Fairy Costume. It will expand the costume selection screen to include this new costume option. It doesn't have its own icon, so it'll use the Hero's Tunic by default instead, but the model will use that unused .bch file from the game's assets.
 
-**How to Install Custom Costumes on Citra:**
-1. Rename your custom costume file(s) according to the naming convention (read step 1 for consoles).
-2. Right-click on Tri Force Heroes and select "Open Mods Location". In the window that opens, place the .bch file(s) under `romfs/Common/Costume/`, creating missing folders as needed.
-
-Using the `Open Custom Costume Slots` menu entry, you can configure one of the game's four unused DLC costume slots to use your custom costume. (Alternatively, you can duplicate one of the game's original costumes into a custom slot.) After doing so, you can access the costume in the dressing room in Madame Couture's.
-
-The North American, European and Japanese versions of Tri Force Heroes also all come with an unused .bch file, the Great Fairy Costume. Tricord allows you to restore this costume with the `Restore Great Fairy Costume` entry, putting it into Custom Costume Slot A.
-
-These custom costumes are safe to use online, however, the custom costumes are only visible on your client. Other connected clients will see the custom costumes as unnamed costumes using the Hero's Tunic model.
+The costume will not come with any effects. To other connected clients in multiplayer, it will appear as if you are wearing a nameless costume using the Hero's Tunic model.
