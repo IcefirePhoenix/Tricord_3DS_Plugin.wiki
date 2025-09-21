@@ -2,10 +2,18 @@
 <img src="https://github.com/user-attachments/assets/7286043a-9c3d-441f-85e3-cab092bc8883">
 </p>
 
+Tricord works by manipulating RAM data, and since the memory layout found on emulators (Azahar, Citra, Lime3DS, etc.) may not be 1:1 with the mapping found on original hardware memory, we can't always guarantee compatibility. Our testing is done on the [latest release](https://azahar-emu.org/pages/download/) of Azahar. Your mileage may vary on older builds or other emulators.
+
+In addition, it has been found that having mods installed on Citra / Azahar will cause the majority of Tricord's entries to have no effect. It is recommended to disable mods before using Tricord. To do this, right-click on Tri Force Heroes in the emulator's title list. On Azahar, hover on "Open" and select "Mods Location". On Citra, simply click on "Open Mods Location".
+
+From there, you can backup and delete the `romfs` folder. Or, alternatively, rename the `romfs` folder to something else, for example, `romfs-disabled`. This will prevent the mods from being applied—making Tricord more usable—while keeping the mod's files in the same location. This way, the mods can be easily reinstalled whenever you want by renaming the folder back to `romfs`.
+
+***
+
 This page functions as a directory for Azahar Emulator compatibility. On this page, you'll find a list of every menu entry in Tricord's Code Collection, as well as Freecam, Game Modes, and the QOL patch, and you will find a note indicating whether it is confirmed to be compatible on emulator, incompatible, or inconclusive. In some cases where menu entry lists are long and verbose, they are grouped up with similar entries.
 
 > [!IMPORTANT]
-> This page is not frequently updated by the Tricord Team, as we do not have the time to budget into testing all of our features on emulator at each new release. Instead, this page is open to crowd-sourced data. If you are running the **latest version of Azahar, found [here](https://azahar-emu.org/pages/download/),** and you notice something that doesn't align with the data here, or find conclusive data for entries marked "inconclusive", please let us know about it! You can get in contact with us via the [TFH Modding Discord server](https://tinyurl.com/TFHmodding).
+> This page is not frequently updated by the Tricord Team, as we do not have the time to budget into testing all of our features on emulator at each new release. Instead, this page is open to crowd-sourced data. If you are running the **latest version of Azahar,** and you notice something that doesn't align with the data here, or find conclusive data for entries marked "inconclusive", please let us know about it! You can get in contact with us via the [TFH Modding Discord server](https://tinyurl.com/TFHmodding).
 
 **Legend:**
 - Compatible: ✓
