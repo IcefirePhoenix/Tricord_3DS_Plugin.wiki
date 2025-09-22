@@ -4,7 +4,7 @@
 
 # Demonstration Video
 
-[![Turbo Mode YouTube Video](https://img.youtube.com/vi/fMicBdmnqck/0.jpg)](https://www.youtube.com/watch?v=fMicBdmnqck)
+[![Turbo Mode YouTube Video](https://img.youtube.com/vi/TCPhns_bEM8/0.jpg)](https://www.youtube.com/watch?v=TCPhns_bEM8)
 
 *The Coffee Code<sup>TM</sup>*
 
@@ -19,9 +19,6 @@ Turbo Mode includes:
 - Animation speed of the loading screen Links
 - And more!
 
-Note: The video above is from the first build of Turbo Mode and doesn't have all described effects.
-[TODO: Re-record video and update link above.]
-
 ***
 
 Link drank a bit too much coffee this morning. Has he ever even had coffee before? Maybe not. Anyway, almost every one of Link's actions is now faster. From walking to shooting arrows to dashing and crashing into walls... Link truly cannot stand still with this code on.
@@ -34,7 +31,7 @@ Link's got no time to talk. Text will display instantly, allowing you to skip th
 
 Enable the mode, and you'll get pumped as soon as you hear the music go into overdrive! I assure you, this code is a blast! Speaking of blast, many Links were blasted off into space during the development of this code. Be careful about crashing into things—all that momentum is going to send Link flying!
 
-This code is compatible online as long as everyone in the group enables the code on their end. It is advised to ensure all party members are on the same version of Tricord when playing together in the case that this game mode gets updated and loses compatibility with other versions.
+This code is compatible online as long as everyone in the group enables the code on their end. It is advised to ensure all party members are on the same version of Tricord when playing together in the case that this game mode gets updated and loses compatibility with older versions. This code is not compatible with the cheat version originally uploaded to GameBanana.
 
 > [!WARNING]
 > Spawning too many sword beams at once can easily cause crashes in multiplayer. It is recommended not to have more than one player with a sword beam costume at a time.
@@ -42,7 +39,7 @@ This code is compatible online as long as everyone in the group enables the code
 Lastly, it should be noted that Turbo Mode will write some edits to the executable that may override changes from other entries. This includes:
 - `Costume/Costume Effects/Bonus Effects/Cheetah Costume - Set speed mult.`
 - `Costume/Costume Effects/Bonus Effects/Toggle sword beam cooldown`
-- `Gameplay/Set custom movement speed`
+- `Gameplay/Movement/Set custom movement speed`
 - `Gameplay/Energy/Set maximum energy`
 - `Gameplay/Energy/Set energy consumption multiplier`
 - `Gameplay/Energy/Set energy consumption by item / action`
