@@ -4,7 +4,7 @@
 
 # Demonstration Video
 
-[![Freecam YouTube Video](https://img.youtube.com/vi/cGjGwb8Mr8o/0.jpg)](https://www.youtube.com/watch?v=cGjGwb8Mr8o)
+[![Freecam YouTube Video](https://img.youtube.com/vi/FJ5d1LPpMi4/0.jpg)](https://www.youtube.com/watch?v=FJ5d1LPpMi4)
 
 Freecam allows the user to manipulate the camera. Change its XYZ position, its angle, and its zoom. Either orthographic zoom or perspective zoom can be manipulated.
 
