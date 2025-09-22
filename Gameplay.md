@@ -667,9 +667,25 @@ The first two codes can manipulate health data belonging to the currently spawne
 <table><tr><td>Can only be used in single player.</td></tr></table>
 
 `Insta-kill all spawned enemies` will set each spawned enemy's health to zero, defeating them instantly. The hotkeys are <kbd>L</kbd>+<kbd>B</kbd>.
+- This entry applies to all enemies in a stage, sometimes including ones that haven't yet spawned. In stages with multiple enemy waves, this entry can sometimes also eliminate future waves in advance.
+- Key Bandit Poes will instantly respawn; they don't permanently die.
+- Beamos are not supported due to the game handling killing Beamos differently than other enemies. Invincibility works on it, however.
+- Margoma may not despawn properly if applied before a bomb gets thrown into it for the first time.
+- When using insta-kill on bosses with several phases (Lady's Pets or Lady Maud), it's necessary to wait until the previous phase has fully disappeared and the next one has loaded in completely before using. This prevents softlocks.
+- Morths are not supported.
 
 \
-`Make all spawned enemies invincible` will set each spawned enemy's health to the maximum possible value. They can still be struck by attacks and take damage, but their health would take decades to reach zero from plain attacks, so they're effectively invincible. The hotkeys are <kbd>R</kbd>+<kbd>B</kbd>.
+`Make all spawned enemies invincible` will set each spawned enemy's health to the maximum possible value. They can still be struck by attacks and take damage, but their health would take decades to reach zero from plain attacks, so they're effectively invincible. The hotkeys are <kbd>R</kbd>+<kbd>B</kbd>. 
+- Anything that instantly sets an enemy's death flag (so to speak) will still apply. Examples include dropping into the fall plane, drowning in water/lava, being hit by the Wallmaster, touching the Triforce gate, or being flattened by the Hammer.
+- Any enemies that have special defeat methods will bypass an enemy's current health and cause it to die. Examples include:
+  - Throwing bombs into a LiKe Like or Mini-Margo
+  - Using fireballs on Freezards, Mini Freezards, and Ice Wizzrobes
+  - Using the Hammer on Deadrocks
+  - Using certain items on Totem Dekus
+- Using this on Squiddies in an attempt to bully more Rupees from it will not work as it will not continue to drop Rupees past a certain hit count.
+- Bosses and minibosses are not officially supported; this entry may or may not work when used on them.
+- This entry may need to be reapplied if new enemies have spawned recently.
+- Morths are not supported.
 
 \
 `Disable Coliseum Wallmaster` will prevent the Wallmaster from spawning when battling in the Coliseum. This Wallmaster normally spawns when only two players start a battle, likely as a means of keeping the two players on their toes in the same way a third player would. However, some players just want to battle one-on-one. This entry allows you to play 1v1s without the Wallmaster getting in the way, and without needing a third player to join the lobby just to spectate.
