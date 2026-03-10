@@ -10,7 +10,7 @@ The Miscellaneous folder holds a small collection of codes that don't quite fit 
 
 This entry allows you to configure a button spammer with customizable keys to spam and spamming speed.
 
-<table><tr><td>Multiplayer compatibility untested and unknown.</td></tr></table>
+<table><tr><td>Can only be used in single player.</td></tr></table>
 
 Use `Enable button spam` to activate the button spammer. Hold down the desired button(s), and your input will be manipulated such that it spams the button(s) instead.
 
