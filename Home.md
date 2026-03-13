@@ -119,7 +119,7 @@ These codes focus on manipulating the player Links' current costume model and/or
 
   </details>
 * Force Bear Minimum / Maximum
-* Restore Great Fairy Costume
+* Enable Great Fairy Costume Slot / Enable Custom Costume Slot
 
 </details>
 
@@ -279,6 +279,7 @@ These codes focus on elements of the UI or the model scene that can be toggled o
 
 * <details><summary>Textures</summary>
 
+  * Facial Expressions/Edit facial expressions
   * Swap Link textures
   * Force visibility of Cheer Outfit pom poms
   * Hide Doppel masks
