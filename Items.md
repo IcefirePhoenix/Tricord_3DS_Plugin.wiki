@@ -44,6 +44,10 @@ Only two items do not have strafing speeds: Bombs, and the Boomerang. This leave
 
 # Shadow Link Items
 
+<p align="center">
+<img width="901"  alt="ShadowItem" src="https://github.com/user-attachments/assets/5bc836c9-3586-4826-a4ef-3fc12dd31251" />
+</p>
+
 These codes allow you to set the items wielded by the Shadow Links in the fourth stage of the Baneful Zone. Challenge yourself by going up against Shadow Links with a custom item set selected by you! Or maybe you just want to observe their behaviour with a certain item...
 
 The first entry is `Disable Shadow Link item usage`, which causes Shadow Links to only attack with their sword and never use items. This overrides selections made with the other entries (however, activating other entries will automatically disable this entry). It must be used *before* entering Baneful Zone Stage 4.
