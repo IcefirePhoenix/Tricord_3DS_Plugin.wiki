@@ -547,7 +547,7 @@ https://github.com/user-attachments/assets/20bd326a-b5f0-445a-86c7-98ecc26b04d6
 \
 `Infinite health` is a simple code that constantly sets your current health to match your maximum health value, ensuring you never die* and that your sword beams always work, too.
 
-*You can only die while this code is active if your max health is 1 heart container, and you take damage.
+*You can only die while this code is active if your max health is low enough for you to be reduced to 0 health from a single attack, and you take such damage. For example, having max health of 1 heart and taking any damage, or having max health of 2 hearts and taking a hit that deals 2 hearts of damage at once, etc.
 
 <table><tr><td>Can be used in single player OR multiplayer if all players enable this entry. This entry is observable across all connected clients.</td></tr></table>
 
