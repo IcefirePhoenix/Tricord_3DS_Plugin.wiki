@@ -25,6 +25,8 @@ The following properties are available to toggle:
 
 # Bypass Doppel Master Dialogue Cutscene
 
+<img width="400" align="right" alt="BypassDoppelCutscene" src="https://github.com/user-attachments/assets/1d48b7a0-e1ac-4c1d-9a47-61dca8f86b26" />
+
 Normally, whenever you want to play in single player, you have to sit and wait through a dialogue cutscene where the Doppel Master activates the Doppels. It's tedious and unnecessary, given that there are no options to configure by talking to the NPC, unlike in multiplayer where you can choose between Local and Online, between Friends and Unknown Heroes, etc. Therefore, it is beneficial to skip talking to the Doppel Master completely. This code does this for you.
 
 <table><tr><td>Can only be used in single player.</td></tr></table>
@@ -47,15 +49,23 @@ Also note that a player that is currently being carried by another player cannot
 
 # Bring Doppels to Your Position
 
+<img width="400" align="right" alt="DoppelSummon" src="https://github.com/user-attachments/assets/08decae8-62f5-46a9-9ff7-8d1e825070e4" />
+
 This menu entry activates a button combination you can use to instantly teleport whichever two players are currently not controlled, to the one you are currently controlling. This can be useful if you wish to freely explore a stage, without having to drag the Doppels with you everywhere you go just to be able to solve puzzles requiring them.
 
 <table><tr><td>Can only be used in single player.</td></tr></table>
 
 The button combination is <kbd>X</kbd> + <kbd>D-pad Down</kbd>.
 
+<br clear="all" />
+
 ***
 
 # Set Custom Player Model Size
+
+<p align="center">
+<img width="901" alt="CustomSize" src="https://github.com/user-attachments/assets/ee49c59d-bd18-4e8c-89dc-2bdcced2da0e" />
+</p>
 
 This code allows you to adjust the model size of the player Links. It adjusts the size for all three at once. Ever wanted to know what it's like to be a giant? Or how about a Minish? Now you can fulfill that dream!
 
