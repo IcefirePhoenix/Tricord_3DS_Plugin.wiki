@@ -31,6 +31,10 @@ Because Voiceless uses a voice ID in the same save file address as the others, i
 
 # Level Progression
 
+<p align="center">
+<img width="1570" alt="LevelComp" src="https://github.com/user-attachments/assets/82ae98aa-1ad1-4c07-8446-44146c6c4d56" />
+</p>
+
 `Edit Level Completion` does exactly what it says. It includes every level and every challenge. You can edit both single player and multiplayer completion.
 
 Currently, the progression through the Den of Trials cannot be edited, but this functionality is planned for the future.
@@ -42,6 +46,10 @@ To use this entry, you first select one of the eight worlds. Next, select your g
 ***
 
 # Street Merchant
+
+<p align="center">
+<img width="1802" alt="Merchant" src="https://github.com/user-attachments/assets/13073038-2393-4532-93ca-05aed71a4345" />
+</p>
 
 These codes will affect the Street Merchant's stall. You can `Restock Street Merchant stall` to generate a new set of materials, as if a day had passed. You can also individually set each of the 5 material slots. Note that slot 1 and slot 5 are only available if SpotPass is enabled. Requires a loading zone to load the new materials in. You can use `Reset Street Merchant materials` to clear the customizations made to each slot.
 
