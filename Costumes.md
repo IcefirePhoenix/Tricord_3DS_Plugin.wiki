@@ -19,6 +19,10 @@ This menu entry is as simple and straightforward as it sounds. Select one of the
 
 # Cosmetic Costumes
 
+<p align="center">
+<img width="901" alt="CosmeticCostume" src="https://github.com/user-attachments/assets/846a7089-18f9-42f7-9e64-9d8f30e708d3" />
+</p>
+
 These codes allow you to set a costume model, along with other associated visuals (sword, aura, etc.) to load on your player(s) on your client only. Your real, effective costume is hidden, but still provides you with its usual ability.
 
 <table><tr><td>Can be used in single player OR multiplayer. This entry is only observable client-side.</td></tr></table>
@@ -27,6 +31,12 @@ With `Set Cosmetic Costume`, you can select a player and select a cosmetic costu
 
 > [!NOTE]
 > While it is possible to enable auras (Bear Maximum's sparkles, Showstopper's shine, or Fierce Deity Armor's blue glow) via cosmetic costumes, it is not possible to turn them off when they come from an effective costume. Therefore, if your effective costume is one with an aura, you may be stuck with that aura even if you set a cosmetic costume that does not have an aura.
+
+
+
+<p align="center">
+<img width="901" alt="CustomSword" src="https://github.com/user-attachments/assets/6bcaf04f-cc09-445a-8bc7-a0189f10448f" />
+</p>
 
 \
 Additionally, you can manually set a specific sword model for each player, using the `Set Custom Sword Model(s)` menu entry. Your options are as follows:
@@ -56,6 +66,8 @@ Note that setting a custom sword model cannot bypass "No sword" challenges, but 
 These menu entries offer toggles for almost every costume ability in the game.
 
 <table><tr><td>Can be used in single player OR multiplayer if all players apply the same selection(s) or value(s). This entry is observable across all connected clients.</td></tr></table>
+
+<img width="400" align="right" alt="CostumeEffects" src="https://github.com/user-attachments/assets/1182d919-9b4b-4f60-aaea-b67e2d780524" />
 
 It is important to note that the game handles costume effects in two different ways.
 
