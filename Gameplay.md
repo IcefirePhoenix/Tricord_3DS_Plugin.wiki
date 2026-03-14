@@ -542,6 +542,8 @@ These codes manipulate your health and fairy count.
 > [!NOTE]
 > The game works in quarter-heart values. In essence, each "heart" you see displayed in the UI is counted as the number 4 in the game's code. This system is likely an artifact from A Link Between Worlds' engine, which was able to display half- and quarter-heart graphics, despite this not being present in Tri Force Heroes, as you only take damage in whole heart multiples (the only exception being the Wallmaster's 12.5 heart damage). In TFH, the display rounds down, so having 2 health would display 0 hearts, or having 6 health would display 1 heart, etc. However, in this menu entry, the conversion to the game's way of reading health is handled for you, and your input is treated as the # whole hearts you desire.
 
+https://github.com/user-attachments/assets/20bd326a-b5f0-445a-86c7-98ecc26b04d6
+
 \
 `Infinite health` is a simple code that constantly sets your current health to match your maximum health value, ensuring you never die* and that your sword beams always work, too.
 
@@ -559,6 +561,8 @@ These codes manipulate your health and fairy count.
 # Energy
 
 Energy refers to the energy gauge, also known as the magic meter. It fuels your items, as well as your ability to boost while swimming. 
+
+https://github.com/user-attachments/assets/f038ca47-b01f-401b-9e6f-6d43f7fa423a
 
 `Infinite energy` constantly sets your current energy to the max, letting you spam items as much as you'd like.
 
@@ -596,6 +600,8 @@ This subfolder contains one menu entry for each player Link, allowing you to cha
 
 <table><tr><td>Can be used in single player OR multiplayer if all players apply the same selection(s). This entry is observable across all connected clients.</td></tr></table>
 
+<img width="400" align="right" alt="GroundPhysics" src="https://github.com/user-attachments/assets/9f1dca5e-6d8c-4561-af6d-e0a22b0a44ab" />
+
 Your options are the following:
 - **Reset** - Stops editing the ground physics.
 - **Water** - Link swims. Swimming is improved with the Zora Costume.
@@ -608,6 +614,8 @@ The ground physics only applies while the player Link is touching ground. It doe
 This code may be used to challenge yourself by activating ice everywhere. Or, you may want to use it if you want to test something that requires a certain collision type, and you can't be bothered to warp to a stage that naturally has it.
 
 ## Moon Jump & Flight
+
+https://github.com/user-attachments/assets/e1690d7d-cf56-4d35-9eb0-b3f65e9c1690
 
 This subfolder contains configurations for a couple of custom movement options: Moon jumping, and flying. This can be used for level exploration and more! However, do note that you won't be able to act (with your sword, items, etc.) while airborne.
 
@@ -632,6 +640,8 @@ The last three menu entries in this folder will adjust the speed at which you as
 
 ## Control All Players
 
+<img width="400" align="right" alt="ControlAll" src="https://github.com/user-attachments/assets/67438d6c-402c-4ee3-953a-5a2293d3ac6c" />
+
 This menu entry allows you to control all three player Links at once.
 
 <table><tr><td>Can only be used in single player.</td></tr></table>
@@ -648,6 +658,8 @@ This menu entry lets you change the player Link's general movement speed multipl
 
 <table><tr><td>Can be used in single player OR multiplayer if all players apply the same value. This entry is observable across all connected clients.</td></tr></table>
 
+<img width="400" align="right" alt="Speed" src="https://github.com/user-attachments/assets/566d97dd-33b0-433b-a439-892c830f07d7" />
+
 In total, this code affects:
 - Walking
 - Strafing while charging a spin attack
@@ -661,6 +673,7 @@ This code currently does not affect:
 ***
 
 # Enemies
+<img width="400" align="right" alt="EnemyKill" src="https://github.com/user-attachments/assets/dc7edf80-e7cf-4fc7-9685-d7ba4b55dc8f" />
 
 The first two codes can manipulate health data belonging to the currently spawned enemies, when the hotkeys are pressed. These two entries are *mutually exclusive,* meaning only one of them can be active at once.
 
@@ -699,6 +712,10 @@ The first two codes can manipulate health data belonging to the currently spawne
 These codes pertain to Drablands Challenges.
 
 ## Infinite Time
+
+<p align="center">
+<img width="901" alt="Time" src="https://github.com/user-attachments/assets/2bc42025-4434-45e1-b269-8c515ae9e842" />
+</p>
 
 This code sets the amount of time left in a timed challenge to a very high number, ensuring you will never run out of time. This can be handy if you want to explore or test things in a timed challenge (perhaps you'd like to scope out all the hourglass spawn locations...) and don't want to run out of time while doing so.
 
