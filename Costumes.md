@@ -157,7 +157,9 @@ Normally, your version of this costume is determined by the number of Hero Point
 
 # Restore Great Fairy Costume
 
-<img width="375" height="325" src="https://models.spriters-resource.com/media/preview_icons/313/316235.png?updated=1755504317">
+<p align="center">
+<img width="901" alt="Fairy" src="https://github.com/user-attachments/assets/0c5c6ca9-a5f8-40ab-9e57-376108f4504a" />
+</p>
 
 The North American, European and Japanese versions of Tri Force Heroes all come with an unused .bch file, called `costume_highfairy.bch`, which is seen in-game as a Great Fairy costume. Tricord allows you to restore this costume with the `Restore Great Fairy Costume` entry.
 
