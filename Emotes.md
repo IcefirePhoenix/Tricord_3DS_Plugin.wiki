@@ -32,3 +32,9 @@ The codes can also give you access to an unused emote graphic...
 ...and the ability to send a blank emote.
 
 All emote swappers operate using the D-pad. Press <kbd>Right</kbd> to swap to the alternate emote page containing all emotes not normally found in the current location. Press <kbd>Left</kbd> to return to the default emote page. Press <kbd>Up</kbd> to add a blank emote to the emote page (lobby version only). Blank emotes work as long as you have not used a different emote since the last loading zone; if you have, the blank emote will instead display the most recently used emote.
+
+
+https://github.com/user-attachments/assets/0640128d-090b-4472-a995-f6bd223e66cf
+
+https://github.com/user-attachments/assets/4fba1df0-8785-40f9-84c2-df549fe03434
+
