@@ -8,6 +8,8 @@ The Miscellaneous folder holds a small collection of codes that don't quite fit 
 
 # Button Spammer
 
+<img width="400" align="right" alt="Spam" src="https://github.com/user-attachments/assets/ac8b3c3a-026d-4918-9e21-298f6201abde" />
+
 This entry allows you to configure a button spammer with customizable keys to spam and spamming speed.
 
 <table><tr><td>Can only be used in single player.</td></tr></table>
@@ -30,6 +32,10 @@ These menu entries can manipulate some things about this camera.
 
 \
 `Disable camera shutter` will prevent the shutter from briefly covering the screen as it usually does when the <kbd>X</kbd> button is pressed to take a photo (assuming taking photos is not disabled with the code above). Can be handy if you do like taking photos, but don't like the shutter getting in the way.
+
+
+https://github.com/user-attachments/assets/8fa6b5b8-9d61-4461-b47d-1259ac99acff
+
 
 \
 `Use photo viewer touchscreen toggle` allows you to display the currently stored photo on the top screen at will. You must press <kbd>X</kbd> at least once to take a photo before you can display it. Use the ![camera](https://github.com/user-attachments/assets/df839b54-7b87-48d8-b7a1-7a9d220c72a6) icon on the touch screen to toggle viewing your photo. While viewing your photo, you won't be able to move, though the game will not be paused. Be sure to use it in a safe place.
