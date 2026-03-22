@@ -137,6 +137,8 @@ This menu entry allows you to enable/disable costume randomizers for one or more
 
 <table><tr><td>Effective costume randomizers can only be used in single player. Cosmetic costume randomizers can be used in single player OR multiplayer, but changes are only observable client-side.</td></tr></table>
 
+<img width="400" align="right" alt="Random" src="https://github.com/user-attachments/assets/3817455d-873a-4aac-b89b-2db0a233c2e1" />
+
 While enabled, the randomizer is triggered every loading zone. During the loading zone, each player Link for which the randomizer is enabled, will be randomly generated a new costume, and it will be set accordingly. This means that having the randomizer enabled for multiple players will, in most cases, result in *different* generated costumes for each player.
 
 Costume randomizers are available for both effective and cosmetic costumes. You could activate only an effective randomizer, only a cosmetic randomizer, *or* both randomizers at once, and you can make this choice for each player. Ensure you turn on `Enable Cosmetic Costumes` if you would like to randomize cosmetic costumes.
