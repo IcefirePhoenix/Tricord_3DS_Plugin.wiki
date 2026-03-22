@@ -76,6 +76,23 @@ This code is helpful when testing out mods that change the loading screen Link/D
 
 # Textures
 
+## Edit Facial Expressions
+
+Allows you to edit six of Link's facial expressions. Changes are applied to all Links.
+1. **Idle:** Link's normal expression.
+2. **Shocked:** This is Link's expression when colliding into objects unexpectedly, getting caught in Boomerangs, or being surprised by totem-related actions.
+3. **Death / DMG:** Link makes this expression when taking damage or when all HP has been depleted.
+4. **Triforce Warp:** Link's expression during the warp sequence.
+5. **Low HP / Failed Challenge:** This is the face Link makes when running low on HP or when failing a challenge.
+6. **Fall / Drown / Capture:** This is Link's expression when captured by a Life Like or when entering a fall plane. This includes waterfalls, lava, and quicksand.
+
+There are 9 eye textures, 5 eyebrow textures, and 6 mouth textures available. This includes several restored textures that are either completely unused or rarely seen in-game. 
+
+> [!NOTE]
+> Timeless Tunic and Fierce Deity Armor both use flipped eye textures, which causes certain textures (such as `Eye: Looking Left` or `Eye: Looking Right`) to be mirrored! It is unclear why these specific costumes are modeled in this way.
+
+<table><tr><td>Can be used in single player OR multiplayer. This entry is only observable client-side.</td></tr></table>
+
 ## Swap Link Textures
 
 <p align="center">
@@ -139,7 +156,6 @@ This entry can be used to force one of the three existing costume auras to be vi
 <table><tr><td>Can be used in single player OR multiplayer. This entry is only observable client-side.</td></tr></table>
 
 ## Force Sword Suit Blue Sword Particles
-
 
 <img width="400" align="right" alt="SwordParticle" src="https://github.com/user-attachments/assets/bd997b3e-2f23-4884-a918-49f37927d472" />
 
