@@ -670,6 +670,14 @@ This code currently does not affect:
 - Swimming
 - Swim boosting
 
+## Set Custom Dash Speed
+
+This menu entry lets you edit Link's dashing speed. Faster speeds make it easier to travel longer distances in straight lines. Speed values that are too low may prevent dashing entirely, causing Link to bonk against nonexistent, invisible walls.
+
+<table><tr><td>Can be used in single player OR multiplayer if all players apply the same value. This entry is observable across all connected clients.</td></tr></table>
+
+Does not affect dash charge-up time nor braking speed.
+
 ***
 
 # Enemies
@@ -707,9 +715,33 @@ The first two codes can manipulate health data belonging to the currently spawne
 
 ***
 
-# Challenges
+# Stages
 
-These codes pertain to Drablands Challenges.
+These codes pertain to stage progression, cutscenes, and Drablands challenges.
+
+## Set all progression flags in the current stage
+
+This entry lets you set all stage progression flags, which are used by the game to track how far you've advanced within a stage. This allows you to bypass puzzles and/or enemy waves to clear a stage early. Default hotkeys are <kbd>D-Pad Up</kbd>+<kbd>X</kbd>.
+
+> [!NOTE]
+> May cause glitches with Totem Armos, if instances of this enemy have not already spawned when using this entry. If this occurs, enemies may be left suspended in midair.
+
+<table><tr><td>Can only used in single player.</td></tr></table>
+
+## Auto-skip Boss Introduction Cutscenes
+
+Allows you to skip boss introduction cutscenes at the beginning of each world's boss and miniboss, which can be tedious to sit through. This reproduces the exact same skip behavior seen when respawning after a death.
+
+> [!NOTE]
+> This entry does not apply to the Lady's Pets, found in The Lady's Lair - 4. It is not possible to skip the introduction cutscene here without altering player spawn points, which would have been set to the main battle area instead of the starting area where Lady Maud delivers her speech.
+
+<table><tr><td>Can be used in single player OR multiplayer if all players enable this entry. This entry is observable across all connected clients.</td></tr></table>
+
+## Auto-skip Lady Maud Dialogue Cutscenes
+
+Lets you skip Lady Maud's speeches at the beginning of The Lady's Lair - 4 and Sky Temple - 4. These cutscenes can get old pretty fast, especially since there is very little variation in her possible dialogue.
+
+<table><tr><td>Can be used in single player OR multiplayer if all players enable this entry. This entry is observable across all connected clients.</td></tr></table>
 
 ## Infinite Time
 
