@@ -37,11 +37,13 @@ Because Voiceless uses a voice ID in the same save file address as the others, i
 
 `Edit Level Completion` does exactly what it says. It includes every level and every challenge. You can edit both single player and multiplayer completion.
 
-Currently, the progression through the Den of Trials cannot be edited, but this functionality is planned for the future.
+To use this entry, you first select one of the eight worlds. Next, select your game mode: Single player, multiplayer, or both at once. Then, on the bottom screen, you will be able to check ![ClearMarkBright](https://github.com/user-attachments/assets/8a3485fb-a2b4-4ef7-86b0-41c77bddfd5a) or uncheck ![ClearMark](https://github.com/user-attachments/assets/a4d1f0f3-354f-41c3-b947-04ffd8fef005) Triforces corresponding to the levels and associated challenges. This interface is designed to match the level completion boards found in the multiplayer or single player lobby.
+
+`Unlock all DoT zones` is straightforward as well. This entry activates all eight Triforce gates found in the Den of Trials Warp Room, allowing you to access Forest Zone all the way to Baneful Zone without previously clearing prerequisite zones. 
+
+If DoT is not accessible in the Level Select Menu, this entry will not unlock it. You must first complete nine different levels/challenges and talk to Great Tripini in Hytopia. (Though of course, Tricord lets you warp directly to any DoT area without doing any of this!)
 
 <table><tr><td>Can be used in single player OR multiplayer. This entry is observable across all connected clients.</td></tr></table>
-
-To use this entry, you first select one of the eight worlds. Next, select your game mode: Single player, multiplayer, or both at once. Then, on the bottom screen, you will be able to check ![ClearMarkBright](https://github.com/user-attachments/assets/8a3485fb-a2b4-4ef7-86b0-41c77bddfd5a) or uncheck ![ClearMark](https://github.com/user-attachments/assets/a4d1f0f3-354f-41c3-b947-04ffd8fef005) Triforces corresponding to the levels and associated challenges. This interface is designed to match the level completion boards found in the multiplayer or single player lobby.
 
 ***
 
@@ -51,7 +53,25 @@ To use this entry, you first select one of the eight worlds. Next, select your g
 <img width="1802" alt="Merchant" src="https://github.com/user-attachments/assets/13073038-2393-4532-93ca-05aed71a4345" />
 </p>
 
-These codes will affect the Street Merchant's stall. You can `Restock Street Merchant stall` to generate a new set of materials, as if a day had passed. You can also individually set each of the 5 material slots. Note that slot 1 and slot 5 are only available if SpotPass is enabled. Requires a loading zone to load the new materials in. You can use `Reset Street Merchant materials` to clear the customizations made to each slot.
+These codes will affect the Street Merchant's stall. Entries related to the Street Merchant's stock are found under the Current Inventory subfolder. You can `Restock Street Merchant stall` to generate a new set of materials, as if a day had passed. You can also individually set each of the 5 material slots. Note that slot 1 and slot 5 are only available if SpotPass is enabled, or if `Enable SpotPass-exclusive material slots` is active. Requires a loading zone to load the new materials in. You can use `Reset Street Merchant materials` to clear the customizations made to each slot.
+
+If `Enable SpotPass-exclusive material slots` is disabled, Tricord will attempt to reset the number of available slots back to three. However, this **will** be overrided by your current SpotPass settings; if SpotPass is already on, five slots will remain as per usual.
+
+By speaking directly with the Merchant, you can gain extra rupees by selling materials you own. By enabling `Force Merchant to buy at double price`, you can double the amount you normally earn. Usually, the Merchant only becomes this generous after he sees either a "blue bird" or a "black ghost", which is actually just an RNG-based event that has a 20% chance of occurring each day. Disabling this entry restores RNG-based behavior, though the stall needs to be reset to observe changes. This can be done via the reset entry above OR by letting the system clock advance to the next day.
+
+<table><tr><td>Can only be used in single player.</td></tr></table>
+
+***
+
+# Daily Riches
+
+These entries affect the Daily Riches minigame, where you open one treasure chest daily for a chance to win a material. `Allow all treasure chests to be opened` disables the daily restriction, allowing you to open as many chests as you like without waiting. The area also does not need to be reloaded in-between openings.
+
+`Place prize in leftmost treasure chest` is straightforward. All three remaining chests will contain Freebies.
+
+`Edit prize item` lets you set a certain material as the prize, including story materials and Friendly Tokens. The prize description on the bottom screen will also be updated. If you use this entry, be sure to reload the area for changes to take effect. 
+
+If normal RNG-based behavior is restored, the current prize round must be completed (you must win!) before the game can assign a new prize. 
 
 <table><tr><td>Can only be used in single player.</td></tr></table>
 
