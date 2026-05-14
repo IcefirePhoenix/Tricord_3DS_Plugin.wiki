@@ -216,6 +216,7 @@ These codes allow the manipulation of main game data, such as your health, energ
 
   * Control all players
   * Set custom movement speed
+  * Set custom dash speed
 
   </details>
 
@@ -227,7 +228,14 @@ These codes allow the manipulation of main game data, such as your health, energ
 
   </details>
 
-* Challenges/Infinite time
+* <details><summary>Stage</summary>
+
+  * Set all progression flags in the current stage
+  * Auto-skip boss introduction cutscenes
+  * Auto-skip Lady Maud dialogue cutscenes
+  * Infinite time
+
+  </details>
 
 </details>
 
@@ -309,17 +317,37 @@ These codes manipulate the save file that is loaded into memory. Save data such 
 
   </details>
 
-* Level Progression/Edit Level Completion
+* <details><summary>Level Progression</summary>
+
+  * Edit Level Completion
+  * Unlock all DoT zones
+
+  </details>
 
 * <details><summary>Street Merchant</summary>
 
-  * Restock Street Merchant stall
-  * Reset Street Merchant materials
-  * Set 1st material slot
-  * Set 2nd material slot
-  * Set 3rd material slot
-  * Set 4th material slot
-  * Set 5th material slot
+  * <details><summary>Current Inventory</summary>
+
+    * Restock Street Merchant stall
+    * Reset Street Merchant materials
+    * Set 1st material slot
+    * Set 2nd material slot
+    * Set 3rd material slot
+    * Set 4th material slot
+    * Set 5th material slot
+
+    </details>
+
+  * Force Merchant to buy at double price
+  * Enable SpotPass-exclusive material slots
+
+  </details>
+
+* <details><summary>Daily Riches</summary>
+
+  * Allow all treasure chests to be opened
+  * Place prize in leftmost treasure chest
+  * Edit prize item
 
   </details>
 
